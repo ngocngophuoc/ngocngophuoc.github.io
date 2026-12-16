@@ -2,7 +2,7 @@
 
 **Nguồn:** tệp TeX người dùng cung cấp, SHA-256 `67795ce69f1f764b5e47f6ccbee19747ab291d4bbdc9c216bf0ca35efd5ba0ef`, nhận ngày 2026-12-16. Tác giả để trống trong tệp; không có số phiên bản.
 
-> **Trạng thái:** ít nhất **25** kết quả trọng yếu được lập danh mục (inventory một phần); **9** được hình thức hóa toàn bộ hoặc một phần; **6** được chứng minh đúng như khẳng định đã chọn trong bản thảo (**0** từ giả định ngoài, **6** theo chứng minh của bản thảo); **0** bị bác bỏ; **3** chỉ được chứng minh ở dạng thu hẹp/tiền đề; **0** được hình thức hóa nhưng bỏ dở bằng `sorry`. Issues: **0 fatal, 0 major, 0 minor confirmed, 0 suspected**. Reproduction: **2/2** nhóm kiểm tra đạt. **Các định lý chính A, B, C chưa được chứng minh trong Lean.**
+> **Trạng thái:** ít nhất **25** kết quả trọng yếu được lập danh mục (inventory một phần); **10** được hình thức hóa toàn bộ hoặc một phần; **6** được chứng minh đúng như khẳng định đã chọn trong bản thảo (**0** từ giả định ngoài, **6** theo chứng minh của bản thảo); **0** bị bác bỏ; **4** chỉ được chứng minh ở dạng thu hẹp/tiền đề; **0** được hình thức hóa nhưng bỏ dở bằng `sorry`. Issues: **0 fatal, 0 major, 0 minor confirmed, 0 suspected**. Reproduction: **2/2** nhóm kiểm tra đạt. **Các định lý chính A, B, C chưa được chứng minh trong Lean.**
 
 ## 1. Bản thảo và phạm vi
 
@@ -53,7 +53,7 @@ Giá trị `C_p` trên là kết quả tính lại độc lập, không phải m
 | R8 | Proposition 4.2 | — | Not formalized | Not proved | n/a |
 | R9 | `eq:global` | — | Not formalized | Not proved | n/a |
 | R10 | Proposition 4.3 | — | Not formalized | Not proved | n/a |
-| R11 | Theorem C | — | Not formalized | Not proved | n/a |
+| R11 | Theorem C | `Thresholds.lean`: `selectionSurvival_real`, `firstSelectedThreshold_survival_real`, `jointSelectionSurvival_real`, `continuous_laplaceInner`, `integral_expNeg_firstSelectedThreshold`, `variance_weighted_expNeg_firstSelectedThreshold_le` | **Partial — exactly Step 1:** eq:select, min selected `+∞`, finite joint labels, bounded-continuous inner integral và variance; chưa R10/PPP/vague/highest-point law | **Proved Step-1 prerequisites**; Ultramath `smxpx7b5w/m1`, coordinator rebuild 14 audits | Follows Step 1; Steps 2–3 còn OPEN |
 | R12 | Corollary 2.1 | — | Not formalized | Not proved | n/a |
 | R13 | Gamma recurrence | `initialH_succ`, `initialH_zero_order`, `initialH_one_order` | **Exact**, với `k≥1`, `t>−1` | **Proved** | Follows the paper |
 | R14 | Weight identities | `integral_exp_mul`, `weight_zero`, `weight_eq_closed_form`, `weight_one` | **Exact**, giả định `λ≠0` và root equation | **Proved** | Follows the paper |
@@ -69,7 +69,7 @@ Giá trị `C_p` trên là kết quả tính lại độc lập, không phải m
 | R24 | Hai vị trí đầu/cuối | — | Not formalized | Not proved | n/a |
 | R25 | Existence/uniqueness của `λ` | `continuous_weight_one`, `strictMono_weight_one`, `tendsto_weight_one_atTop`, `exists_weight_one`, `exists_unique_lambda_integral`, `exists_unique_lambda` | **Exact:** `0<p<1`; cả tồn tại/duy nhất và hai dạng phương trình | **Proved**; Ultramath `smxpx7b5w/m8`, coordinator đọc và clean-rebuild lại | Follows the paper, làm chặt IVT và tính đơn điệu |
 
-Tổng cộng **73 định lý Lean** được liệt kê trong audit; con số này gồm các helper lemmas và không tương ứng với 73 kết quả của bản thảo. R22/R25 là hai kết quả được chấp nhận rồi tích hợp từ swarm Ultramath; các phần còn đang chạy chưa được tính là completed.
+Tổng cộng **87 định lý Lean** được liệt kê trong audit; con số này gồm các helper lemmas và không tương ứng với 87 kết quả của bản thảo. R22/R25 là hai kết quả được chấp nhận rồi tích hợp từ swarm Ultramath; các phần còn đang chạy chưa được tính là completed.
 
 ## 6. External assumptions
 
@@ -77,7 +77,7 @@ Tổng cộng **73 định lý Lean** được liệt kê trong audit; con số 
 
 | External axioms in Lean | Dùng bởi | Kết quả `#print axioms` |
 |---|---|---|
-| 0 | Không có | Chỉ `propext`, `Classical.choice`, `Quot.sound` cho cả 73 tên được audit |
+| 0 | Không có | Chỉ `propext`, `Classical.choice`, `Quot.sound` cho cả 87 tên được audit |
 
 ## 7. Commands và versions
 

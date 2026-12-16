@@ -24,3 +24,5 @@ Chưa phát hiện lỗi toán học được xác nhận trong các bước đ�
 
 - `Berw/Window.lean` (m3, cùng swarm): coordinator đã đối chiếu selection-before-removal và physical-slot sampling, fresh-build 16 declarations; không thấy lỗi trong phạm vi finite PMF/một-step mean. Chưa chứng minh R5/R6 hay tiệm cận nhiều bước.
 - `Berw/MittagLeffler.lean` và `Berw/GammaRatio.lean` (m7, cùng swarm): coordinator đã đọc Euler Gamma identity, xử lý riêng `t=0` và `-1<t<0`, fresh-build 21 declarations. Không giải quyết stochastic R23. Integrated audit hiện có 73 records, exit 0.
+
+- `Berw/Thresholds.lean` (m1, cùng swarm): coordinator đã soát min-top, strict tail inequalities, finite independence/unit atom và variance_sum_pi; fresh-build 14 audits. Đổi một header “Equation (5.2)” thành tên chính xác `eq:select`; không thay đổi chứng minh hay phát biểu. Integrated audit hiện có 87 records, exit 0.

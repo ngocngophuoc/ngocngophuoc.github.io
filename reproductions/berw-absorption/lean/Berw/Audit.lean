@@ -6,6 +6,7 @@ import Berw.Bounded
 import Berw.MittagLeffler
 import Berw.GammaRatio
 import Berw.Window
+import Berw.Thresholds
 import Berw.External
 
 #print axioms Berw.B_zero
@@ -85,3 +86,18 @@ import Berw.External
 #print axioms Berw.sum_familyCount
 #print axioms Berw.familyCount_initialWindow
 #print axioms Berw.birthParam_mul_le
+
+#print axioms Berw.selectionMeasure_noSelectionBefore_real
+#print axioms Berw.selectionSurvival_real
+#print axioms Berw.noSelectionBefore_eq_firstSelectedThreshold
+#print axioms Berw.firstSelectedThreshold_survival_real
+#print axioms Berw.integral_expNegWithTop_eq_integral_cdf
+#print axioms Berw.continuous_laplaceInner
+#print axioms Berw.laplaceInner_nonneg
+#print axioms Berw.laplaceInner_le_exp
+#print axioms Berw.integral_expNeg_firstSelectedThreshold
+#print axioms Berw.jointSelectionSurvival_real
+#print axioms Berw.integral_weighted_expNeg_firstSelectedThreshold
+#print axioms Berw.le_firstSelectedThreshold
+#print axioms Berw.variance_expNeg_firstSelectedThreshold_le
+#print axioms Berw.variance_weighted_expNeg_firstSelectedThreshold_le

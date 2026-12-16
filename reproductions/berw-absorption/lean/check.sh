@@ -16,6 +16,7 @@ mkdir -p .build/Berw
 modules=(
   Berw/Defs
   Berw/Window
+  Berw/Thresholds
   Berw/Recurrence
   Berw/Geometric
   Berw/Comparison

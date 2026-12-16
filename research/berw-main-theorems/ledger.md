@@ -12,3 +12,7 @@
 12. CHECK #11 [model]: PASS kiểm tra chọn slot trước, xóa oldest sau, mass theo occupancy, no-resurrection và expectation balance — notes.md#6
 13. CHECK #11 [lean]: PASS fresh private Window build và 16 axiom audits; integrated 73 audits exit 0 — notes.md#6
 - checkpoint after #13: progress
+14. PROVED: R11 Step 1: finite independent threshold selections, min-top, eq:select, joint survival, expectation identity và variance bounds — ultramath:smxpx7b5w/m1
+15. CHECK #14 [model]: PASS coordinator đọc empty-selection top, strict inequalities, true independence và integrable cutoff; chỉ Step 1 — notes.md#8
+16. CHECK #14 [lean]: PASS fresh private rebuild và 14 axiom audits; integrated 87 records exit 0 — notes.md#8
+- checkpoint after #16: progress

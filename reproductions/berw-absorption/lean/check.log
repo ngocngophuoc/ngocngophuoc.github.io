@@ -1,5 +1,6 @@
 BUILD Berw/Defs
 BUILD Berw/Window
+BUILD Berw/Thresholds
 BUILD Berw/Recurrence
 BUILD Berw/Geometric
 BUILD Berw/Comparison
@@ -84,6 +85,20 @@ BUILD Berw/Audit
 'Berw.sum_familyCount' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Berw.familyCount_initialWindow' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Berw.birthParam_mul_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.selectionMeasure_noSelectionBefore_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.selectionSurvival_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.noSelectionBefore_eq_firstSelectedThreshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.firstSelectedThreshold_survival_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.integral_expNegWithTop_eq_integral_cdf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.continuous_laplaceInner' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.laplaceInner_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.laplaceInner_le_exp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.integral_expNeg_firstSelectedThreshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.jointSelectionSurvival_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.integral_weighted_expNeg_firstSelectedThreshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.le_firstSelectedThreshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.variance_expNeg_firstSelectedThreshold_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.variance_weighted_expNeg_firstSelectedThreshold_le' depends on axioms: [propext, Classical.choice, Quot.sound]
 BUILD Berw
 AUDIT Berw/Audit.lean
 'Berw.B_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
@@ -159,6 +174,20 @@ AUDIT Berw/Audit.lean
 'Berw.sum_familyCount' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Berw.familyCount_initialWindow' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Berw.birthParam_mul_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.selectionMeasure_noSelectionBefore_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.selectionSurvival_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.noSelectionBefore_eq_firstSelectedThreshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.firstSelectedThreshold_survival_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.integral_expNegWithTop_eq_integral_cdf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.continuous_laplaceInner' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.laplaceInner_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.laplaceInner_le_exp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.integral_expNeg_firstSelectedThreshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.jointSelectionSurvival_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.integral_weighted_expNeg_firstSelectedThreshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.le_firstSelectedThreshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.variance_expNeg_firstSelectedThreshold_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.variance_weighted_expNeg_firstSelectedThreshold_le' depends on axioms: [propext, Classical.choice, Quot.sound]
 FORBIDDEN-TOKEN SCAN
 PASS: no sorry/admit/native_decide/axiom tokens in Lean sources
 PASS: clean build and axiom audit completed
