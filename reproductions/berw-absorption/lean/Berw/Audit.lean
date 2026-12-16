@@ -30,6 +30,7 @@ import Berw.MultivariateObservation
 import Berw.TheoremACumulants
 import Berw.FullProfile
 import Berw.TheoremCObservations
+import Berw.TheoremCStep2
 import Berw.R19TailMoments
 import Berw.External
 
@@ -427,3 +428,17 @@ import Berw.External
 #print axioms Berw.tendsto_profileMass_of_tendsto
 #print axioms Berw.ae_tendsto_profileMass
 #print axioms Berw.ae_tendsto_profileMass_zero
+
+#print axioms Berw.isCompact_withTop_Ici
+#print axioms Berw.isCompact_prod_withTop_Ici
+#print axioms Berw.exists_real_level_eq_zero_of_hasCompactSupport
+#print axioms Berw.integral_disappearancePointMeasure_any
+#print axioms Berw.disappearancePointMeasure_univ
+#print axioms Berw.isFiniteMeasure_disappearancePointMeasure
+#print axioms Berw.disappearancePointMeasure_real_univ
+#print axioms Berw.disappearancePointMeasure_above
+#print axioms Berw.disappearancePointMeasure_rectangle_le_above
+#print axioms Berw.integral_disappearancePointMeasure_approx_le
+#print axioms Berw.disappearancePointMeasure_real_rectangle_le_card
+#print axioms Berw.disappearancePointMeasure_exhaustion_le
+#print axioms Berw.integral_disappearancePointMeasure_approx_le_of_card_le

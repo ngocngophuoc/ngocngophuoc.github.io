@@ -10,7 +10,7 @@
 - Analytic R19 tail-to-MGF/UI implication from precisely the eventual R18 tail (`R19TailMoments`).
 - Weighted activity budget plus early/late `sum E U_s²` mechanics.
 
-The clean combined build has 378 axiom records over 377 distinct declarations, all standard-only. R27 is complete, and the actual full-history normalized limit, positivity, real-order UI/moments and interval profile masses are now proved. This does not close A/B/C.
+The clean combined build has 391 axiom records over 390 distinct declarations, all standard-only. Deterministic Theorem C Step-2 compactness, marked-count and approximation bounds are now proved; stochastic convergence is still open. R27 is complete, and the actual full-history normalized limit, positivity, real-order UI/moments and interval profile masses are now proved. This does not close A/B/C.
 
 ## Must not be relabelled as complete
 

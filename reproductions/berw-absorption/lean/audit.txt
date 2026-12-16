@@ -386,3 +386,18 @@
 'Berw.tendsto_profileMass_of_tendsto' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Berw.ae_tendsto_profileMass' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Berw.ae_tendsto_profileMass_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.isCompact_withTop_Ici' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.isCompact_prod_withTop_Ici' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.exists_real_level_eq_zero_of_hasCompactSupport' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.integral_disappearancePointMeasure_any' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.disappearancePointMeasure_univ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.isFiniteMeasure_disappearancePointMeasure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.disappearancePointMeasure_real_univ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.disappearancePointMeasure_above' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.disappearancePointMeasure_rectangle_le_above' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.integral_disappearancePointMeasure_approx_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.disappearancePointMeasure_real_rectangle_le_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.disappearancePointMeasure_exhaustion_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.integral_disappearancePointMeasure_approx_le_of_card_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

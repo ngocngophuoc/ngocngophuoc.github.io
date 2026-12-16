@@ -171,6 +171,19 @@ open Lean.Parser.Tactic in
 macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
   `(tactic| push $cfg:optConfig Not $[$loc]?)
 ```
+BUILD Berw/TheoremCStep2
+Berw/TheoremCStep2.lean:65:72: warning: Variable name `pos` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _pos
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Berw/TheoremCStep2.lean:70:8: warning: automatically included section variable(s) unused in theorem `Berw.mem_marksAbove`:
+  [MeasurableSpace β]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [MeasurableSpace β] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
 BUILD Berw/Renewal
 Berw/Renewal.lean:69:6: warning: try 'simp' instead of 'simpa'
 
@@ -1115,6 +1128,21 @@ BUILD Berw/Audit
 'Berw.tendsto_profileMass_of_tendsto' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Berw.ae_tendsto_profileMass' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Berw.ae_tendsto_profileMass_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.isCompact_withTop_Ici' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.isCompact_prod_withTop_Ici' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.exists_real_level_eq_zero_of_hasCompactSupport' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.integral_disappearancePointMeasure_any' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.disappearancePointMeasure_univ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.isFiniteMeasure_disappearancePointMeasure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.disappearancePointMeasure_real_univ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.disappearancePointMeasure_above' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.disappearancePointMeasure_rectangle_le_above' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.integral_disappearancePointMeasure_approx_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.disappearancePointMeasure_real_rectangle_le_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.disappearancePointMeasure_exhaustion_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.integral_disappearancePointMeasure_approx_le_of_card_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
 BUILD Berw
 AUDIT Berw/Audit.lean
 'Berw.B_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
@@ -1505,6 +1533,21 @@ AUDIT Berw/Audit.lean
 'Berw.tendsto_profileMass_of_tendsto' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Berw.ae_tendsto_profileMass' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Berw.ae_tendsto_profileMass_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.isCompact_withTop_Ici' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.isCompact_prod_withTop_Ici' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.exists_real_level_eq_zero_of_hasCompactSupport' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.integral_disappearancePointMeasure_any' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.disappearancePointMeasure_univ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.isFiniteMeasure_disappearancePointMeasure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.disappearancePointMeasure_real_univ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.disappearancePointMeasure_above' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.disappearancePointMeasure_rectangle_le_above' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.integral_disappearancePointMeasure_approx_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.disappearancePointMeasure_real_rectangle_le_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.disappearancePointMeasure_exhaustion_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.integral_disappearancePointMeasure_approx_le_of_card_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
 FORBIDDEN-TOKEN SCAN
 PASS: no sorry/admit/native_decide/axiom tokens in Lean sources
 PASS: clean build and axiom audit completed

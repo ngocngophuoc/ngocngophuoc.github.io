@@ -77,3 +77,10 @@ The coordinator added `R27.lean` directly from the integrated root bounds. It pr
 Accepted and integrated `smxq0kvjc/m3`: `RpowUI`, `FullHistory`, `FullMoments`, `FullConvergence`, `FullMomentLimits`, `FullUI`, and `FullProfile`. Independent review rebuilt all seven original modules and 18 audits before acceptance; integration only added `Berw.` import prefixes.
 
 These files construct the genuine full-memory BERW by Ionescu–Tulcea, prove its conditional `h_t` recursion and normalized martingales, derive the almost-sure normalized limit and strict positivity, establish real-order UI and exact moments, and prove the floor-indexed profile-mass limit. They do not yet assemble empirical finite-measure weak convergence or the MGF series, so R23 stays partial and A/B/C stay open. The full clean root build passed with **378 records / 377 distinct names**, all standard-only. Phase 3 ended with eight accepted component submissions; “solved” is not a claim that the main goal is solved.
+
+
+## Phase 4: deterministic Theorem C Step 2
+
+Accepted and integrated `smxq2qz95/m8/TheoremCStep2.lean` after independent source review and a clean private build. Its 13 principal declarations are now centrally audited. The actual disappearance measure has exact finite label mass and upper-region counts; the file proves compact upper-level geometry, support vanishing below a real level, compact-rectangle/exhaustion comparisons and the `ε · count` approximation bound for arbitrary tests, including tail indicators.
+
+These are deterministic ingredients only. Staircase approximation, stochastic count tightness and vague/PPP convergence remain open. The clean full DAG passed with **391 records / 390 distinct names**, all standard-only.

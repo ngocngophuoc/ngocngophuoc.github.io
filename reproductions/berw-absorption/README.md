@@ -24,7 +24,7 @@ cd ../repro
 ./check.sh
 ```
 
-Exit code `0` của `check.sh` đồng nghĩa: clean rebuild thành công, audit `#print axioms` chạy được cho **378 axiom records (377 tên riêng biệt)**, và không có `sorry`/`admit`/`native_decide`/tiên đề riêng trong Lean source. Mọi record chỉ dùng `propext`, `Classical.choice`, `Quot.sound`. Trong giai đoạn campaign, lệnh này xếp hàng qua `flock` dùng chung để tránh quá tải 4 CPU.
+Exit code `0` của `check.sh` đồng nghĩa: clean rebuild thành công, audit `#print axioms` chạy được cho **391 axiom records (390 tên riêng biệt)**, và không có `sorry`/`admit`/`native_decide`/tiên đề riêng trong Lean source. Mọi record chỉ dùng `propext`, `Classical.choice`, `Quot.sound`. Trong giai đoạn campaign, lệnh này xếp hàng qua `flock` dùng chung để tránh quá tải 4 CPU.
 
 ## Các module Lean
 
@@ -60,6 +60,7 @@ Exit code `0` của `check.sh` đồng nghĩa: clean rebuild thành công, audit
 | `Berw/R27.lean` | Full R27: finite-root lower bound và explicit two-sided `1−r` bounds |
 | `Berw/MultivariateObservation.lean` | Full distinct-time R5 với actual joint observations và original-trajectory error |
 | `Berw/TheoremCProcess.lean`; `Berw/TheoremCObservations.lean` | Actual canonical paths, extinction timelines, unique last label, marked configuration và joint extinction law |
+| `Berw/TheoremCStep2.lean` | Deterministic compactness, upper-region counts và approximation errors cho actual marked measure |
 | `Berw/TheoremACumulants.lean` | Hai logarithmic derivatives của limiting Gamma MGF |
 | `Berw/R19TailMoments.lean` | Eventual R18 tail ⇒ uniform MGF/moments/UI và MGF convergence |
 | `Berw/Audit.lean` | `#print axioms` cho mọi kết quả được report |

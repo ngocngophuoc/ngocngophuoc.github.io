@@ -36,6 +36,7 @@ modules=(
   Berw/MultivariateObservation
   Berw/TheoremCProcess
   Berw/TheoremCObservations
+  Berw/TheoremCStep2
   Berw/Renewal
   Berw/RenewalMass
   Berw/RenewalBounds

@@ -85,3 +85,7 @@
 76. CHECK #75 [model]: PASS checked zero-based kernel, exact h_t recursion, strict positivity by negative-order divergence, higher-order UI và floor indexing; không nhầm profileMass với weak convergence — notes.md#30
 77. CHECK #75 [lean]: PASS independently rebuilt all seven source modules and 18 standard-only audits; integrated clean DAG 378/377, forbidden scan pass — notes.md#30
 - checkpoint after #77: progress
+78. PROVED: Theorem C Step 2 deterministic marked-measure topology/count/approximation bounds trên actual disappearancePointMeasure; stochastic vague/PPP limits OPEN — ultramath:smxq2qz95/m8
+79. CHECK #78 [model]: PASS compact upper-level geometry, arbitrary tests/tail indicators, exact strict/non-strict region counts và epsilon-card error được đối chiếu source — notes.md#31
+80. CHECK #78 [lean]: PASS independent clean build 13 standard-only records; integrated root rebuild 391/390 và forbidden scan pass — notes.md#31
+- checkpoint after #80: progress
