@@ -200,3 +200,29 @@
 174. PROVED: R18 complete: canonical continuous root shared, discrete roots constructed, actual strict left/right union has uniform exponential tail for all large m and x≥0 including top, by #160 #162 — notes.md#62
 175. CHECK #174 [lean]: PASS clean integrated 96-module DAG: 781 records over 780 declarations standard-only, focused R18 union and forbidden scan verified — notes.md#62
 - checkpoint after #175: progress
+176. PROVED: Highest-point/R16 transfer layer: varying-source Slutsky, exact conditional target law, finite-absorption last-label pair and AE triple transfer from explicit real highest-pair convergence; C/G interface remains open, by #137 #143 — notes.md#63
+177. CHECK #176 [lean]: PASS coordinator rebuilt R16HighestTransfer and 16 standard-only audits; checked genuine Prokhorov/Slutsky, conditional law factorization and explicit convergence premises — notes.md#63
+- checkpoint after #177: progress
+178. PROVED: Finite-staircase convergence infrastructure: signed tail/integral sums, finite-coordinate tightness and genuine joint Laplace-to-distribution transfer with dependent spaces; actual BERW compact-test/vague instantiation remains open, by #90 #122 — notes.md#64
+179. CHECK #178 [lean]: PASS independent source rebuild plus fresh focus audit of ten principal staircase/tightness/joint-Laplace declarations, standard-only; signed/top cases checked — notes.md#64
+- checkpoint after #179: progress
+180. PROVED: Generic tight separating-Laplace weak-convergence criterion and actual disappearance/Giry measurability plus FiniteMeasure conditional assembly; global vague/tightness/all-test/PPP inputs remain open, by #170 #172 — notes.md#65
+181. CHECK #180 [lean]: PASS coordinator rebuilt TheoremCVagueAssembly and all 13 standard-only axiom records; checked algebra/Prokhorov, stopping times/Giry, and retained conditional hypotheses — notes.md#65
+- checkpoint after #181: progress
+182. PROVED: Global sigma-finite R16 Cox construction with one shared full-history rate, exact finite/compact/infinite voids and normalized/unnormalized intensity identity; convergence/projective/local-finite/highest interfaces remain open, by #140 #168 — notes.md#66
+183. CHECK #182 [lean]: PASS coordinator rebuilt R16GlobalCox and all 15 principal standard-only records; checked shared rate, exact void cases, top-null and C_p normalization — notes.md#66
+- checkpoint after #183: progress
+184. PROVED: Global sigma-finite marked PPP: exact compact-support Laplace, bounded-below voids/local finiteness, top-null and integer projective restriction laws; actual BERW/R16 convergence remains open, by #172 — notes.md#67
+185. CHECK #184 [lean]: PASS coordinator independently rebuilt 1255-line GlobalMarkedPPP and all 16 principal standard-only audits; checked slab support, exact restriction/intensity and top/local-finite formulas — notes.md#67
+- checkpoint after #185: progress
+186. PROVED: Actual projective-vague tightness: compact alive-mass boxes, all-height uniform exceptional events and continuous compact-test evaluation for BERW pushforwards; target coherence and actual convergence remain open, by #170 — notes.md#68
+187. CHECK #186 [lean]: PASS coordinator rebuilt TheoremCVagueTightness and 13 principal standard-only records; checked cemetery-free coordinates, compact boxes and uniform tightness/measure maps — notes.md#68
+- checkpoint after #187: progress
+188. OPEN: Resolve R16 transport declaration conflict: TheoremCCompactLimit and TheoremCVagueTightness both define Berw.measurable_familyDeath; combined audit cannot build until compatible rename and rebuild — notes.md#69
+189. PROVED #188: R16 transport and compatibility repaired: renamed compactLimit declaration resolves #188; fresh combined audit proves actual switched kernels/mixing/profile/pathwise tightness and conditional Cox/intensity interfaces; full hC/highest/vague remains open — notes.md#70
+190. CHECK #189 [lean]: PASS fresh independent combined build with compatible compact module, global Cox, m8 and all seven R16 transport modules; no name collision, principal axioms standard-only — notes.md#70
+- checkpoint after #190: progress
+191. OPEN: Repair d4 compact-support gap: prove exact upper-height/intensity integrals and finish arbitrary staircase/complement assembly; abandoned latest file is not imported as a convergence theorem — notes.md#71
+192. CHECK #184 [lean]: PASS complete clean 111-module DAG: 938 records/937 standard-only declarations and forbidden scan, including global marked PPP and compatible transport — notes.md#72
+193. CHECK #189 [lean]: PASS conditional R16 transport and compatibility within same clean DAG; no duplicate familyDeath/rescaledDeathTime/module prefix errors — notes.md#72
+- checkpoint after #193: stalled 1

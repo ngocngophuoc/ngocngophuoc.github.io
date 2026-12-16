@@ -108,6 +108,21 @@ modules=(
   Berw/R16SpatialPPP
   Berw/TheoremCTightness
   Berw/MarkedPPP
+  Berw/CompactMoments
+  Berw/TheoremCCompactLimit
+  Berw/TheoremCFiniteStaircase
+  Berw/TheoremCVagueTightness
+  Berw/TheoremCVagueAssembly
+  Berw/GlobalMarkedPPP
+  Berw/R16GlobalCox
+  Berw/R16DisappearanceTransport
+  Berw/R16ActualCoxTransport
+  Berw/R16SwitchedProfile
+  Berw/R16FiniteTailLimit
+  Berw/R16VagueTightness
+  Berw/R16ConditionalPackage
+  Berw/R16IntensityAlignment
+  Berw/R16HighestTransfer
   Berw/External
   Berw/Audit
   Berw

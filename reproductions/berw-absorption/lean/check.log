@@ -1490,6 +1490,615 @@ Hint: Omit it from the simp argument list.
   [apply] simp [Measure.real_def]
 
 Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+BUILD Berw/CompactMoments
+Berw/CompactMoments.lean:108:51: warning: This simp argument is unused:
+  MvPolynomial.eval_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [map_mul, ContinuousMap.mul_apply, hp]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Berw/CompactMoments.lean:399:6: warning: Unused tactic linter: `change nonnegLaplacePolynomialAlgHom δ (p * MvPolynomial.X j) x = _` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Berw/CompactMoments.lean:428:4: warning: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+Berw/CompactMoments.lean:570:19: warning: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+Berw/CompactMoments.lean:578:16: warning: `continuous_finset_sum` has been deprecated: Use `continuous_finsetSum` instead
+'Berw.tendstoInDistribution_nonnegative_of_joint_laplace_of_tight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Berw.tendsto_probabilityMeasure_nonnegativeVector_of_laplace_of_tight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Berw.nonnegLaplacePolynomial_separatesPoints' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.tendsto_integral_bcf_of_tendstoInDistribution' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.tendstoInDistribution_cubeCoordinates_of_nonneg_joint_laplace' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Berw.cubeExpNeg_prod_pow_eq_exp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.dist_integral_le_norm_sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.tendsto_probabilityMeasure_of_dense_subalgebra' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.unitCubePolynomialAlgHom_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.unitCubePolynomialSubalgebra_separatesPoints' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.tendstoInDistribution_unitCube_of_polynomial_integrals' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD Berw/TheoremCCompactLimit
+Berw/TheoremCCompactLimit.lean:40:5: warning: Variable name `hκ` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hκ
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Berw/TheoremCCompactLimit.lean:390:37: warning: This simp argument is unused:
+  tailF
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [h, hf k s]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Berw/TheoremCCompactLimit.lean:410:16: warning: This simp argument is unused:
+  markedTailTest
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [tailFWithTop, tailF, hkx, hC0 k]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Berw/TheoremCCompactLimit.lean:410:32: warning: This simp argument is unused:
+  tailFWithTop
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [markedTailTest, tailF, hkx, hC0 k]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Berw/TheoremCCompactLimit.lean:410:46: warning: This simp argument is unused:
+  tailF
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [markedTailTest, tailFWithTop, hkx, hC0 k]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Berw.integral_markedTailTest_le_card_marksAbove' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.markedTailTest_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.measurable_integral_markedTailTest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.measurable_actualTailVector' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.measurable_familyDeath_compactLimit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.tailFWithTop_combined' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.markedTailTest_combined' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.integral_disappearance_markedTailTest_combined' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.tendsto_joint_selectedThreshold_markedLaplace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.sum_initialPositionWeights' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.initialPositionWeights_le_one_of_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.normalizedSelectedThresholdQ_secondMoment_le_inv_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.tendsto_selectedThreshold_markedLaplace' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD Berw/TheoremCFiniteStaircase
+BUILD Berw/TheoremCVagueTightness
+Berw/TheoremCVagueTightness.lean:32:8: warning: automatically included section variable(s) unused in theorem `Berw.openOnePoint_of_mem`:
+  [TopologicalSpace X]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [TopologicalSpace X] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+Berw/TheoremCVagueTightness.lean:35:8: warning: automatically included section variable(s) unused in theorem `Berw.openOnePoint_of_notMem`:
+  [TopologicalSpace X]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [TopologicalSpace X] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+Berw/TheoremCVagueTightness.lean:99:8: warning: automatically included section variable(s) unused in theorem `Berw.projectiveCut_infty`:
+  [TopologicalSpace X]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [TopologicalSpace X] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+Berw/TheoremCVagueTightness.lean:102:8: warning: automatically included section variable(s) unused in theorem `Berw.projectiveCut_coe`:
+  [TopologicalSpace X]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [TopologicalSpace X] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+Berw/TheoremCVagueTightness.lean:229:4: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+Berw/TheoremCVagueTightness.lean:225:21: warning: Variable name `hU` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hU
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Berw/TheoremCVagueTightness.lean:278:0: warning: automatically included section variable(s) unused in theorem `Berw.isOpen_theoremCVagueRegion`:
+  [MeasurableSpace β]
+  [BorelSpace β]
+  [T2Space β]
+  [MeasurableSingletonClass β]
+  [CompactSpace β]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [MeasurableSpace β] [BorelSpace β] [T2Space β] [MeasurableSingletonClass β] [CompactSpace β] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+Berw/TheoremCVagueTightness.lean:281:0: warning: automatically included section variable(s) unused in theorem `Berw.theoremCVagueRegion_mono`:
+  [TopologicalSpace β]
+  [MeasurableSpace β]
+  [BorelSpace β]
+  [T2Space β]
+  [MeasurableSingletonClass β]
+  [CompactSpace β]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [TopologicalSpace
+  β] [MeasurableSpace β] [BorelSpace β] [T2Space β] [MeasurableSingletonClass β] [CompactSpace β] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+Berw/TheoremCVagueTightness.lean:298:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+Berw/TheoremCVagueTightness.lean:299:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+Berw/TheoremCVagueTightness.lean:379:0: warning: automatically included section variable(s) unused in theorem `Berw.measurable_vagueAliveMass_apply`:
+  [MeasurableSpace β]
+  [BorelSpace β]
+  [T2Space β]
+  [MeasurableSingletonClass β]
+  [CompactSpace β]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [MeasurableSpace β] [BorelSpace β] [T2Space β] [MeasurableSingletonClass β] [CompactSpace β] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+Berw/TheoremCVagueTightness.lean:421:0: warning: automatically included section variable(s) unused in theorem `Berw.exists_uniform_disappearancePointMeasure_vagueRegion_tail`:
+  [TopologicalSpace β]
+  [BorelSpace β]
+  [T2Space β]
+  [CompactSpace β]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [TopologicalSpace β] [BorelSpace β] [T2Space β] [CompactSpace β] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+Berw/TheoremCVagueTightness.lean:518:17: warning: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+Berw/TheoremCVagueTightness.lean:579:0: warning: automatically included section variable(s) unused in theorem `Berw.measurable_disappearanceFinitePointMeasure`:
+  [TopologicalSpace β]
+  [BorelSpace β]
+  [T2Space β]
+  [CompactSpace β]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [TopologicalSpace β] [BorelSpace β] [T2Space β] [CompactSpace β] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'Berw.continuous_openOnePoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.locallyCompactSpace_theoremCVagueRegion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.isCompact_vagueMassBounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.measurable_familyDeath' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.measurable_disappearanceVagueCoordinates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.exists_uniform_disappearanceVagueCoordinates_exception' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.isTightMeasureSet_disappearanceVagueCoordinates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.exists_isTightMeasureSet_disappearanceVagueCoordinates' depends on axioms: [propext, Classical.choice, Quot.sound]
+Berw/TheoremCVagueTightness.lean:782:12: warning: This simp argument is unused:
+  Set.indicator_of_notMem hz
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hzinf, hg]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Berw.vagueIntegral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.continuous_vagueIntegral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.vagueIntegral_vagueOfFiniteMeasure' depends on axioms: [propext, Classical.choice, Quot.sound]
+Berw/TheoremCVagueTightness.lean:862:0: warning: automatically included section variable(s) unused in theorem `Berw.exists_theoremCVagueRegion_tsupport`:
+  [MeasurableSpace β]
+  [BorelSpace β]
+  [T2Space β]
+  [MeasurableSingletonClass β]
+  [CompactSpace β]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [MeasurableSpace β] [BorelSpace β] [T2Space β] [MeasurableSingletonClass β] [CompactSpace β] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'Berw.exists_theoremCVagueRegion_tsupport' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.exists_vagueIntegral_vagueOfFiniteMeasure_of_hasCompactSupport' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Berw.isTightMeasureSet_disappearanceVagueCoordinates.{u_1} {β : Type u_1} [TopologicalSpace β] [MeasurableSpace β]
+  [BorelSpace β] [T2Space β] [MeasurableSingletonClass β] [CompactSpace β] {p M lam : ℝ} (hp : 0 < p) (hp1 : p < 1)
+  (hM : 0 < M) (hlam : 0 < lam) (hroot : p * (Real.exp lam - 1) = lam) (a : ℕ → ℝ)
+  (ha : Filter.Tendsto a Filter.atTop Filter.atTop) (ha_le : ∀ (m : ℕ), a m ≤ ↑(m + 1)) (J : ℕ → Finset ℕ)
+  (hJ : ∀ (m j : ℕ), j ∈ J m → 1 ≤ j ∧ j ≤ m + 1) (pos : (m : ℕ) → Fin (m + 1) → β)
+  (hV : ∀ (m : ℕ), ∑ j ∈ J m, Berw.weight p lam (↑j / ↑(m + 1)) ≤ M * a m) :
+  MeasureTheory.IsTightMeasureSet
+    (Set.range fun m =>
+      MeasureTheory.Measure.map (fun ξ => Berw.disappearanceVagueCoordinates ξ (pos m) lam (↑(m + 1)) (a m))
+        (Berw.selectedBerwPathMeasure ⋯ ⋯ m (J m)))
+Berw.exists_isTightMeasureSet_disappearanceVagueCoordinates.{u_1} {β : Type u_1} [TopologicalSpace β]
+  [MeasurableSpace β] [BorelSpace β] [T2Space β] [MeasurableSingletonClass β] [CompactSpace β] {p M : ℝ} (hp : 0 < p)
+  (hp1 : p < 1) (hM : 0 < M) (a : ℕ → ℝ) (ha : Filter.Tendsto a Filter.atTop Filter.atTop)
+  (ha_le : ∀ (m : ℕ), a m ≤ ↑(m + 1)) (J : ℕ → Finset ℕ) (hJ : ∀ (m j : ℕ), j ∈ J m → 1 ≤ j ∧ j ≤ m + 1)
+  (pos : (m : ℕ) → Fin (m + 1) → β) :
+  ∃ lam,
+    0 < lam ∧
+      p * (Real.exp lam - 1) = lam ∧
+        ((∀ (m : ℕ), ∑ j ∈ J m, Berw.weight p lam (↑j / ↑(m + 1)) ≤ M * a m) →
+          MeasureTheory.IsTightMeasureSet
+            (Set.range fun m =>
+              MeasureTheory.Measure.map (fun ξ => Berw.disappearanceVagueCoordinates ξ (pos m) lam (↑(m + 1)) (a m))
+                (Berw.selectedBerwPathMeasure ⋯ ⋯ m (J m))))
+Berw.exists_uniform_disappearanceVagueCoordinates_exception.{u_1} {β : Type u_1} [TopologicalSpace β]
+  [MeasurableSpace β] [BorelSpace β] [T2Space β] [MeasurableSingletonClass β] [CompactSpace β] {p M lam : ℝ}
+  (hp : 0 < p) (hp1 : p < 1) (hM : 0 < M) (hlam : 0 < lam) (hroot : p * (Real.exp lam - 1) = lam) (a : ℕ → ℝ)
+  (ha : Filter.Tendsto a Filter.atTop Filter.atTop) (ha_le : ∀ (m : ℕ), a m ≤ ↑(m + 1)) (J : ℕ → Finset ℕ)
+  (hJ : ∀ (m j : ℕ), j ∈ J m → 1 ≤ j ∧ j ≤ m + 1) (pos : (m : ℕ) → Fin (m + 1) → β)
+  (hV : ∀ (m : ℕ), ∑ j ∈ J m, Berw.weight p lam (↑j / ↑(m + 1)) ≤ M * a m) {ε : ℝ} (hε : 0 < ε) :
+  ∃ K,
+    ∀ (m : ℕ),
+      (Berw.selectedBerwPathMeasure ⋯ ⋯ m (J m))
+          {ξ |
+            ∃ k, ↑(K k) < Berw.vagueAliveMass (Berw.disappearanceVagueCoordinates ξ (pos m) lam (↑(m + 1)) (a m) k)} ≤
+        ENNReal.ofReal ε
+Berw.exists_vagueIntegral_vagueOfFiniteMeasure_of_hasCompactSupport.{u_1} {β : Type u_1} [TopologicalSpace β]
+  [MeasurableSpace β] [BorelSpace β] [T2Space β] [MeasurableSingletonClass β] [CompactSpace β]
+  (f : BoundedContinuousFunction (β × WithTop ℝ) ℝ) (hf : HasCompactSupport ⇑f)
+  (μ : MeasureTheory.FiniteMeasure (β × WithTop ℝ)) :
+  ∃ k g,
+    ∃ (hg : g OnePoint.infty = 0),
+      Berw.vagueIntegral g hg (Berw.vagueOfFiniteMeasure (Berw.theoremCVagueRegion k) μ) =
+        ∫ (z : β × WithTop ℝ), f z ∂↑μ
+BUILD Berw/TheoremCVagueAssembly
+'Berw.laplaceAlgebra_separatesPoints' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.eq_one_or_eq_laplaceExpNeg_of_mem_closure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.tendsto_integral_laplaceAlgebra' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.ProbabilityMeasure.tendsto_of_tight_of_laplace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.finiteMeasureIntegralTest_separates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.ProbabilityMeasure.tendsto_of_tight_of_finiteMeasure_laplace' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Berw.adapted_familyCount' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.measurable_familyDeath_giry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.measurable_rescaledDeathTime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.measurable_disappearancePointMeasure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.measurable_disappearanceFinitePointMeasureGiry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.integral_disappearanceFinitePointMeasureGiryLaw_exp_neg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Berw.tendsto_selectedDisappearanceFiniteMeasureLawSeq' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD Berw/GlobalMarkedPPP
+Berw/GlobalMarkedPPP.lean:39:0: warning: automatically included section variable(s) unused in theorem `Berw.measurable_sigmaFinitePPPConfiguration`:
+  [Inhabited X]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Inhabited X] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+Berw/GlobalMarkedPPP.lean:67:0: warning: automatically included section variable(s) unused in theorem `Berw.measurable_sigmaFinitePPPProduct`:
+  [Inhabited X]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Inhabited X] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+Berw/GlobalMarkedPPP.lean:164:0: warning: automatically included section variable(s) unused in theorem `Berw.ae_finitePPPBase_count_zero_or_marks_mem`:
+  [MeasurableSingletonClass X]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [MeasurableSingletonClass X] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+Berw/GlobalMarkedPPP.lean:217:0: warning: automatically included section variable(s) unused in theorem `Berw.finitePPPProduct_eq_one_of_count_zero_or_marks_mem`:
+  [MeasurableSpace X]
+  [MeasurableSingletonClass X]
+  [Inhabited X]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [MeasurableSpace X] [MeasurableSingletonClass X] [Inhabited X] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+Berw/GlobalMarkedPPP.lean:227:0: warning: automatically included section variable(s) unused in theorem `Berw.lintegral_finitePPPConfiguration_eq_zero_of_count_zero_or_marks_mem`:
+  [Inhabited X]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Inhabited X] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+Berw/GlobalMarkedPPP.lean:381:6: warning: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+Berw/GlobalMarkedPPP.lean:343:0: warning: automatically included section variable(s) unused in theorem `Berw.sigmaFinitePPPConfiguration_void_indicator_eq_product`:
+  [MeasurableSingletonClass X]
+  [Inhabited X]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [MeasurableSingletonClass X] [Inhabited X] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+Berw/GlobalMarkedPPP.lean:440:0: warning: automatically included section variable(s) unused in theorem `Berw.ae_mem_support_of_restrict_eq_self`:
+  [MeasurableSingletonClass X]
+  [Inhabited X]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [MeasurableSingletonClass X] [Inhabited X] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+Berw/GlobalMarkedPPP.lean:514:0: warning: automatically included section variable(s) unused in theorem `Berw.measureReal_sum_eq_sum_range`:
+  [MeasurableSingletonClass X]
+  [Inhabited X]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [MeasurableSingletonClass X] [Inhabited X] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+Berw/GlobalMarkedPPP.lean:643:14: warning: Unused tactic linter: `push_cast` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Berw/GlobalMarkedPPP.lean:649:14: warning: Unused tactic linter: `push_cast` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Berw/GlobalMarkedPPP.lean:733:0: warning: automatically included section variable(s) unused in theorem `Berw.restrict_theoremCIntensitySlab_support`:
+  [MeasurableSingletonClass β]
+  [Inhabited β]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [MeasurableSingletonClass β] [Inhabited β] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+Berw/GlobalMarkedPPP.lean:800:0: warning: automatically included section variable(s) unused in theorem `Berw.theoremCIntensity_real_prod_Ioi`:
+  [MeasurableSingletonClass β]
+  [Inhabited β]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [MeasurableSingletonClass β] [Inhabited β] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+Berw/GlobalMarkedPPP.lean:826:0: warning: automatically included section variable(s) unused in theorem `Berw.theoremCIntensity_real_top`:
+  [MeasurableSingletonClass β]
+  [Inhabited β]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [MeasurableSingletonClass β] [Inhabited β] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+Berw/GlobalMarkedPPP.lean:828:45: warning: This simp argument is unused:
+  measureReal_prod_prod
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [theoremCIntensity, Measure.real_def]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Berw/GlobalMarkedPPP.lean:877:0: warning: automatically included section variable(s) unused in theorem `Berw.measurable_sigmaFinitePPPInitialConfiguration`:
+  [MeasurableSingletonClass X]
+  [Inhabited X]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [MeasurableSingletonClass X] [Inhabited X] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+Berw/GlobalMarkedPPP.lean:898:0: warning: automatically included section variable(s) unused in theorem `Berw.measurable_measure_restrict`:
+  [MeasurableSingletonClass X]
+  [Inhabited X]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [MeasurableSingletonClass X] [Inhabited X] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+Berw/GlobalMarkedPPP.lean:907:0: warning: automatically included section variable(s) unused in theorem `Berw.restrict_sigmaFinitePPPConfiguration_eq_initial`:
+  [MeasurableSingletonClass X]
+  [Inhabited X]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [MeasurableSingletonClass X] [Inhabited X] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+Berw/GlobalMarkedPPP.lean:957:0: warning: automatically included section variable(s) unused in theorem `Berw.sigmaFinitePPPInitialConfiguration_envelope_eq_product`:
+  [Inhabited X]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Inhabited X] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+Berw/GlobalMarkedPPP.lean:1068:0: warning: automatically included section variable(s) unused in theorem `Berw.measurableSet_theoremCIntegerUpperRegion`:
+  [MeasurableSingletonClass β]
+  [Inhabited β]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [MeasurableSingletonClass β] [Inhabited β] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+Berw/GlobalMarkedPPP.lean:1072:0: warning: automatically included section variable(s) unused in theorem `Berw.theoremCIntegerUpperRegion_slabs`:
+  [MeasurableSpace β]
+  [MeasurableSingletonClass β]
+  [Inhabited β]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [MeasurableSpace β] [MeasurableSingletonClass β] [Inhabited β] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+Berw/GlobalMarkedPPP.lean:1159:33: warning: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+Berw/GlobalMarkedPPP.lean:1183:0: warning: automatically included section variable(s) unused in theorem `Berw.sigmaFinitePPPInitialConfiguration_univ_ne_top`:
+  [MeasurableSingletonClass X]
+  [Inhabited X]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [MeasurableSingletonClass X] [Inhabited X] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+Berw/GlobalMarkedPPP.lean:1240:31: warning: Variable name `hA` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hA
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+BUILD Berw/R16GlobalCox
+'Berw.poissonSuperpositionKernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.poissonSuperpositionLaw_voidEvent_of_hasSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.poissonSuperpositionLaw_voidEvent_eq_zero_of_not_summable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Berw.sigmaFinitePoissonLaw_real_voidEvent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.sigmaFinitePoissonLaw_voidEvent_of_infinite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.isMarkovKernel_r16GlobalCoxKernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.isProbabilityMeasure_r16GlobalCoxPointLaw' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.r16GlobalCoxPointLaw_real_voidEvent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.r16GlobalCoxPointLaw_real_voidEvent_isCompact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.r16GlobalCoxPointLaw_real_rectangle_void' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.ae_r16GlobalCoxPointLaw_top_void' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.r16GlobalCoxPointLaw_void_univ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.r16GlobalCoxPointLaw_real_void_univ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.beta_smul_coxPositionLaw' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.ae_r16_conditional_intensity_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD Berw/R16DisappearanceTransport
+Berw/R16DisappearanceTransport.lean:46:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+Berw/R16DisappearanceTransport.lean:181:38: warning: `Set.mem_diff` has been deprecated: Use `Set.mem_sdiff` instead
+Berw/R16DisappearanceTransport.lean:163:38: warning: This simp argument is unused:
+  Set.mem_iUnion
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Set.mem_ofPred_eq, Set.mem_iInter]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Berw.kernelAverage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.integral_kernelAverage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.tendsto_kernelAverage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.measurableSet_familyDeath_le_nat_forSwitched' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.measurableSet_familyDeath_lt_nat_forSwitched' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.measurable_familyDeath_forSwitched' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.measurable_rescaledDeathTime_forSwitched' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.measurable_disappearancePointMeasure_forSwitched' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.switchedDisappearanceKernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.switchedDisappearanceKernel_eq_map_berwPathMeasure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.switchedDisappearanceLaw' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.isProbabilityMeasure_switchedDisappearanceLaw' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.kernelAverage_switchedDisappearanceKernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.isMarkovKernel_switchedDisappearanceKernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.integral_switchedDisappearanceKernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.tendstoInDistribution_switchedDisappearance_of_conditional' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+BUILD Berw/R16ActualCoxTransport
+'Berw.tendstoInDistribution_switchedDisappearance_to_r16GlobalCox' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Berw.tendsto_switchedDisappearanceLaw_to_r16GlobalCox' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.kernelAverage_r16GlobalCoxKernel_toMeasure' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD Berw/R16SwitchedProfile
+Berw/R16SwitchedProfile.lean:99:59: warning: This simp argument is unused:
+  smul_eq_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [integral_smul_nnreal_measure, integral_dirac]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Berw.switchedActiveIndices' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.mem_switchedActiveIndices_add_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.selectedInitialWindow_switchedActiveIndices' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.switchedActiveIndices_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.selectedBerwPathMeasure_switchedActiveIndices' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.initialPositionWeights_switchedActiveIndices' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.integral_empiricalMeasure_bcf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.initialProfileFiniteMeasure_switchedActiveIndices' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.scale_mul_mass_initialProfileFiniteMeasure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.exists_positive_scale_weight_bound_of_initialProfile_tendsto' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Berw.ae_tendsto_initialProfile_switchedActiveIndices' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD Berw/R16FiniteTailLimit
+'Berw.exists_lambda_ae_tendsto_switched_selectedThreshold_markedLaplace' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Berw.exists_lambda_ae_tendsto_switched_joint_selectedThreshold_markedLaplace' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+BUILD Berw/R16VagueTightness
+'Berw.exists_lambda_ae_isTightMeasureSet_switchedDisappearanceVagueCoordinates' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+BUILD Berw/R16ConditionalPackage
+'Berw.exists_lambda_ae_switched_tightness_and_joint_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD Berw/R16IntensityAlignment
+Berw/R16IntensityAlignment.lean:63:24: warning: This simp argument is unused:
+  mul_assoc
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [smul_smul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Berw.coxPositionProfile_toMeasure_eq_mass_smul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.ae_coxCountRate_smul_coxPositionLaw_eq_weighted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.ae_coxCountRate_smul_r16BaseIntensity_eq_theoremCIntensity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+BUILD Berw/R16HighestTransfer
+Berw/R16HighestTransfer.lean:111:4: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+Berw/R16HighestTransfer.lean:222:18: warning: Variable name `hlambda` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hlambda
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Berw/R16HighestTransfer.lean:255:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+Berw/R16HighestTransfer.lean:257:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+Berw/R16HighestTransfer.lean:260:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+Berw/R16HighestTransfer.lean:326:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+'Berw.isTightMeasureSet_range_map_of_tendstoInDistribution_varying' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Berw.tendsto_integral_comp_of_tendstoInDistribution_varying' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.tendstoInDistribution_pair_of_tendstoInDistribution_varying' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Berw.tendstoInDistribution_count_highest_triple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.weightedProfile_fullLimit_mass_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.highestPointLaw_fullLimit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.highestPointLaw_fullLimit_standard_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.map_fullLimit_r16Triple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.r16ConditionalHighestLaw' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.tendstoInDistribution_r16Triple_of_highest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.map_r16ConditionalHighestLaw_triple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.gumbelHeightMeasure_one_eq_standardGumbelMeasure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.map_fullLimit_r16Triple_standardGumbel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.realHighestDisappearancePair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.realHighestDisappearancePair_of_absorption' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.ae_tendstoInDistribution_r16Triple_of_highest' depends on axioms: [propext, Classical.choice, Quot.sound]
 BUILD Berw/External
 BUILD Berw/Audit
 'Berw.B_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
@@ -2305,6 +2914,207 @@ BUILD Berw/Audit
 'Berw.integral_theoremCPointProcessAbove_exp_neg_full' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Berw.ae_theoremCPointProcessAbove_top_void' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Berw.exists_integral_theoremCPointProcessAbove_exp_neg_full' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.tendstoInDistribution_nonnegative_of_joint_laplace_of_tight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Berw.tendsto_probabilityMeasure_nonnegativeVector_of_laplace_of_tight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Berw.nonnegLaplacePolynomial_separatesPoints' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.tendsto_integral_bcf_of_tendstoInDistribution' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.tendstoInDistribution_cubeCoordinates_of_nonneg_joint_laplace' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Berw.cubeExpNeg_prod_pow_eq_exp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.dist_integral_le_norm_sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.tendsto_probabilityMeasure_of_dense_subalgebra' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.unitCubePolynomialAlgHom_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.unitCubePolynomialSubalgebra_separatesPoints' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.tendstoInDistribution_unitCube_of_polynomial_integrals' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.integral_markedTailTest_le_card_marksAbove' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.markedTailTest_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.measurable_integral_markedTailTest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.measurable_actualTailVector' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.measurable_familyDeath_compactLimit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.tailFWithTop_combined' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.markedTailTest_combined' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.integral_disappearance_markedTailTest_combined' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.tendsto_joint_selectedThreshold_markedLaplace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.sum_initialPositionWeights' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.initialPositionWeights_le_one_of_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.normalizedSelectedThresholdQ_secondMoment_le_inv_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.tendsto_selectedThreshold_markedLaplace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.continuous_openOnePoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.locallyCompactSpace_theoremCVagueRegion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.isCompact_vagueMassBounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.measurable_familyDeath' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.measurable_disappearanceVagueCoordinates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.exists_uniform_disappearanceVagueCoordinates_exception' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.isTightMeasureSet_disappearanceVagueCoordinates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.exists_isTightMeasureSet_disappearanceVagueCoordinates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.vagueIntegral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.continuous_vagueIntegral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.vagueIntegral_vagueOfFiniteMeasure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.exists_theoremCVagueRegion_tsupport' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.exists_vagueIntegral_vagueOfFiniteMeasure_of_hasCompactSupport' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Berw.laplaceAlgebra_separatesPoints' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.eq_one_or_eq_laplaceExpNeg_of_mem_closure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.tendsto_integral_laplaceAlgebra' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.ProbabilityMeasure.tendsto_of_tight_of_laplace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.finiteMeasureIntegralTest_separates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.ProbabilityMeasure.tendsto_of_tight_of_finiteMeasure_laplace' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Berw.adapted_familyCount' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.measurable_rescaledDeathTime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.measurable_disappearancePointMeasure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.measurable_disappearanceFinitePointMeasureGiry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.integral_disappearanceFinitePointMeasureGiryLaw_exp_neg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Berw.tendsto_selectedDisappearanceFiniteMeasureLawSeq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.poissonSuperpositionKernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.poissonSuperpositionLaw_voidEvent_of_hasSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.poissonSuperpositionLaw_voidEvent_eq_zero_of_not_summable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Berw.sigmaFinitePoissonLaw_real_voidEvent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.sigmaFinitePoissonLaw_voidEvent_of_infinite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.isMarkovKernel_r16GlobalCoxKernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.isProbabilityMeasure_r16GlobalCoxPointLaw' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.r16GlobalCoxPointLaw_real_voidEvent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.r16GlobalCoxPointLaw_real_voidEvent_isCompact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.r16GlobalCoxPointLaw_real_rectangle_void' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.ae_r16GlobalCoxPointLaw_top_void' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.r16GlobalCoxPointLaw_void_univ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.r16GlobalCoxPointLaw_real_void_univ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.beta_smul_coxPositionLaw' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.ae_r16_conditional_intensity_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.kernelAverage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.integral_kernelAverage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.tendsto_kernelAverage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.measurableSet_familyDeath_le_nat_forSwitched' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.measurableSet_familyDeath_lt_nat_forSwitched' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.measurable_familyDeath_forSwitched' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.measurable_rescaledDeathTime_forSwitched' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.measurable_disappearancePointMeasure_forSwitched' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.switchedDisappearanceKernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.switchedDisappearanceKernel_eq_map_berwPathMeasure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.switchedDisappearanceLaw' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.isProbabilityMeasure_switchedDisappearanceLaw' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.kernelAverage_switchedDisappearanceKernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.isMarkovKernel_switchedDisappearanceKernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.integral_switchedDisappearanceKernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.tendstoInDistribution_switchedDisappearance_of_conditional' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Berw.tendstoInDistribution_switchedDisappearance_to_r16GlobalCox' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Berw.tendsto_switchedDisappearanceLaw_to_r16GlobalCox' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.kernelAverage_r16GlobalCoxKernel_toMeasure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.switchedActiveIndices' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.mem_switchedActiveIndices_add_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.selectedInitialWindow_switchedActiveIndices' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.switchedActiveIndices_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.selectedBerwPathMeasure_switchedActiveIndices' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.initialPositionWeights_switchedActiveIndices' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.integral_empiricalMeasure_bcf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.initialProfileFiniteMeasure_switchedActiveIndices' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.scale_mul_mass_initialProfileFiniteMeasure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.exists_positive_scale_weight_bound_of_initialProfile_tendsto' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Berw.ae_tendsto_initialProfile_switchedActiveIndices' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.exists_lambda_ae_tendsto_switched_selectedThreshold_markedLaplace' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Berw.exists_lambda_ae_tendsto_switched_joint_selectedThreshold_markedLaplace' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Berw.exists_lambda_ae_isTightMeasureSet_switchedDisappearanceVagueCoordinates' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Berw.exists_lambda_ae_switched_tightness_and_joint_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.coxPositionProfile_toMeasure_eq_mass_smul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.ae_coxCountRate_smul_coxPositionLaw_eq_weighted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.ae_coxCountRate_smul_r16BaseIntensity_eq_theoremCIntensity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Berw.isTightMeasureSet_range_map_of_tendstoInDistribution_varying' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Berw.tendsto_integral_comp_of_tendstoInDistribution_varying' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.tendstoInDistribution_pair_of_tendstoInDistribution_varying' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Berw.tendstoInDistribution_count_highest_triple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.weightedProfile_fullLimit_mass_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.highestPointLaw_fullLimit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.highestPointLaw_fullLimit_standard_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.map_fullLimit_r16Triple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.r16ConditionalHighestLaw' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.tendstoInDistribution_r16Triple_of_highest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.map_r16ConditionalHighestLaw_triple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.gumbelHeightMeasure_one_eq_standardGumbelMeasure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.map_fullLimit_r16Triple_standardGumbel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.realHighestDisappearancePair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.realHighestDisappearancePair_of_absorption' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.ae_tendstoInDistribution_r16Triple_of_highest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.markedTailTest_eq_sum_strictTailIndicator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.tailStaircase_eq_markedTailTest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.integral_disappearancePointMeasure_tailStaircase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.integral_disappearancePointMeasure_tailStaircase_eq_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Berw.measurable_strictTailIndicator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.measurable_tailStaircase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.measurable_step2Staircase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.step2Staircase_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.hasCompactSupport_step2Staircase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.tendsto_integral_BCF_of_tendstoInDistribution_eqOn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.tendsto_integral_exp_neg_of_tendstoInDistribution_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Berw.tendsto_integral_exp_neg_sum_of_tendstoInDistribution' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.nnDotProduct_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.continuous_nnDotProduct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.nnLaplaceBCF_eq_exp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.nnLaplaceBCF_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.nnLaplaceBCF_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.nnDotProduct_single' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.mem_span_of_mem_nnLaplaceAlgebra' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.isTightMeasureSet_range_of_nn_coordinate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.tendstoInDistribution_nn_of_laplace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.tendstoInDistribution_nn_of_laplace_of_coordinate_tight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Berw.tendsto_integral_exp_neg_sum_nn_of_laplace_of_coordinate_tight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Berw.sigmaFinitePPPLaw' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.integral_sigmaFinitePPPLaw_exp_neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.sigmaFinitePPPLaw_real_void' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.map_restrict_sigmaFinitePPPLaw' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.integral_sigmaFinitePPPInitialLaw_exp_neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.theoremCGlobalPointProcess' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.integral_theoremCGlobalPointProcess_exp_neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.theoremCGlobalPointProcess_real_void_of_subset_Ioi' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.theoremCGlobalPointProcess_real_rectangle_void' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.ae_theoremCGlobalPointProcess_top_void' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.map_restrict_theoremCGlobalPointProcess_integer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.sum_range_theoremCIntensitySlab_integer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.integral_map_restrict_theoremCGlobalPointProcess_integer_exp_neg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Berw.map_restrict_theoremCGlobalPointProcess_integer_real_void' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Berw.ae_sigmaFinitePPPLaw_ne_top' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.ae_theoremCGlobalPointProcess_ne_top_of_subset_Ioi' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.measurable_rescaledDeathTime_compactLimit' depends on axioms: [propext, Classical.choice, Quot.sound]
 BUILD Berw
 AUDIT Berw/Audit.lean
 'Berw.B_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
@@ -3120,6 +3930,207 @@ AUDIT Berw/Audit.lean
 'Berw.integral_theoremCPointProcessAbove_exp_neg_full' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Berw.ae_theoremCPointProcessAbove_top_void' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Berw.exists_integral_theoremCPointProcessAbove_exp_neg_full' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.tendstoInDistribution_nonnegative_of_joint_laplace_of_tight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Berw.tendsto_probabilityMeasure_nonnegativeVector_of_laplace_of_tight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Berw.nonnegLaplacePolynomial_separatesPoints' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.tendsto_integral_bcf_of_tendstoInDistribution' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.tendstoInDistribution_cubeCoordinates_of_nonneg_joint_laplace' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Berw.cubeExpNeg_prod_pow_eq_exp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.dist_integral_le_norm_sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.tendsto_probabilityMeasure_of_dense_subalgebra' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.unitCubePolynomialAlgHom_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.unitCubePolynomialSubalgebra_separatesPoints' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.tendstoInDistribution_unitCube_of_polynomial_integrals' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.integral_markedTailTest_le_card_marksAbove' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.markedTailTest_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.measurable_integral_markedTailTest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.measurable_actualTailVector' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.measurable_familyDeath_compactLimit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.tailFWithTop_combined' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.markedTailTest_combined' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.integral_disappearance_markedTailTest_combined' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.tendsto_joint_selectedThreshold_markedLaplace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.sum_initialPositionWeights' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.initialPositionWeights_le_one_of_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.normalizedSelectedThresholdQ_secondMoment_le_inv_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.tendsto_selectedThreshold_markedLaplace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.continuous_openOnePoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.locallyCompactSpace_theoremCVagueRegion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.isCompact_vagueMassBounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.measurable_familyDeath' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.measurable_disappearanceVagueCoordinates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.exists_uniform_disappearanceVagueCoordinates_exception' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.isTightMeasureSet_disappearanceVagueCoordinates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.exists_isTightMeasureSet_disappearanceVagueCoordinates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.vagueIntegral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.continuous_vagueIntegral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.vagueIntegral_vagueOfFiniteMeasure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.exists_theoremCVagueRegion_tsupport' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.exists_vagueIntegral_vagueOfFiniteMeasure_of_hasCompactSupport' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Berw.laplaceAlgebra_separatesPoints' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.eq_one_or_eq_laplaceExpNeg_of_mem_closure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.tendsto_integral_laplaceAlgebra' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.ProbabilityMeasure.tendsto_of_tight_of_laplace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.finiteMeasureIntegralTest_separates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.ProbabilityMeasure.tendsto_of_tight_of_finiteMeasure_laplace' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Berw.adapted_familyCount' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.measurable_rescaledDeathTime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.measurable_disappearancePointMeasure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.measurable_disappearanceFinitePointMeasureGiry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.integral_disappearanceFinitePointMeasureGiryLaw_exp_neg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Berw.tendsto_selectedDisappearanceFiniteMeasureLawSeq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.poissonSuperpositionKernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.poissonSuperpositionLaw_voidEvent_of_hasSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.poissonSuperpositionLaw_voidEvent_eq_zero_of_not_summable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Berw.sigmaFinitePoissonLaw_real_voidEvent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.sigmaFinitePoissonLaw_voidEvent_of_infinite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.isMarkovKernel_r16GlobalCoxKernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.isProbabilityMeasure_r16GlobalCoxPointLaw' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.r16GlobalCoxPointLaw_real_voidEvent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.r16GlobalCoxPointLaw_real_voidEvent_isCompact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.r16GlobalCoxPointLaw_real_rectangle_void' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.ae_r16GlobalCoxPointLaw_top_void' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.r16GlobalCoxPointLaw_void_univ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.r16GlobalCoxPointLaw_real_void_univ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.beta_smul_coxPositionLaw' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.ae_r16_conditional_intensity_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.kernelAverage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.integral_kernelAverage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.tendsto_kernelAverage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.measurableSet_familyDeath_le_nat_forSwitched' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.measurableSet_familyDeath_lt_nat_forSwitched' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.measurable_familyDeath_forSwitched' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.measurable_rescaledDeathTime_forSwitched' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.measurable_disappearancePointMeasure_forSwitched' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.switchedDisappearanceKernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.switchedDisappearanceKernel_eq_map_berwPathMeasure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.switchedDisappearanceLaw' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.isProbabilityMeasure_switchedDisappearanceLaw' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.kernelAverage_switchedDisappearanceKernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.isMarkovKernel_switchedDisappearanceKernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.integral_switchedDisappearanceKernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.tendstoInDistribution_switchedDisappearance_of_conditional' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Berw.tendstoInDistribution_switchedDisappearance_to_r16GlobalCox' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Berw.tendsto_switchedDisappearanceLaw_to_r16GlobalCox' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.kernelAverage_r16GlobalCoxKernel_toMeasure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.switchedActiveIndices' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.mem_switchedActiveIndices_add_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.selectedInitialWindow_switchedActiveIndices' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.switchedActiveIndices_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.selectedBerwPathMeasure_switchedActiveIndices' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.initialPositionWeights_switchedActiveIndices' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.integral_empiricalMeasure_bcf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.initialProfileFiniteMeasure_switchedActiveIndices' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.scale_mul_mass_initialProfileFiniteMeasure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.exists_positive_scale_weight_bound_of_initialProfile_tendsto' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Berw.ae_tendsto_initialProfile_switchedActiveIndices' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.exists_lambda_ae_tendsto_switched_selectedThreshold_markedLaplace' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Berw.exists_lambda_ae_tendsto_switched_joint_selectedThreshold_markedLaplace' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Berw.exists_lambda_ae_isTightMeasureSet_switchedDisappearanceVagueCoordinates' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Berw.exists_lambda_ae_switched_tightness_and_joint_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.coxPositionProfile_toMeasure_eq_mass_smul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.ae_coxCountRate_smul_coxPositionLaw_eq_weighted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.ae_coxCountRate_smul_r16BaseIntensity_eq_theoremCIntensity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Berw.isTightMeasureSet_range_map_of_tendstoInDistribution_varying' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Berw.tendsto_integral_comp_of_tendstoInDistribution_varying' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.tendstoInDistribution_pair_of_tendstoInDistribution_varying' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Berw.tendstoInDistribution_count_highest_triple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.weightedProfile_fullLimit_mass_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.highestPointLaw_fullLimit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.highestPointLaw_fullLimit_standard_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.map_fullLimit_r16Triple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.r16ConditionalHighestLaw' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.tendstoInDistribution_r16Triple_of_highest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.map_r16ConditionalHighestLaw_triple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.gumbelHeightMeasure_one_eq_standardGumbelMeasure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.map_fullLimit_r16Triple_standardGumbel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.realHighestDisappearancePair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.realHighestDisappearancePair_of_absorption' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.ae_tendstoInDistribution_r16Triple_of_highest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.markedTailTest_eq_sum_strictTailIndicator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.tailStaircase_eq_markedTailTest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.integral_disappearancePointMeasure_tailStaircase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.integral_disappearancePointMeasure_tailStaircase_eq_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Berw.measurable_strictTailIndicator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.measurable_tailStaircase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.measurable_step2Staircase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.step2Staircase_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.hasCompactSupport_step2Staircase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.tendsto_integral_BCF_of_tendstoInDistribution_eqOn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.tendsto_integral_exp_neg_of_tendstoInDistribution_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Berw.tendsto_integral_exp_neg_sum_of_tendstoInDistribution' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.nnDotProduct_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.continuous_nnDotProduct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.nnLaplaceBCF_eq_exp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.nnLaplaceBCF_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.nnLaplaceBCF_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.nnDotProduct_single' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.mem_span_of_mem_nnLaplaceAlgebra' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.isTightMeasureSet_range_of_nn_coordinate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.tendstoInDistribution_nn_of_laplace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.tendstoInDistribution_nn_of_laplace_of_coordinate_tight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Berw.tendsto_integral_exp_neg_sum_nn_of_laplace_of_coordinate_tight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Berw.sigmaFinitePPPLaw' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.integral_sigmaFinitePPPLaw_exp_neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.sigmaFinitePPPLaw_real_void' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.map_restrict_sigmaFinitePPPLaw' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.integral_sigmaFinitePPPInitialLaw_exp_neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.theoremCGlobalPointProcess' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.integral_theoremCGlobalPointProcess_exp_neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.theoremCGlobalPointProcess_real_void_of_subset_Ioi' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.theoremCGlobalPointProcess_real_rectangle_void' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.ae_theoremCGlobalPointProcess_top_void' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.map_restrict_theoremCGlobalPointProcess_integer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.sum_range_theoremCIntensitySlab_integer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.integral_map_restrict_theoremCGlobalPointProcess_integer_exp_neg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Berw.map_restrict_theoremCGlobalPointProcess_integer_real_void' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Berw.ae_sigmaFinitePPPLaw_ne_top' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.ae_theoremCGlobalPointProcess_ne_top_of_subset_Ioi' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.measurable_rescaledDeathTime_compactLimit' depends on axioms: [propext, Classical.choice, Quot.sound]
 FORBIDDEN-TOKEN SCAN
 PASS: no sorry/admit/native_decide/axiom tokens in Lean sources
 PASS: clean build and axiom audit completed

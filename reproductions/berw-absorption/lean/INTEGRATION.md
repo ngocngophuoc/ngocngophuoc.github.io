@@ -181,3 +181,21 @@ All eight submissions of `smxq8u1ze` were independently read, compiled and axiom
 The coordinator additionally added `R18Tail.lean`, sharing the canonical continuous root, constructing every finite tilt root and applying the union bound to the strict left/right event. Its two-sided source-form exponential estimate is centrally audited. A combined incremental build exposed no name conflicts; a clean full rebuild then passed with **781 records over 780 distinct declarations**, all standard-only and with a clean forbidden-token scan.
 
 **R18 is complete.** R3 still needs PMF/weak/compound-law and stochastic R12 identification; Theorem C needs global/vague convergence and highest-point transfer; R16 needs the full sigma-finite disappearance/triple limit. No main A/B/C package is complete.
+
+
+## Phase 8: global vague/PPP infrastructure and R16 transport
+
+Seven directions of `smxqbfyb1` were accepted after independent source proof review, private rebuild and source-fidelity checks. The eighth (arbitrary compact-support limit, m5/d4) was abandoned and remains open; it is not counted as a solution. Integrated modules and principal scopes:
+
+- `R16HighestTransfer.lean`: varying-source Slutsky, conditional highest/triple law and finite-absorption last-label pair, 16 audits.
+- `TheoremCFiniteStaircase.lean`: exact signed staircase representations and genuine finite-coordinate tightness/Laplace convergence, 23 main records.
+- `TheoremCVagueAssembly.lean`: tight separating-Laplace criterion on Polish/Borel spaces and actual Giry/extinction measurability, 13 audits.
+- `R16GlobalCox.lean`: shared-history sigma-finite Cox construction and void formulas, 15 audits.
+- `GlobalMarkedPPP.lean`: global sigma-finite marked PPP, compact-support Laplace, bounded-below void/local-finiteness and integer projective restrictions, 16 audits.
+- `TheoremCVagueTightness.lean`: genuine cemetery-free projective tightness, 13 audits.
+- `TheoremCCompactLimit.lean`: compatible finite-tail/joint transforms and measurable-vector interfaces, followed by the seven-module R16 disappearance/profile/conditional-transport layer; m8's ordinary API remains available.
+- `CompactMoments.lean`: compact-cube polynomial moment convergence and tight nonnegative-vector Laplace criteria, 11 audits.
+
+Integration renamed only cross-module identifiers: `measurable_familyDeath_compactLimit`, `measurable_rescaledDeathTime_compactLimit`, `measurable_familyDeath_giry`, and `r16TransportWindowMeasurableSpace`; standalone imports received `Berw.` prefixes. All statement content is retained. A combined build and the complete clean 111-module rebuild passed with **938 records over 937 distinct declarations**, all standard-only, and the forbidden-token scan passes.
+
+The abandoned m5 latest file is deliberately excluded as a completed compact-support theorem: height-intensity evaluation and unknown-constant errors remain in its log. Arbitrary discontinuous compact-test convergence, full vague weak convergence, R16 `hC` and its actual spatial/triple limit remain open. No main A/B/C package is complete.

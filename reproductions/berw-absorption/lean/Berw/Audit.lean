@@ -64,6 +64,21 @@ import Berw.TheoremCSelectedAverage
 import Berw.R16SpatialPPP
 import Berw.TheoremCTightness
 import Berw.MarkedPPP
+import Berw.CompactMoments
+import Berw.TheoremCCompactLimit
+import Berw.TheoremCFiniteStaircase
+import Berw.TheoremCVagueTightness
+import Berw.TheoremCVagueAssembly
+import Berw.GlobalMarkedPPP
+import Berw.R16GlobalCox
+import Berw.R16DisappearanceTransport
+import Berw.R16ActualCoxTransport
+import Berw.R16SwitchedProfile
+import Berw.R16FiniteTailLimit
+import Berw.R16VagueTightness
+import Berw.R16ConditionalPackage
+import Berw.R16IntensityAlignment
+import Berw.R16HighestTransfer
 import Berw.External
 
 #print axioms Berw.B_zero
@@ -887,3 +902,161 @@ import Berw.External
 #print axioms Berw.integral_theoremCPointProcessAbove_exp_neg_full
 #print axioms Berw.ae_theoremCPointProcessAbove_top_void
 #print axioms Berw.exists_integral_theoremCPointProcessAbove_exp_neg_full
+
+#print axioms Berw.tendstoInDistribution_nonnegative_of_joint_laplace_of_tight
+#print axioms Berw.tendsto_probabilityMeasure_nonnegativeVector_of_laplace_of_tight
+#print axioms Berw.nonnegLaplacePolynomial_separatesPoints
+#print axioms Berw.tendsto_integral_bcf_of_tendstoInDistribution
+#print axioms Berw.tendstoInDistribution_cubeCoordinates_of_nonneg_joint_laplace
+#print axioms Berw.cubeExpNeg_prod_pow_eq_exp
+#print axioms Berw.dist_integral_le_norm_sub
+#print axioms Berw.tendsto_probabilityMeasure_of_dense_subalgebra
+#print axioms Berw.unitCubePolynomialAlgHom_apply
+#print axioms Berw.unitCubePolynomialSubalgebra_separatesPoints
+#print axioms Berw.tendstoInDistribution_unitCube_of_polynomial_integrals
+#print axioms Berw.integral_markedTailTest_le_card_marksAbove
+#print axioms Berw.markedTailTest_nonneg
+#print axioms Berw.measurable_integral_markedTailTest
+#print axioms Berw.measurable_actualTailVector
+#print axioms Berw.measurable_familyDeath_compactLimit
+#print axioms Berw.tailFWithTop_combined
+#print axioms Berw.markedTailTest_combined
+#print axioms Berw.integral_disappearance_markedTailTest_combined
+#print axioms Berw.tendsto_joint_selectedThreshold_markedLaplace
+#print axioms Berw.sum_initialPositionWeights
+#print axioms Berw.initialPositionWeights_le_one_of_root
+#print axioms Berw.normalizedSelectedThresholdQ_secondMoment_le_inv_scale
+#print axioms Berw.tendsto_selectedThreshold_markedLaplace
+#print axioms Berw.continuous_openOnePoint
+#print axioms Berw.locallyCompactSpace_theoremCVagueRegion
+#print axioms Berw.isCompact_vagueMassBounded
+#print axioms Berw.measurable_familyDeath
+#print axioms Berw.measurable_disappearanceVagueCoordinates
+#print axioms Berw.exists_uniform_disappearanceVagueCoordinates_exception
+#print axioms Berw.isTightMeasureSet_disappearanceVagueCoordinates
+#print axioms Berw.exists_isTightMeasureSet_disappearanceVagueCoordinates
+#print axioms Berw.vagueIntegral
+#print axioms Berw.continuous_vagueIntegral
+#print axioms Berw.vagueIntegral_vagueOfFiniteMeasure
+#print axioms Berw.exists_theoremCVagueRegion_tsupport
+#print axioms Berw.exists_vagueIntegral_vagueOfFiniteMeasure_of_hasCompactSupport
+#print axioms Berw.laplaceAlgebra_separatesPoints
+#print axioms Berw.eq_one_or_eq_laplaceExpNeg_of_mem_closure
+#print axioms Berw.tendsto_integral_laplaceAlgebra
+#print axioms Berw.ProbabilityMeasure.tendsto_of_tight_of_laplace
+#print axioms Berw.finiteMeasureIntegralTest_separates
+#print axioms Berw.ProbabilityMeasure.tendsto_of_tight_of_finiteMeasure_laplace
+#print axioms Berw.adapted_familyCount
+#print axioms Berw.measurable_rescaledDeathTime
+#print axioms Berw.measurable_disappearancePointMeasure
+#print axioms Berw.measurable_disappearanceFinitePointMeasureGiry
+#print axioms Berw.integral_disappearanceFinitePointMeasureGiryLaw_exp_neg
+#print axioms Berw.tendsto_selectedDisappearanceFiniteMeasureLawSeq
+#print axioms Berw.poissonSuperpositionKernel
+#print axioms Berw.poissonSuperpositionLaw_voidEvent_of_hasSum
+#print axioms Berw.poissonSuperpositionLaw_voidEvent_eq_zero_of_not_summable
+#print axioms Berw.sigmaFinitePoissonLaw_real_voidEvent
+#print axioms Berw.sigmaFinitePoissonLaw_voidEvent_of_infinite
+#print axioms Berw.isMarkovKernel_r16GlobalCoxKernel
+#print axioms Berw.isProbabilityMeasure_r16GlobalCoxPointLaw
+#print axioms Berw.r16GlobalCoxPointLaw_real_voidEvent
+#print axioms Berw.r16GlobalCoxPointLaw_real_voidEvent_isCompact
+#print axioms Berw.r16GlobalCoxPointLaw_real_rectangle_void
+#print axioms Berw.ae_r16GlobalCoxPointLaw_top_void
+#print axioms Berw.r16GlobalCoxPointLaw_void_univ
+#print axioms Berw.r16GlobalCoxPointLaw_real_void_univ
+#print axioms Berw.beta_smul_coxPositionLaw
+#print axioms Berw.ae_r16_conditional_intensity_identity
+#print axioms Berw.kernelAverage
+#print axioms Berw.integral_kernelAverage
+#print axioms Berw.tendsto_kernelAverage
+#print axioms Berw.measurableSet_familyDeath_le_nat_forSwitched
+#print axioms Berw.measurableSet_familyDeath_lt_nat_forSwitched
+#print axioms Berw.measurable_familyDeath_forSwitched
+#print axioms Berw.measurable_rescaledDeathTime_forSwitched
+#print axioms Berw.measurable_disappearancePointMeasure_forSwitched
+#print axioms Berw.switchedDisappearanceKernel
+#print axioms Berw.switchedDisappearanceKernel_eq_map_berwPathMeasure
+#print axioms Berw.switchedDisappearanceLaw
+#print axioms Berw.isProbabilityMeasure_switchedDisappearanceLaw
+#print axioms Berw.kernelAverage_switchedDisappearanceKernel
+#print axioms Berw.isMarkovKernel_switchedDisappearanceKernel
+#print axioms Berw.integral_switchedDisappearanceKernel
+#print axioms Berw.tendstoInDistribution_switchedDisappearance_of_conditional
+#print axioms Berw.tendstoInDistribution_switchedDisappearance_to_r16GlobalCox
+#print axioms Berw.tendsto_switchedDisappearanceLaw_to_r16GlobalCox
+#print axioms Berw.kernelAverage_r16GlobalCoxKernel_toMeasure
+#print axioms Berw.switchedActiveIndices
+#print axioms Berw.mem_switchedActiveIndices_add_one
+#print axioms Berw.selectedInitialWindow_switchedActiveIndices
+#print axioms Berw.switchedActiveIndices_valid
+#print axioms Berw.selectedBerwPathMeasure_switchedActiveIndices
+#print axioms Berw.initialPositionWeights_switchedActiveIndices
+#print axioms Berw.integral_empiricalMeasure_bcf
+#print axioms Berw.initialProfileFiniteMeasure_switchedActiveIndices
+#print axioms Berw.scale_mul_mass_initialProfileFiniteMeasure
+#print axioms Berw.exists_positive_scale_weight_bound_of_initialProfile_tendsto
+#print axioms Berw.ae_tendsto_initialProfile_switchedActiveIndices
+#print axioms Berw.exists_lambda_ae_tendsto_switched_selectedThreshold_markedLaplace
+#print axioms Berw.exists_lambda_ae_tendsto_switched_joint_selectedThreshold_markedLaplace
+#print axioms Berw.exists_lambda_ae_isTightMeasureSet_switchedDisappearanceVagueCoordinates
+#print axioms Berw.exists_lambda_ae_switched_tightness_and_joint_tail
+#print axioms Berw.coxPositionProfile_toMeasure_eq_mass_smul
+#print axioms Berw.ae_coxCountRate_smul_coxPositionLaw_eq_weighted
+#print axioms Berw.ae_coxCountRate_smul_r16BaseIntensity_eq_theoremCIntensity
+#print axioms Berw.isTightMeasureSet_range_map_of_tendstoInDistribution_varying
+#print axioms Berw.tendsto_integral_comp_of_tendstoInDistribution_varying
+#print axioms Berw.tendstoInDistribution_pair_of_tendstoInDistribution_varying
+#print axioms Berw.tendstoInDistribution_count_highest_triple
+#print axioms Berw.weightedProfile_fullLimit_mass_real
+#print axioms Berw.highestPointLaw_fullLimit
+#print axioms Berw.highestPointLaw_fullLimit_standard_shift
+#print axioms Berw.map_fullLimit_r16Triple
+#print axioms Berw.r16ConditionalHighestLaw
+#print axioms Berw.tendstoInDistribution_r16Triple_of_highest
+#print axioms Berw.map_r16ConditionalHighestLaw_triple
+#print axioms Berw.gumbelHeightMeasure_one_eq_standardGumbelMeasure
+#print axioms Berw.map_fullLimit_r16Triple_standardGumbel
+#print axioms Berw.realHighestDisappearancePair
+#print axioms Berw.realHighestDisappearancePair_of_absorption
+#print axioms Berw.ae_tendstoInDistribution_r16Triple_of_highest
+#print axioms Berw.markedTailTest_eq_sum_strictTailIndicator
+#print axioms Berw.tailStaircase_eq_markedTailTest
+#print axioms Berw.integral_disappearancePointMeasure_tailStaircase
+#print axioms Berw.integral_disappearancePointMeasure_tailStaircase_eq_sum
+#print axioms Berw.measurable_strictTailIndicator
+#print axioms Berw.measurable_tailStaircase
+#print axioms Berw.measurable_step2Staircase
+#print axioms Berw.step2Staircase_nonneg
+#print axioms Berw.hasCompactSupport_step2Staircase
+#print axioms Berw.tendsto_integral_BCF_of_tendstoInDistribution_eqOn
+#print axioms Berw.tendsto_integral_exp_neg_of_tendstoInDistribution_nonneg
+#print axioms Berw.tendsto_integral_exp_neg_sum_of_tendstoInDistribution
+#print axioms Berw.nnDotProduct_nonneg
+#print axioms Berw.continuous_nnDotProduct
+#print axioms Berw.nnLaplaceBCF_eq_exp
+#print axioms Berw.nnLaplaceBCF_zero
+#print axioms Berw.nnLaplaceBCF_add
+#print axioms Berw.nnDotProduct_single
+#print axioms Berw.mem_span_of_mem_nnLaplaceAlgebra
+#print axioms Berw.isTightMeasureSet_range_of_nn_coordinate
+#print axioms Berw.tendstoInDistribution_nn_of_laplace
+#print axioms Berw.tendstoInDistribution_nn_of_laplace_of_coordinate_tight
+#print axioms Berw.tendsto_integral_exp_neg_sum_nn_of_laplace_of_coordinate_tight
+#print axioms Berw.sigmaFinitePPPLaw
+#print axioms Berw.integral_sigmaFinitePPPLaw_exp_neg
+#print axioms Berw.sigmaFinitePPPLaw_real_void
+#print axioms Berw.map_restrict_sigmaFinitePPPLaw
+#print axioms Berw.integral_sigmaFinitePPPInitialLaw_exp_neg
+#print axioms Berw.theoremCGlobalPointProcess
+#print axioms Berw.integral_theoremCGlobalPointProcess_exp_neg
+#print axioms Berw.theoremCGlobalPointProcess_real_void_of_subset_Ioi
+#print axioms Berw.theoremCGlobalPointProcess_real_rectangle_void
+#print axioms Berw.ae_theoremCGlobalPointProcess_top_void
+#print axioms Berw.map_restrict_theoremCGlobalPointProcess_integer
+#print axioms Berw.sum_range_theoremCIntensitySlab_integer
+#print axioms Berw.integral_map_restrict_theoremCGlobalPointProcess_integer_exp_neg
+#print axioms Berw.map_restrict_theoremCGlobalPointProcess_integer_real_void
+#print axioms Berw.ae_sigmaFinitePPPLaw_ne_top
+#print axioms Berw.ae_theoremCGlobalPointProcess_ne_top_of_subset_Ioi
+#print axioms Berw.measurable_rescaledDeathTime_compactLimit
