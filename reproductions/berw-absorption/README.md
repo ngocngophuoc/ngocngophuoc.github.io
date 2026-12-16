@@ -24,7 +24,7 @@ cd ../repro
 ./check.sh
 ```
 
-Exit code `0` của `check.sh` đồng nghĩa: clean rebuild thành công, audit `#print axioms` chạy được cho 289 axiom records (288 tên riêng biệt), và không có `sorry`/`admit`/`native_decide`/tiên đề riêng trong Lean source. Trong giai đoạn campaign, lệnh này xếp hàng qua `flock` dùng chung để tránh quá tải 4 CPU.
+Exit code `0` của `check.sh` đồng nghĩa: clean rebuild thành công, audit `#print axioms` chạy được cho 302 axiom records (301 tên riêng biệt), và không có `sorry`/`admit`/`native_decide`/tiên đề riêng trong Lean source. Trong giai đoạn campaign, lệnh này xếp hàng qua `flock` dùng chung để tránh quá tải 4 CPU.
 
 ## Các module Lean
 
@@ -54,6 +54,7 @@ Exit code `0` của `check.sh` đồng nghĩa: clean rebuild thành công, audit
 | `Berw/RandomWindow.lean`; `Berw/RandomWindowMixing.lean` | Conditional thinning, exponent mean/variance, CDF mixing và tight tails |
 | `Berw/R8Activity.lean` | Weighted mean budget và early/late activity-second-moment bridge |
 | `Berw/GlobalAbsorption.lean` | R9 trên trajectory thật: absorption và survival bounds theo `V r^n` |
+| `Berw/ActualActivity.lean` | Ionescu–Tulcea filtered BERW process, conditional birth means và actual moment block |
 | `Berw/Audit.lean` | `#print axioms` cho mọi kết quả được report |
 
 ## Giới hạn quan trọng

@@ -57,3 +57,7 @@
 52. CHECK #51 [model]: PASS kiểm tra no hidden independence/approximation, exact Phi at zero, Dlower j≤n và trajectory mean/Markov bound — notes.md#22
 53. CHECK #51 [lean]: PASS fresh GlobalAbsorption build và 10 axiom records chỉ standard axioms; root audit 289/288 khớp — notes.md#22
 - checkpoint after #53: progress
+54. PROVED: Actual filtered BERW trajectory, conditional slot kernel và deterministic R17 moment bound—không còn hAsum/update/absorption premises — ultramath:smxq0kvjc/m6
+55. CHECK #54 [model]: PASS đọc dummy time zero, correct conditional kernel via traj, arbitrary-test marginals, countOnes/update and summable remaining means — notes.md#23
+56. CHECK #54 [lean]: PASS fresh ActualActivity build và 13 axiom records chỉ standard axioms, root audit 302/301 — notes.md#23
+- checkpoint after #56: progress

@@ -21,6 +21,7 @@ import Berw.ResidualStep2Complete
 import Berw.TheoremCLaplace
 import Berw.RandomWindowMixing
 import Berw.R8Activity
+import Berw.ActualActivity
 import Berw.PhiDenominator
 import Berw.GlobalAbsorption
 import Berw.External
@@ -322,3 +323,17 @@ import Berw.External
 #print axioms Berw.R9_survival_bound_of_birthParam
 #print axioms Berw.R9_absorption_bound
 #print axioms Berw.R9_survival_bound
+
+#print axioms Berw.sum_remainingMean_range_le_subcritical
+#print axioms Berw.summable_remainingMean_subcritical
+#print axioms Berw.pathWindow_congr
+#print axioms Berw.measurable_piLE_of_comp_frestrictLe
+#print axioms Berw.measurable_pathNext_test
+#print axioms Berw.memLp_pathNext_test
+#print axioms Berw.condExp_pathNext_test
+#print axioms Berw.integral_pathWindow_test
+#print axioms Berw.integral_occupancy_pathWindow
+#print axioms Berw.summable_expected_occupancy_choiceTrajectory
+#print axioms Berw.binaryWindow_advance
+#print axioms Berw.condExp_pathBirth
+#print axioms Berw.actual_activity_mean_variance

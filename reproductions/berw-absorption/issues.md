@@ -52,3 +52,7 @@ Chưa phát hiện lỗi toán học được xác nhận trong các bước đ�
 ## Phase 3: R9 hoàn tất
 
 m4 (`smxq0kvjc`) chứng minh R9 trên actual trajectory: early time được tách theo `n<j`, remaining-family empty factor được bound rồi transfer qua actual comparison; survival dùng trajectory mean và Markov bound. Coordinator independently rebuilt 10 records, đều chỉ standard axioms. R10, Dsharp, PPP và A/B/C không được gộp vào kết quả này. Integrated audit đạt 289 records/288 distinct names.
+
+## Phase 3: actual filtered BERW và activity
+
+m6 (`smxq0kvjc`) chứng minh Ionescu–Tulcea kernel, exact path marginals, conditional Bernoulli mean và summable expected occupancy. Coordinator độc lập fresh-build 13 declarations của actual moment block, đều chỉ standard axioms. `hAsum` không còn là giả thiết mở ở deterministic-window R17. Phần normalized full-history/probability limit vẫn chưa được giải; Theorem A/B/C không bị kết luận nhầm từ khối này. Root audit đạt 302 records/301 distinct names.

@@ -44,3 +44,8 @@ Current measured audit: **279 records / 278 distinct declarations**. The eight p
 ## Phase 3: actual global absorption
 
 `GlobalAbsorption.lean` integrates `smxq0kvjc/m4` and gives the actual proof of R9 on the finite BERW `trajectory`, including the exact early-time `j≤n` treatment, without assuming R10. The integrated total is 289 axiom records over 288 names, after a clean whole-DAG rebuild. Dsharp and the principal theorems remain open.
+
+
+## Phase 3: ionescu–Tulcea trajectory and activity moments
+
+`ActualActivity.lean` lifts finite PMF updates into a genuinely filtered parent-choice process (`Kernel.traj`), proves exact conditional slot laws and arbitrary-test marginals, then derives summable expected activity from the deterministic lifetime budget. Its final R17 statement includes only the deterministic initial window and `0<p<1`; `hAsum` and conditional update hypotheses are discharged. The proposal also records the valuation that the normalized empirical profile limit remains open. The root DAG now has 302 axiom records over 301 distinct names.

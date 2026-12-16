@@ -54,6 +54,7 @@ modules=(
   Berw/RenewalTail
   Berw/PhiDenominator
   Berw/R8Activity
+  Berw/ActualActivity
   Berw/Initial
   Berw/MittagLeffler
   Berw/GammaRatio
