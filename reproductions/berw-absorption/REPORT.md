@@ -75,7 +75,7 @@ Giá trị `C_p` trên là kết quả tính lại độc lập, không phải m
 | R26 | `eq:approx` | `finite_tilt_gap`, `finite_tilt_gap_const`, `discreteTiltMean_eq_approx`, `cumulativeTilt_relative_eq_approx`, `cumulativeTilt_relative_ratio_eq_approx`, `exists_discrete_root_all_eq_approx` | **Exact** dưới dạng uniform explicit inequalities cho `m≥2`, nghiệm thật của `tiltSum(p/m)` | **Proved**; Ultramath `smxpyr32y/m7`, coordinator clean-build 8 main audits và recompute 153 cases | Follows the integral/convexity argument of the paper |
 | R27 | Câu sau `eq:approx` về `λ_m≥log(1/p)` và `1−r` | `one_sub_exp_neg_tiltRoot_div_bounds`, `exists_R27_tiltDecay_bounds`, `R27LowerConst_pos`, `R27UpperConst_pos` | **Exact:** `−log p≤λ_m` và `(-log p)e^{-2/p}/m ≤1−r≤(2/p)/m` cho actual root, với explicit p-only constants | **Proved**; coordinator, focused compile + clean DAG 4 audits | Follows the paper; chỉ dùng `1+x≤e^x` và root bounds |
 
-Tổng cộng **781 axiom records** (780 tên riêng biệt) được liệt kê trong audit; con số này gồm các helper lemmas và không tương ứng với số kết quả của bản thảo. Các gói accepted từ các swarm đã được tích hợp và clean-rebuild trong cùng DAG. Đây là các kết quả và tiền đề có kiểm chứng, không phải lời giải của toàn bộ A/B/C.
+Tổng cộng **938 axiom records** (937 tên riêng biệt) được liệt kê trong audit; con số này gồm các helper lemmas và không tương ứng với số kết quả của bản thảo. Các gói accepted từ các swarm đã được tích hợp và clean-rebuild trong cùng DAG. Đây là các kết quả và tiền đề có kiểm chứng, không phải lời giải của toàn bộ A/B/C.
 
 ## 6. External assumptions
 
