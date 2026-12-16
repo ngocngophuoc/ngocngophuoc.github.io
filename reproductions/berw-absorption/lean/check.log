@@ -358,6 +358,13 @@ Hint: The binding can be removed (if unused) or named `_` (if used implicitly). 
   [apply] _hp1
 
 Note: This linter can be disabled with `set_option linter.unusedVariables false`
+BUILD Berw/R27
+Berw/R27.lean:32:18: warning: Variable name `hp1` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hp1
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
 BUILD Berw/R8Activity
 Berw/R8Activity.lean:23:13: warning: Variable name `hs` is not explicitly referenced.
 
@@ -923,6 +930,10 @@ BUILD Berw/Audit
 'Berw.exists_relative_error_of_abs_sub_le' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Berw.one_sub_Phi_Dsharp' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Berw.exists_one_sub_Phi_Dsharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.R27LowerConst_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.R27UpperConst_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.one_sub_exp_neg_tiltRoot_div_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.exists_R27_tiltDecay_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Berw.familyCount_le' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Berw.pastObservationProduct_recordCounts' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Berw.independentRemaining_advance' depends on axioms: [propext, Classical.choice, Quot.sound]
@@ -1291,6 +1302,10 @@ AUDIT Berw/Audit.lean
 'Berw.exists_relative_error_of_abs_sub_le' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Berw.one_sub_Phi_Dsharp' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Berw.exists_one_sub_Phi_Dsharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.R27LowerConst_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.R27UpperConst_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.one_sub_exp_neg_tiltRoot_div_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.exists_R27_tiltDecay_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Berw.familyCount_le' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Berw.pastObservationProduct_recordCounts' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Berw.independentRemaining_advance' depends on axioms: [propext, Classical.choice, Quot.sound]

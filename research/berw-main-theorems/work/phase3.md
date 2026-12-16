@@ -10,7 +10,7 @@
 - Analytic R19 tail-to-MGF/UI implication from precisely the eventual R18 tail (`R19TailMoments`).
 - Weighted activity budget plus early/late `sum E U_s²` mechanics.
 
-The clean combined build has 356 axiom records over 355 distinct declarations, all standard-only. This does not close A/B/C.
+The clean combined build has 360 axiom records over 359 distinct declarations, all standard-only. R27 is now complete as well; this does not close A/B/C.
 
 ## Must not be relabelled as complete
 
@@ -18,12 +18,10 @@ The clean combined build has 356 axiom records over 355 distinct declarations, a
 - Theorem C selected-threshold-to-product assembly and limiting Steps 2–3: actual PPP/vague convergence, tightness and last-label joint law.
 - R17's final normalized activity/profile probability limit, despite its completed deterministic moment block.
 - Full stochastic R23 and empirical profile convergence, R16, actual R18, unconditional R19, R20 and Theorem A assembly.
-- R27's final two-sided `1-r` packaging; its root lower bound is present but the full result is not yet integrated.
 
 ## Next exact targets
 
 1. Specialize R8 into its actual `U_s` on window histories, instantiate late moments and Proposition 4.2; then prove R10 and deterministic Theorem B with uniform parameter ranges.
-2. Close R27 by combining the proved root bounds with explicit exponential estimates.
 3. Connect the independent-threshold Laplace block to the actual canonical-path extinction events, then prove R10-driven Step 1, vague tightness/PPP convergence and the limiting highest-point law.
 4. Close full-history R23, including its actual process, normalized martingale limit, real-order moments/UI and empirical profile; derive R17's normalized probability limit.
 5. Prove actual R18 from R9/R23, instantiate the analytic R19 package, construct the Cox/conditional limits and assemble Theorem A only after every premise is discharged.

@@ -57,6 +57,7 @@ modules=(
   Berw/RenewalTail
   Berw/PhiDenominator
   Berw/Dsharp
+  Berw/R27
   Berw/R8Activity
   Berw/ActualActivity
   Berw/Initial

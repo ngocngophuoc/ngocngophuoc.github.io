@@ -25,6 +25,7 @@ import Berw.ActualActivity
 import Berw.PhiDenominator
 import Berw.GlobalAbsorption
 import Berw.Dsharp
+import Berw.R27
 import Berw.MultivariateObservation
 import Berw.TheoremACumulants
 import Berw.TheoremCObservations
@@ -353,6 +354,11 @@ import Berw.External
 #print axioms Berw.exists_relative_error_of_abs_sub_le
 #print axioms Berw.one_sub_Phi_Dsharp
 #print axioms Berw.exists_one_sub_Phi_Dsharp
+
+#print axioms Berw.R27LowerConst_pos
+#print axioms Berw.R27UpperConst_pos
+#print axioms Berw.one_sub_exp_neg_tiltRoot_div_bounds
+#print axioms Berw.exists_R27_tiltDecay_bounds
 
 #print axioms Berw.familyCount_le
 #print axioms Berw.pastObservationProduct_recordCounts

@@ -24,7 +24,7 @@ cd ../repro
 ./check.sh
 ```
 
-Exit code `0` của `check.sh` đồng nghĩa: clean rebuild thành công, audit `#print axioms` chạy được cho **356 axiom records (355 tên riêng biệt)**, và không có `sorry`/`admit`/`native_decide`/tiên đề riêng trong Lean source. Mọi record chỉ dùng `propext`, `Classical.choice`, `Quot.sound`. Trong giai đoạn campaign, lệnh này xếp hàng qua `flock` dùng chung để tránh quá tải 4 CPU.
+Exit code `0` của `check.sh` đồng nghĩa: clean rebuild thành công, audit `#print axioms` chạy được cho **360 axiom records (359 tên riêng biệt)**, và không có `sorry`/`admit`/`native_decide`/tiên đề riêng trong Lean source. Mọi record chỉ dùng `propext`, `Classical.choice`, `Quot.sound`. Trong giai đoạn campaign, lệnh này xếp hàng qua `flock` dùng chung để tránh quá tải 4 CPU.
 
 ## Các module Lean
 
@@ -56,6 +56,7 @@ Exit code `0` của `check.sh` đồng nghĩa: clean rebuild thành công, audit
 | `Berw/GlobalAbsorption.lean` | R9 trên trajectory thật: absorption và survival bounds theo `V r^n` |
 | `Berw/ActualActivity.lean` | Ionescu–Tulcea filtered BERW process, conditional birth means và actual moment block |
 | `Berw/Dsharp.lean` | Full R7: sharp relative `D_n(j)` và literal `1+e` của `eq:Dsharp` |
+| `Berw/R27.lean` | Full R27: finite-root lower bound và explicit two-sided `1−r` bounds |
 | `Berw/MultivariateObservation.lean` | Full distinct-time R5 với actual joint observations và original-trajectory error |
 | `Berw/TheoremCProcess.lean`; `Berw/TheoremCObservations.lean` | Actual canonical paths, extinction timelines, unique last label, marked configuration và joint extinction law |
 | `Berw/TheoremACumulants.lean` | Hai logarithmic derivatives của limiting Gamma MGF |
@@ -64,6 +65,6 @@ Exit code `0` của `check.sh` đồng nghĩa: clean rebuild thành công, audit
 
 ## Giới hạn quan trọng
 
-Ba định lý chính A/B/C **chưa** được chứng minh toàn phần. Lemma 3.2 (R5), Lemma 4.1 (R7), R9 và bảy tiền đề tổ hợp/giải tích khác đã đóng; R4, R6, R8, R11–R12, R17–R19 và R23 mới có các thành phần. Canonical BERW paths, joint extinction và deterministic last label đã có, nhưng PPP/vague/highest-point limit chưa có. R18 thực tế và full-history stochastic R23 cũng còn mở. Các gói accepted của ba swarm đã được tích hợp; mục tiêu A/B/C trong research ledger vẫn `OPEN`. Không được diễn giải build thành công là xác minh toàn bộ bản thảo.
+Ba định lý chính A/B/C **chưa** được chứng minh toàn phần. Lemma 3.2 (R5), Lemma 4.1 (R7), R9 và tám tiền đề tổ hợp/giải tích khác đã đóng; R4, R6, R8, R11–R12, R17–R19 và R23 mới có các thành phần. Canonical BERW paths, joint extinction và deterministic last label đã có, nhưng PPP/vague/highest-point limit chưa có. R18 thực tế và full-history stochastic R23 cũng còn mở. Các gói accepted của ba swarm đã được tích hợp; mục tiêu A/B/C trong research ledger vẫn `OPEN`. Không được diễn giải build thành công là xác minh toàn bộ bản thảo.
 
 Các checkpoint đã được push lên `ngocngophuoc/ngocngophuoc.github.io`, nhánh `main`, giữ nguyên website và lịch sử có sẵn. Chỉ các bản qua integration và audit mới được push.

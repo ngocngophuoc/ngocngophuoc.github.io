@@ -65,3 +65,8 @@ Accepted `smxq0kvjc/m2` and `m8` after independent source review and rebuild job
 `berwPathMeasure` is the actual `Window.step` Ionescu–Tulcea law. The new results identify exact observation and joint-extinction laws and prove the deterministic unique last label at positive absorption. They do not prove R10, PPP/vague convergence or the limiting highest-point law. The R19 results derive uniform MGF/moment bounds, UI and MGF convergence from exactly the eventual R18 tail; actual BERW R18 remains open.
 
 The final clean combined build exited 0 and passed the forbidden scan. Measured audit: **356 records / 355 distinct declarations**, all using only `propext`, `Classical.choice`, and `Quot.sound`. No external axioms were introduced.
+
+
+## R27: two-sided finite-root decay
+
+The coordinator added `R27.lean` directly from the integrated root bounds. It proves `−log p ≤ λ_m` and the explicit p-only estimate `(-log p)e^{-2/p}/m ≤ 1-r ≤ (2/p)/m`, including the packaged source-form quantifiers. The proof separates `t/m ≤ 2/(pm)` from `2/(pm) ≤ 2/p` and uses only `1+x≤exp x`. Four declarations were added to the central audit. The full clean DAG passed with **360 records / 359 distinct declarations**, all standard-only; A/B/C remain open.

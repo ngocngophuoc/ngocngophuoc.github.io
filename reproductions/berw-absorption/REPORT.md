@@ -2,7 +2,7 @@
 
 **Nguồn:** tệp TeX người dùng cung cấp, SHA-256 `67795ce69f1f764b5e47f6ccbee19747ab291d4bbdc9c216bf0ca35efd5ba0ef`, nhận ngày 2026-12-16. Tác giả để trống trong tệp; không có số phiên bản.
 
-> **Trạng thái:** ít nhất **27** kết quả trọng yếu được lập danh mục (inventory một phần); **19** được hình thức hóa toàn bộ hoặc một phần; **10** được chứng minh đúng như khẳng định đã chọn trong bản thảo (**0** từ giả định ngoài, **9** theo chứng minh của bản thảo); **0** bị bác bỏ; **9** chỉ được chứng minh ở dạng thu hẹp/tiền đề; **0** được hình thức hóa nhưng bỏ dở bằng `sorry`. Issues: **0 fatal, 0 major, 0 minor confirmed, 0 suspected**. Reproduction: **3/3** nhóm kiểm tra đạt. **Các định lý chính A, B, C chưa được chứng minh trong Lean.**
+> **Trạng thái:** ít nhất **27** kết quả trọng yếu được lập danh mục (inventory một phần); **20** được hình thức hóa toàn bộ hoặc một phần; **11** được chứng minh đúng như khẳng định đã chọn trong bản thảo (**0** từ giả định ngoài, **10** theo chứng minh của bản thảo); **0** bị bác bỏ; **9** chỉ được chứng minh ở dạng thu hẹp/tiền đề; **0** được hình thức hóa nhưng bỏ dở bằng `sorry`. Issues: **0 fatal, 0 major, 0 minor confirmed, 0 suspected**. Reproduction: **3/3** nhóm kiểm tra đạt. **Các định lý chính A, B, C chưa được chứng minh trong Lean.**
 
 ## 1. Bản thảo và phạm vi
 
@@ -73,9 +73,9 @@ Giá trị `C_p` trên là kết quả tính lại độc lập, không phải m
 | R24 | Hai vị trí đầu/cuối | — | Not formalized | Not proved | n/a |
 | R25 | Existence/uniqueness của `λ` | `continuous_weight_one`, `strictMono_weight_one`, `tendsto_weight_one_atTop`, `exists_weight_one`, `exists_unique_lambda_integral`, `exists_unique_lambda` | **Exact:** `0<p<1`; cả tồn tại/duy nhất và hai dạng phương trình | **Proved**; Ultramath `smxpx7b5w/m8`, coordinator đọc và clean-rebuild lại | Follows the paper, làm chặt IVT và tính đơn điệu |
 | R26 | `eq:approx` | `finite_tilt_gap`, `finite_tilt_gap_const`, `discreteTiltMean_eq_approx`, `cumulativeTilt_relative_eq_approx`, `cumulativeTilt_relative_ratio_eq_approx`, `exists_discrete_root_all_eq_approx` | **Exact** dưới dạng uniform explicit inequalities cho `m≥2`, nghiệm thật của `tiltSum(p/m)` | **Proved**; Ultramath `smxpyr32y/m7`, coordinator clean-build 8 main audits và recompute 153 cases | Follows the integral/convexity argument of the paper |
-| R27 | Câu sau `eq:approx` về `λ_m≥log(1/p)` và `1−r` | — | Not formalized; R26 không tự động chứng minh hai bổ đề này | Not proved | n/a |
+| R27 | Câu sau `eq:approx` về `λ_m≥log(1/p)` và `1−r` | `one_sub_exp_neg_tiltRoot_div_bounds`, `exists_R27_tiltDecay_bounds`, `R27LowerConst_pos`, `R27UpperConst_pos` | **Exact:** `−log p≤λ_m` và `(-log p)e^{-2/p}/m ≤1−r≤(2/p)/m` cho actual root, với explicit p-only constants | **Proved**; coordinator, focused compile + clean DAG 4 audits | Follows the paper; chỉ dùng `1+x≤e^x` và root bounds |
 
-Tổng cộng **356 axiom records** (355 tên riêng biệt) được liệt kê trong audit; con số này gồm các helper lemmas và không tương ứng với số kết quả của bản thảo. Các gói accepted từ ba swarm đã được tích hợp và clean-rebuild trong cùng DAG. Đây là các kết quả và tiền đề có kiểm chứng, không phải lời giải của toàn bộ A/B/C.
+Tổng cộng **360 axiom records** (359 tên riêng biệt) được liệt kê trong audit; con số này gồm các helper lemmas và không tương ứng với số kết quả của bản thảo. Các gói accepted từ ba swarm đã được tích hợp và clean-rebuild trong cùng DAG. Đây là các kết quả và tiền đề có kiểm chứng, không phải lời giải của toàn bộ A/B/C.
 
 ## 6. External assumptions
 
@@ -83,7 +83,7 @@ Tổng cộng **356 axiom records** (355 tên riêng biệt) được liệt kê
 
 | External axioms in Lean | Dùng bởi | Kết quả `#print axioms` |
 |---|---|---|
-| 0 | Không có | Chỉ `propext`, `Classical.choice`, `Quot.sound` cho cả 356 axiom records được audit |
+| 0 | Không có | Chỉ `propext`, `Classical.choice`, `Quot.sound` cho cả 360 axiom records được audit |
 
 ## 7. Commands và versions
 
@@ -98,7 +98,7 @@ Script xóa và tạo lại chỉ `lean/.build`, compile từng module theo th�
 
 ## 8. Chưa làm
 
-- Chưa formal hóa đủ R1–R3, R6 (global budget/product), R8, R10, R12, R16–R20, R23–R24, R27. **Không có A/B/C nào được tuyên bố đã chứng minh toàn phần**. R5 và R7 đã đóng; còn global activity/product estimates, actual R18, full-history R23, Cox/PPP/vague convergence và moment assembly.
+- Chưa formal hóa đủ R1–R3, R6 (global budget/product), R8, R10, R12, R16–R20, R23–R24. **Không có A/B/C nào được tuyên bố đã chứng minh toàn phần**. R5 và R7 đã đóng; còn global activity/product estimates, actual R18, full-history R23, Cox/PPP/vague convergence và moment assembly.
 - Chưa xác nhận E1–E6 với ấn bản gốc vì các kết quả Lean hiện tại không dùng chúng; không có phát biểu nào về tính đúng đắn của các citation này.
 - Chưa chạy bất kỳ code nào của tác giả; chỉ chạy code mới viết trong `repro/`.
 - Các submissions được viết bởi thành viên Ultramath (`moonshotai/kimi-k3.1-pro`); coordinator đọc source, đối chiếu bản thảo, clean-rebuild riêng và kiểm tra axiom outputs trước khi chấp nhận. Bảy gói phase-3 đã accepted gồm actual global absorption, filtered activity, full R7, full R5, Gamma cumulants, actual canonical paths và analytic R19. Không có reviewer người độc lập.

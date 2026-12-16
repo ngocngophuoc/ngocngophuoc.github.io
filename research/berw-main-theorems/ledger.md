@@ -77,3 +77,7 @@
 70. CHECK #69 [model]: PASS layer cake, doubled moments, Portmanteau lower bound và clamp error đối chiếu source 591–625; limit tail được suy ra không giả định thêm — notes.md#28
 71. CHECK #69 [lean]: PASS independent 9 R19 audits jmxq229mn; clean combined root 356/355 no nonstandard axioms/no placeholders — notes.md#28
 - checkpoint after #71: progress
+72. PROVED: R27 complete: explicit p-only two-sided 1-r decay bounds cùng finite-root lower bound; dùng root bounds và 1+x≤exp x — reproductions/berw-absorption/lean/Berw/R27.lean
+73. CHECK #72 [self]: PASS source checked: tách t/m≤2/(pm)≤2/p và hai exp inequalities; packaged form giữ đúng m≥2, root equation và quantifier order — notes.md#29
+74. CHECK #72 [lean]: PASS focused R27 compile rồi full clean DAG exit 0; four new audits standard-only; combined 360/359 — notes.md#29
+- checkpoint after #74: progress
