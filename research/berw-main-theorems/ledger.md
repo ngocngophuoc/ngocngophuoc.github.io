@@ -131,3 +131,22 @@
 117. OPEN: Full dependent R10 với initial active set I và observed subset J⊆I riêng, giữ initial weight và argument 1 ngoài J — work/phase3.md
 118. TRIED #117: Restricted dependent R10 wrapper used selectedInitialWindow s with I=J, nên không cover arbitrary observed subset hay infinite-threshold initial labels — ultramath:smxq4hjji/m3
 - checkpoint after #118: progress
+119. PROVED #117: Full dependent R10 arbitrary J⊆I: actual joint exponential với full initial weight và argument 1 outside J, dùng #60 #87 #96 #102 — ultramath:smxq4hjji/m3
+120. CHECK #119 [model]: PASS hai-set wrapper giữ initial I và V, Phi_at_one chỉ outside J, numerical all-three R8 terms và uniform two-set roots/cutoffs — notes.md#42
+121. CHECK #119 [lean]: PASS independent aggregate rebuild và 7 standard-only audits; integrated phase5 root 586/585 — notes.md#42
+122. PROVED: Deterministic Theorem C Step-2 strict-tail staircase approximants và actual ε·count integral error, all heights/top — ultramath:smxq4hjji/m2
+123. CHECK #122 [model]: PASS inverse coordinate continuity at zero, Nat.find cells, telescoping, uniform continuity mesh và actual count corollary — notes.md#43
+124. CHECK #122 [lean]: PASS independent 12 standard-only records; no stochastic convergence assumed — notes.md#43
+125. PROVED: R2 explicit Gaussian half-line MGF/CDF/moments for actual p=1/2 fullLimit; switched convergence OPEN — ultramath:smxq4hjji/m6
+126. CHECK #125 [model]: PASS Gamma duplication, summable-norm interchange, absorbing/MGF transforms và exact tail translation/dilation — notes.md#44
+127. CHECK #125 [lean]: PASS independent 29 standard-only records — notes.md#44
+128. PROVED: R24 deterministic opposite-end weights and log rates; stochastic universal-time limits OPEN — ultramath:smxq4hjji/m8
+129. CHECK #128 [model]: PASS source oldest/newest positions, w derivative/boundary estimates, triangular/floor-power/log normalizations — notes.md#44
+130. CHECK #128 [lean]: PASS independent 12 principal standard-only records — notes.md#44
+131. PROVED: R20 exact preparation L² first/second moments và variances on one-branch và Bernoulli-mixture; absorption variance OPEN — ultramath:smxq5qnzz/m1
+132. CHECK #131 [model]: PASS strong measurability/L², correct atom-adjusted mixed first/second moments và variance formulas — notes.md#45
+133. CHECK #131 [lean]: PASS independent 10 standard-only audits; integrated root 596/595 — notes.md#45
+134. PROVED: Actual R2 half IdentDistrib với |gaussianReal 0 2|, exact map/CDF/MemLp equality qua all-real complex MGF — ultramath:smxq5qnzz/m6
+135. CHECK #134 [model]: PASS integrableExpSet=univ, analytic complex-MGF extension và measure uniqueness đều được soát; switched limit không đổi trạng thái — notes.md#46
+136. CHECK #134 [lean]: PASS corrected independent 5 standard-only audits; clean full DAG 601/600 — notes.md#46
+- checkpoint after #136: progress

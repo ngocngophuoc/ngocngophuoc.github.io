@@ -37,6 +37,7 @@ modules=(
   Berw/TheoremCProcess
   Berw/TheoremCObservations
   Berw/TheoremCStep2
+  Berw/TheoremCStep2Approx
   Berw/TheoremCHighest
   Berw/Renewal
   Berw/RenewalMass
@@ -55,6 +56,7 @@ modules=(
   Berw/ResidualStep2Complete
   Berw/Weights
   Berw/Lambda
+  Berw/R24OppositeEnds
   Berw/Approximations
   Berw/Dupper
   Berw/GlobalAbsorption
@@ -69,6 +71,7 @@ modules=(
   Berw/EarlyActivity
   Berw/R8ActualLateMain
   Berw/R8Complete
+  Berw/R10Dependent
   Berw/Initial
   Berw/MittagLeffler
   Berw/GammaRatio
@@ -83,7 +86,10 @@ modules=(
   Berw/R18FullHistory
   Berw/FullMGF
   Berw/R20FirstStep
+  Berw/R20MomentsComplete
   Berw/R16Cox
+  Berw/R2Explicit
+  Berw/R2Law
   Berw/TheoremACumulants
   Berw/R19TailMoments
   Berw/External

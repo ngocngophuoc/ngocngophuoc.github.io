@@ -33,15 +33,21 @@ import Berw.TheoremACumulants
 import Berw.FullProfile
 import Berw.FullMGF
 import Berw.R20FirstStep
+import Berw.R20MomentsComplete
 import Berw.R16Cox
+import Berw.R2Explicit
+import Berw.R2Law
+import Berw.R24OppositeEnds
 import Berw.FullEmpirical
 import Berw.R18FullHistory
 import Berw.R8ActualLateMain
 import Berw.EarlyActivity
 import Berw.R8Complete
+import Berw.R10Dependent
 import Berw.TheoremCObservations
 import Berw.TheoremCStep1
 import Berw.TheoremCStep2
+import Berw.TheoremCStep2Approx
 import Berw.TheoremCHighest
 import Berw.R19TailMoments
 import Berw.External
@@ -601,3 +607,78 @@ import Berw.External
 #print axioms Berw.coxJointCdfLaplace_eq_integral_mixedGumbelCDF
 #print axioms Berw.coxJointCdfLaplace_eq_mittagLeffler
 #print axioms Berw.hasSum_coxJointCdfLaplace
+#print axioms Berw.R10.actual_R8_observationTime_cost
+#print axioms Berw.R10.exists_uniform_actual_prod_observationTime_error
+#print axioms Berw.R10.R8_rhs_le_dependence_errors
+#print axioms Berw.R10.independentRemaining_selectedInitialWindow
+#print axioms Berw.R10.independentRemaining_selected_observationTime
+#print axioms Berw.R10.independentRemaining_selected_observationTime_two_sets
+#print axioms Berw.R10.windowWeight_selectedInitialWindow
+#print axioms Berw.continuousOn_heightOfExpCoordinate
+#print axioms Berw.expCoordinate_lt_iff_height_lt
+#print axioms Berw.le_expCoordinate_iff_le_height
+#print axioms Berw.tailStaircase_eq_of_cell
+#print axioms Berw.exists_step2_cell
+#print axioms Berw.step2Staircase_eq_section_of_cell
+#print axioms Berw.step2Staircase_eq_zero_of_le
+#print axioms Berw.exists_step2Staircase_compactSupport_approx
+#print axioms Berw.step2Staircase_coefficients_continuous
+#print axioms Berw.exists_nonneg_continuous_coefficient_decomposition
+#print axioms Berw.exists_unitInterval_step2Staircase_approx
+#print axioms Berw.exists_unitInterval_step2_disappearance_integral_approx
+#print axioms Berw.R2_quarter_rpow
+#print axioms Berw.R2_gamma_duplication
+#print axioms Berw.R2_halfLine_power_integral
+#print axioms Berw.R2_halfLine_series_coefficient
+#print axioms Berw.R2_halfLine_term_integrable
+#print axioms Berw.R2_integral_norm_halfLine_term
+#print axioms Berw.R2_summable_integral_norm_halfLine_term
+#print axioms Berw.R2_tsum_halfLine_term
+#print axioms Berw.R2_half_mgf_series
+#print axioms Berw.R2_actual_half_mgf_aux
+#print axioms Berw.R2_actual_half_moment_aux
+#print axioms Berw.R2_gaussianPDFReal_variance_two
+#print axioms Berw.R2_integral_abs_gaussian_variance_two
+#print axioms Berw.R2_gaussian_abs_exp_integrable
+#print axioms Berw.R2_gaussian_abs_mgf
+#print axioms Berw.R2_gaussian_abs_moment
+#print axioms Berw.R2_actual_half_mgf_eq_gaussian_aux
+#print axioms Berw.R2_actual_half_moment_eq_gaussian_aux
+#print axioms Berw.R2_shift_tail
+#print axioms Berw.R2_shift_scale_tail
+#print axioms Berw.R2_completed_square_tail
+#print axioms Berw.R2_actual_half_laplace_tail_aux
+#print axioms Berw.R2HalfParameter_value
+#print axioms Berw.actual_R2_half_mgf
+#print axioms Berw.actual_R2_half_mgf_integrable
+#print axioms Berw.actual_R2_mixedAbsorptionCDF
+#print axioms Berw.actual_R2_half_moment
+#print axioms Berw.actual_R2_half_mgf_eq_gaussian
+#print axioms Berw.actual_R2_half_moment_eq_gaussian
+#print axioms Berw.sum_succ_div_cast
+#print axioms Berw.tendsto_newestEndWeight_div
+#print axioms Berw.tendsto_oldestEndWeight_div_triangular
+#print axioms Berw.tendsto_oldestEndWeight_div_sq
+#print axioms Berw.tendsto_floor_rpow_div_natCast
+#print axioms Berw.tendsto_newestEndWeight_floor_rpow_div
+#print axioms Berw.tendsto_oldestEndWeight_floor_rpow_div_sq
+#print axioms Berw.tendsto_newestEndWeight_div_rpow
+#print axioms Berw.tendsto_oldestEndWeight_div_rpow
+#print axioms Berw.tendsto_log_div_log_of_div_rpow_pos
+#print axioms Berw.tendsto_log_newestEndWeight_div_log
+#print axioms Berw.tendsto_log_oldestEndWeight_div_log
+#print axioms Berw.R20.stronglyMeasurable_mixedFullLimit
+#print axioms Berw.R20.memLp_two_fullLimit
+#print axioms Berw.R20.memLp_two_mixedFullLimit_fullMeasure
+#print axioms Berw.R20.memLp_two_mixedFullLimit
+#print axioms Berw.R20.integral_fullLimit_one
+#print axioms Berw.R20.integral_fullLimit_two
+#print axioms Berw.R20.integral_mixedFullLimit_one
+#print axioms Berw.R20.integral_mixedFullLimit_two
+#print axioms Berw.R20.variance_fullLimit
+#print axioms Berw.R20.variance_mixedFullLimit
+#print axioms Berw.actual_R2_half_complexMGF_eq_gaussian_abs
+#print axioms Berw.actual_R2_half_identDistrib
+#print axioms Berw.actual_R2_half_map_eq_gaussian_abs
+#print axioms Berw.actual_R2_half_cdf_eq_gaussian_abs
+#print axioms Berw.actual_R2_half_memLp_iff

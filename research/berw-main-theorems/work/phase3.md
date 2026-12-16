@@ -2,7 +2,7 @@
 
 ## Completed source result IDs
 
-The clean root DAG has **526 axiom records over 525 distinct declarations**, all standard-only. R12 now has its exact mixed-Gumbel joint law, R16 has Cox transforms/normalized position law, and R20 has the actual mixture and total variance. Full weak/triple/switched assemblies remain open. R10 now has its uniform observation-time/sharp-D/independent-product half; the dependent expectation replacement remains open. R5, R7, **R8**, R9, R13–R15, R21–R23 and R25–R27 are complete. In particular:
+The clean root DAG has **601 axiom records over 600 distinct declarations**, all standard-only. R10 is complete with arbitrary observed J⊆I. Deterministic tail staircases, exact R2 Gaussian law, exact R20 preparation variances and R24 deterministic rates are proved. R12 now has its exact mixed-Gumbel joint law, R16 has Cox transforms/normalized position law, and R20 has the actual mixture and total variance. Full weak/triple/switched assemblies remain open. R10 now has its uniform observation-time/sharp-D/independent-product half; the dependent expectation replacement remains open. R5, R7, **R8**, R9, R13–R15, R21–R23 and R25–R27 are complete. In particular:
 
 - Full multivariate R5 on actual distinct-time observations.
 - Full sharp R7/Dsharp and R27 finite-root decay estimates.
@@ -19,7 +19,7 @@ The clean root DAG has **526 axiom records over 525 distinct declarations**, all
 
 ## Next exact targets
 
-1. Combine R10 with R8 using distinct initial active `I` and observed `J⊆I`: preserve all initial labels, including infinite selections, and assign argument one only outside J. A candidate wrapper with I=J was rejected and is not integrated. Then finish Theorem B.
+1. R10 is complete after the corrected two-set wrapper. Assemble deterministic Theorem B, then stochastic Theorem C; do not resurrect the rejected I=J simplification.
 2. Feed R10 into actual selected-threshold averaging, then prove Theorem C stochastic count tightness, continuous/staircase approximation, vague PPP convergence and highest-point/last-label law.
 3. Construct the common full-history/switched-window model, finish R18 and derive R17's normalized activity probability limit.
 4. Prove R16's conditional Cox/joint law and assemble Theorem A from R11/R17/R18/R19/R23, with all actual-process premises discharged.

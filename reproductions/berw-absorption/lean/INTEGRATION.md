@@ -125,3 +125,16 @@ Integrated four independently reviewed packages:
 The combined clean DAG passed with **526 records / 525 distinct names**, all standard-only.
 
 A later dependent-R10 candidate was reviewed separately but not integrated: its uniform wrapper made the initial active set equal to the observed set. Full Proposition 4.3 needs separate initial `I` and observed `J⊆I`, including infinite-threshold labels with argument one. That gap is explicitly open, not a source issue and not a completed result.
+
+## Phase 5–6: full dependent R10, staircases, Gaussian law and R20 moments
+
+The corrected `smxq4hjji/m3/R10Dependent.lean` now separates initial `I` from observed `J⊆I`, preserving all initial weight. Its two-set independent identity uses `Phi_at_one` only on observation factors outside `J`. Together with the three-term actual R8 estimate, this completes R10 for canonical binary windows. Seven principal declarations were added; the intermediate root audit was 586/585.
+
+Also integrated:
+
+- `smxq4hjji/m2/TheoremCStep2Approx.lean`: actual strict-tail staircase construction and ε-times-count integral error, 12 audits.
+- `smxq4hjji/m6/R2Explicit.lean`: exact all-real Gaussian/ML MGFs, mixed tail and moments, 29 audits; and `smxq5qnzz/m6/R2Law.lean`: exact `IdentDistrib`, image measure/CDF/MemLp equality from complex-MGF uniqueness, 5 audits. The five in-namespace audit names were prefixed with `Berw.` on integration.
+- `smxq4hjji/m8/R24OppositeEnds.lean`: deterministic opposite-end weight and logarithmic rates, 12 audits.
+- `smxq5qnzz/m1/R20MomentsComplete.lean`: strong measurability/L² plus exact preparation variances on both path laws, 10 audits.
+
+The clean final DAG passes with **601 records / 600 distinct declarations**, all standard-only and no placeholders/custom axioms. R2/R20/R24 remain partial only where their separate stochastic absorption limit has not been assembled; Theorem B and the stochastic A/C assemblies remain open.

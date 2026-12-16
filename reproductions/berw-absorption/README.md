@@ -24,7 +24,7 @@ cd ../repro
 ./check.sh
 ```
 
-Exit code `0` của `check.sh` đồng nghĩa: clean rebuild thành công, audit `#print axioms` chạy được cho **526 axiom records (525 tên riêng biệt)**, và không có `sorry`/`admit`/`native_decide`/tiên đề riêng trong Lean source. Mọi record chỉ dùng `propext`, `Classical.choice`, `Quot.sound`. Trong giai đoạn campaign, lệnh này xếp hàng qua `flock` dùng chung để tránh quá tải 4 CPU.
+Exit code `0` của `check.sh` đồng nghĩa: clean rebuild thành công, audit `#print axioms` chạy được cho **601 axiom records (600 tên riêng biệt)**, và không có `sorry`/`admit`/`native_decide`/tiên đề riêng trong Lean source. Mọi record chỉ dùng `propext`, `Classical.choice`, `Quot.sound`. Trong giai đoạn campaign, lệnh này xếp hàng qua `flock` dùng chung để tránh quá tải 4 CPU.
 
 ## Các module Lean
 
@@ -44,12 +44,14 @@ Exit code `0` của `check.sh` đồng nghĩa: clean rebuild thành công, audit
 | `Berw/GammaRatio.lean` | Gamma-ratio limit và hai-phía bounds toàn miền `t>−1` |
 | `Berw/FullHistory.lean`–`Berw/FullProfile.lean`; `Berw/RpowUI.lean` | Actual full-memory process, normalized martingale/ML limit, positivity, real-order UI/moments và floor profile masses |
 | `Berw/FullMGF.lean` | Genuine all-real exponential integrability và `E exp(tZ_p)=∑t^k/Γ(1+pk)` |
+| `Berw/R2Explicit.lean`; `Berw/R2Law.lean` | Gaussian formulas và exact Gaussian `IdentDistrib` |
 | `Berw/FullEmpirical.lean` | Full R23: actual empirical finite measures và a.s. weak convergence |
 | `Berw/R18FullHistory.lean` | Actual full-history conditional increment transforms và uniform negative-moment bounds |
-| `Berw/EarlyActivity.lean`; `Berw/R8ActualLate*.lean`; `Berw/R8Complete.lean` | Full R8 early/late activity estimates và actual distinct-time product comparison |
+| `Berw/EarlyActivity.lean`; `Berw/R8ActualLate*.lean`; `Berw/R8Complete.lean`; `Berw/R10Dependent.lean` | Full actual dependent R8/R10 early/late activity và joint observation products |
 | `Berw/TheoremCStep1.lean` | Actual selected thresholds, floor deadlines, `+∞` handling và marked Laplace identity |
 | `Berw/TheoremCHighest.lean` | Unique highest mark và exact normalized-position/Gumbel highest-point law |
-| `Berw/R20FirstStep.lean` | Actual Bernoulli-first-step path law, moments/MGF và total variance |
+| `Berw/R20FirstStep.lean`; `Berw/R20MomentsComplete.lean` | Actual Bernoulli-first-step path law và exact preparation variances |
+| `Berw/R24OppositeEnds.lean` | Deterministic opposite-end weight/log asymptotics |
 | `Berw/R16Cox.lean` | Cox void/joint transforms và normalized w-weighted positional law |
 | `Berw/FamilyMoments.lean`; `Berw/PolynomialComparison.lean`; `Berw/ConditionalComparison.lean` | R5/R6: mean recurrence, product-PGF moments và condExp comparison |
 | `Berw/Renewal*.lean`; `Berw/Residual*.lean`; `Berw/TiltRoot.lean` | R7: tilt, renewal bounds và residual stationary law |
@@ -69,13 +71,13 @@ Exit code `0` của `check.sh` đồng nghĩa: clean rebuild thành công, audit
 | `Berw/R10Submission.lean` | Observation times, sharp-D substitution và uniform independent-product half của R10 |
 | `Berw/MultivariateObservation.lean` | Full distinct-time R5 với actual joint observations và original-trajectory error |
 | `Berw/TheoremCProcess.lean`; `Berw/TheoremCObservations.lean` | Actual canonical paths, extinction timelines, unique last label, marked configuration và joint extinction law |
-| `Berw/TheoremCStep2.lean` | Deterministic compactness, upper-region counts và approximation errors cho actual marked measure |
+| `Berw/TheoremCStep2.lean`; `Berw/TheoremCStep2Approx.lean` | Deterministic compactness/counts và strict-tail staircases cho actual marked measure |
 | `Berw/TheoremACumulants.lean` | Hai logarithmic derivatives của limiting Gamma MGF |
 | `Berw/R19TailMoments.lean` | Eventual R18 tail ⇒ uniform MGF/moments/UI và MGF convergence |
 | `Berw/Audit.lean` | `#print axioms` cho mọi kết quả được report |
 
 ## Giới hạn quan trọng
 
-Ba định lý chính A/B/C **chưa** được chứng minh toàn phần. Lemma 3.2 (R5), Lemma 4.1 (R7), R9 và tám tiền đề tổ hợp/giải tích khác đã đóng; R4, R6, R11–R12 và R17–R19 mới có các thành phần; R8 và R23 đã hoàn tất. Observation-time/independent-product half của R10 cũng đã có, nhưng dependent expectation và Theorem B chưa được ghép; PPP/vague/highest-point limit vẫn mở. R18 có actual increment transform nhưng final switched-window tail vẫn mở. Các gói accepted của ba swarm đã được tích hợp; mục tiêu A/B/C trong research ledger vẫn `OPEN`. Không được diễn giải build thành công là xác minh toàn bộ bản thảo.
+Ba định lý chính A/B/C **chưa** được chứng minh toàn phần. Lemma 3.2 (R5), Lemma 4.1 (R7), R9 và tám tiền đề tổ hợp/giải tích khác đã đóng; R4, R6, R11–R12 và R17–R19 mới có các thành phần; R8 và R23 đã hoàn tất. R10 đã hoàn tất với arbitrary observed subset, còn Theorem B chưa được ghép. Deterministic tail-staircases và explicit highest-point law đã có; stochastic PPP/vague/convergence transfer vẫn mở. R18 có actual increment transform nhưng final switched-window tail vẫn mở. Các gói accepted của ba swarm đã được tích hợp; mục tiêu A/B/C trong research ledger vẫn `OPEN`. Không được diễn giải build thành công là xác minh toàn bộ bản thảo.
 
 Các checkpoint đã được push lên `ngocngophuoc/ngocngophuoc.github.io`, nhánh `main`, giữ nguyên website và lịch sử có sẵn. Chỉ các bản qua integration và audit mới được push.

@@ -184,6 +184,7 @@ consider restructuring your `variable` declarations so that the variables are no
   omit [MeasurableSpace β] in theorem ...
 
 Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+BUILD Berw/TheoremCStep2Approx
 BUILD Berw/TheoremCHighest
 Berw/TheoremCHighest.lean:119:0: warning: automatically included section variable(s) unused in theorem `Berw.highest_rescaledDeathValue`:
   [Fintype ι]
@@ -460,6 +461,49 @@ Hint: The binding can be removed (if unused) or named `_` (if used implicitly). 
 Note: This linter can be disabled with `set_option linter.unusedVariables false`
 BUILD Berw/Weights
 BUILD Berw/Lambda
+BUILD Berw/R24OppositeEnds
+Berw/R24OppositeEnds.lean:192:28: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+Berw/R24OppositeEnds.lean:258:37: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Berw/R24OppositeEnds.lean:264:65: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Berw/R24OppositeEnds.lean:258:37: warning: Unused tactic linter: `ring` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Berw/R24OppositeEnds.lean:264:65: warning: Unused tactic linter: `ring` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Berw/R24OppositeEnds.lean:299:24: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Berw/R24OppositeEnds.lean:299:24: warning: Unused tactic linter: `ring` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Berw/R24OppositeEnds.lean:361:20: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+Berw/R24OppositeEnds.lean:387:37: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Berw/R24OppositeEnds.lean:387:37: warning: Unused tactic linter: `ring` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Berw/R24OppositeEnds.lean:416:61: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Berw/R24OppositeEnds.lean:416:61: warning: Unused tactic linter: `ring` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Berw/R24OppositeEnds.lean:443:43: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Berw/R24OppositeEnds.lean:443:43: warning: Unused tactic linter: `ring` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
 BUILD Berw/Approximations
 Try this:
   [apply] ring_nf
@@ -657,6 +701,19 @@ Note: This linter can be disabled with `set_option linter.unusedTactic false`
 BUILD Berw/EarlyActivity
 BUILD Berw/R8ActualLateMain
 BUILD Berw/R8Complete
+BUILD Berw/R10Dependent
+Berw/R10Dependent.lean:22:22: warning: Variable name `hm` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hm
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Berw/R10Dependent.lean:121:42: warning: Variable name `lam` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _lam
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
 BUILD Berw/Initial
 BUILD Berw/MittagLeffler
 BUILD Berw/GammaRatio
@@ -837,6 +894,7 @@ But this is not relevant for proofs because of proof irrelevance.
 
 Note: This linter can be disabled with `set_option linter.style.haveILetI false`
 BUILD Berw/R20FirstStep
+BUILD Berw/R20MomentsComplete
 BUILD Berw/R16Cox
 'Berw.coxVoidProbability_eq_integral_mixedGumbelCDF' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Berw.coxVoidProbability_eq_mittagLeffler' depends on axioms: [propext, Classical.choice, Quot.sound]
@@ -851,6 +909,13 @@ BUILD Berw/R16Cox
 'Berw.coxJointCdfLaplace_eq_integral_mixedGumbelCDF' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Berw.coxJointCdfLaplace_eq_mittagLeffler' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Berw.hasSum_coxJointCdfLaplace' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD Berw/R2Explicit
+BUILD Berw/R2Law
+'Berw.actual_R2_half_complexMGF_eq_gaussian_abs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.actual_R2_half_identDistrib' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.actual_R2_half_map_eq_gaussian_abs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.actual_R2_half_cdf_eq_gaussian_abs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.actual_R2_half_memLp_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
 BUILD Berw/TheoremACumulants
 Berw/TheoremACumulants.lean:66:12: warning: This simp argument is unused:
   one_div
@@ -1532,6 +1597,85 @@ BUILD Berw/Audit
 'Berw.coxJointCdfLaplace_eq_integral_mixedGumbelCDF' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Berw.coxJointCdfLaplace_eq_mittagLeffler' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Berw.hasSum_coxJointCdfLaplace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.R10.actual_R8_observationTime_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.R10.exists_uniform_actual_prod_observationTime_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.R10.R8_rhs_le_dependence_errors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.R10.independentRemaining_selectedInitialWindow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.R10.independentRemaining_selected_observationTime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.R10.independentRemaining_selected_observationTime_two_sets' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Berw.R10.windowWeight_selectedInitialWindow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.continuousOn_heightOfExpCoordinate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.expCoordinate_lt_iff_height_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.le_expCoordinate_iff_le_height' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.tailStaircase_eq_of_cell' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.exists_step2_cell' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.step2Staircase_eq_section_of_cell' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.step2Staircase_eq_zero_of_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.exists_step2Staircase_compactSupport_approx' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.step2Staircase_coefficients_continuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.exists_nonneg_continuous_coefficient_decomposition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.exists_unitInterval_step2Staircase_approx' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.exists_unitInterval_step2_disappearance_integral_approx' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Berw.R2_quarter_rpow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.R2_gamma_duplication' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.R2_halfLine_power_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.R2_halfLine_series_coefficient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.R2_halfLine_term_integrable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.R2_integral_norm_halfLine_term' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.R2_summable_integral_norm_halfLine_term' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.R2_tsum_halfLine_term' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.R2_half_mgf_series' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.R2_actual_half_mgf_aux' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.R2_actual_half_moment_aux' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.R2_gaussianPDFReal_variance_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.R2_integral_abs_gaussian_variance_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.R2_gaussian_abs_exp_integrable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.R2_gaussian_abs_mgf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.R2_gaussian_abs_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.R2_actual_half_mgf_eq_gaussian_aux' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.R2_actual_half_moment_eq_gaussian_aux' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.R2_shift_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.R2_shift_scale_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.R2_completed_square_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.R2_actual_half_laplace_tail_aux' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.R2HalfParameter_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.actual_R2_half_mgf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.actual_R2_half_mgf_integrable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.actual_R2_mixedAbsorptionCDF' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.actual_R2_half_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.actual_R2_half_mgf_eq_gaussian' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.actual_R2_half_moment_eq_gaussian' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.sum_succ_div_cast' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.tendsto_newestEndWeight_div' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.tendsto_oldestEndWeight_div_triangular' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.tendsto_oldestEndWeight_div_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.tendsto_floor_rpow_div_natCast' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.tendsto_newestEndWeight_floor_rpow_div' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.tendsto_oldestEndWeight_floor_rpow_div_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.tendsto_newestEndWeight_div_rpow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.tendsto_oldestEndWeight_div_rpow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.tendsto_log_div_log_of_div_rpow_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.tendsto_log_newestEndWeight_div_log' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.tendsto_log_oldestEndWeight_div_log' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.R20.stronglyMeasurable_mixedFullLimit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.R20.memLp_two_fullLimit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.R20.memLp_two_mixedFullLimit_fullMeasure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.R20.memLp_two_mixedFullLimit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.R20.integral_fullLimit_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.R20.integral_fullLimit_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.R20.integral_mixedFullLimit_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.R20.integral_mixedFullLimit_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.R20.variance_fullLimit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.R20.variance_mixedFullLimit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.actual_R2_half_complexMGF_eq_gaussian_abs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.actual_R2_half_identDistrib' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.actual_R2_half_map_eq_gaussian_abs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.actual_R2_half_cdf_eq_gaussian_abs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.actual_R2_half_memLp_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
 BUILD Berw
 AUDIT Berw/Audit.lean
 'Berw.B_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
@@ -2074,6 +2218,85 @@ AUDIT Berw/Audit.lean
 'Berw.coxJointCdfLaplace_eq_integral_mixedGumbelCDF' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Berw.coxJointCdfLaplace_eq_mittagLeffler' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Berw.hasSum_coxJointCdfLaplace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.R10.actual_R8_observationTime_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.R10.exists_uniform_actual_prod_observationTime_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.R10.R8_rhs_le_dependence_errors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.R10.independentRemaining_selectedInitialWindow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.R10.independentRemaining_selected_observationTime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.R10.independentRemaining_selected_observationTime_two_sets' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Berw.R10.windowWeight_selectedInitialWindow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.continuousOn_heightOfExpCoordinate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.expCoordinate_lt_iff_height_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.le_expCoordinate_iff_le_height' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.tailStaircase_eq_of_cell' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.exists_step2_cell' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.step2Staircase_eq_section_of_cell' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.step2Staircase_eq_zero_of_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.exists_step2Staircase_compactSupport_approx' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.step2Staircase_coefficients_continuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.exists_nonneg_continuous_coefficient_decomposition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.exists_unitInterval_step2Staircase_approx' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.exists_unitInterval_step2_disappearance_integral_approx' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Berw.R2_quarter_rpow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.R2_gamma_duplication' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.R2_halfLine_power_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.R2_halfLine_series_coefficient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.R2_halfLine_term_integrable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.R2_integral_norm_halfLine_term' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.R2_summable_integral_norm_halfLine_term' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.R2_tsum_halfLine_term' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.R2_half_mgf_series' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.R2_actual_half_mgf_aux' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.R2_actual_half_moment_aux' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.R2_gaussianPDFReal_variance_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.R2_integral_abs_gaussian_variance_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.R2_gaussian_abs_exp_integrable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.R2_gaussian_abs_mgf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.R2_gaussian_abs_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.R2_actual_half_mgf_eq_gaussian_aux' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.R2_actual_half_moment_eq_gaussian_aux' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.R2_shift_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.R2_shift_scale_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.R2_completed_square_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.R2_actual_half_laplace_tail_aux' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.R2HalfParameter_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.actual_R2_half_mgf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.actual_R2_half_mgf_integrable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.actual_R2_mixedAbsorptionCDF' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.actual_R2_half_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.actual_R2_half_mgf_eq_gaussian' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.actual_R2_half_moment_eq_gaussian' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.sum_succ_div_cast' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.tendsto_newestEndWeight_div' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.tendsto_oldestEndWeight_div_triangular' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.tendsto_oldestEndWeight_div_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.tendsto_floor_rpow_div_natCast' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.tendsto_newestEndWeight_floor_rpow_div' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.tendsto_oldestEndWeight_floor_rpow_div_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.tendsto_newestEndWeight_div_rpow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.tendsto_oldestEndWeight_div_rpow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.tendsto_log_div_log_of_div_rpow_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.tendsto_log_newestEndWeight_div_log' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.tendsto_log_oldestEndWeight_div_log' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.R20.stronglyMeasurable_mixedFullLimit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.R20.memLp_two_fullLimit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.R20.memLp_two_mixedFullLimit_fullMeasure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.R20.memLp_two_mixedFullLimit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.R20.integral_fullLimit_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.R20.integral_fullLimit_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.R20.integral_mixedFullLimit_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.R20.integral_mixedFullLimit_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.R20.variance_fullLimit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.R20.variance_mixedFullLimit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.actual_R2_half_complexMGF_eq_gaussian_abs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.actual_R2_half_identDistrib' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.actual_R2_half_map_eq_gaussian_abs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.actual_R2_half_cdf_eq_gaussian_abs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.actual_R2_half_memLp_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
 FORBIDDEN-TOKEN SCAN
 PASS: no sorry/admit/native_decide/axiom tokens in Lean sources
 PASS: clean build and axiom audit completed
