@@ -99,6 +99,15 @@ modules=(
   Berw/TheoremACumulants
   Berw/R19TailMoments
   Berw/TheoremB
+  Berw/FixedWindowPGF
+  Berw/R18LeftAsymptotic
+  Berw/SwitchedRightTail
+  Berw/R18Tail
+  Berw/UniversalGumbel
+  Berw/TheoremCSelectedAverage
+  Berw/R16SpatialPPP
+  Berw/TheoremCTightness
+  Berw/MarkedPPP
   Berw/External
   Berw/Audit
   Berw

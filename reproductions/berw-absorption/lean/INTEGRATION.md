@@ -164,3 +164,20 @@ The coordinator also completed `TheoremB.lean`. Its public statement is the actu
 One initial integration-build attempt placed `R17Switched` before its `FullMGF` import and failed on the missing `.olean`; the build order was corrected. A mechanical check then found no out-of-order dependency among the 87 build modules. The subsequent complete clean rebuild and focused B audit both passed. Audit `jmxq8l4da` measured **686 records over 685 distinct declarations**, all standard-only, and the forbidden-token scan passed.
 
 R17 is complete and the uniform `eq:pgf` is proved. R3 remains partial pending its Poisson/geometric and Gumbel consequences; R18 remains partial pending the left-tail asymptotic substitution and right tail. Theorems A, B and C are not complete.
+
+
+## Phase 7: PGF/Gumbel corollaries, complete R18 and spatial components
+
+All eight submissions of `smxq8u1ze` were independently read, compiled and axiom-audited by the coordinator; an initial extra logarithmic premise in `FixedWindowPGF` was rejected and then discharged before acceptance. Integrated modules:
+
+- `FixedWindowPGF.lean`: actual joint/family PGF limits and exact Poisson PGF target, 5 central audits.
+- `R18LeftAsymptotic.lean` and `SwitchedRightTail.lean`: actual left and canonical/right exponential tail estimates, 15+16 central audits.
+- `UniversalGumbel.lean`: universal absorption CDF limit and general-a deterministic R12 input, 8 central audits.
+- `TheoremCSelectedAverage.lean`: full two-set selected R10/disappearance Laplace approximation, 11 central audits.
+- `TheoremCTightness.lean`: actual all-m stochastic tight counts and upper-rectangle bounds, 7 central audits.
+- `MarkedPPP.lean`: per-upper-height marked PPP laws with the true intensity, compact-support exponent and rectangle/top void formulas, 19 central audits (source `PPP.lean` renamed only as a module).
+- `R16SpatialPPP.lean`: finite-intensity spatial PPP/Cox laws on Giry counting measures with actual full-history/profile mixing, 13 central audits.
+
+The coordinator additionally added `R18Tail.lean`, sharing the canonical continuous root, constructing every finite tilt root and applying the union bound to the strict left/right event. Its two-sided source-form exponential estimate is centrally audited. A combined incremental build exposed no name conflicts; a clean full rebuild then passed with **781 records over 780 distinct declarations**, all standard-only and with a clean forbidden-token scan.
+
+**R18 is complete.** R3 still needs PMF/weak/compound-law and stochastic R12 identification; Theorem C needs global/vague convergence and highest-point transfer; R16 needs the full sigma-finite disappearance/triple limit. No main A/B/C package is complete.

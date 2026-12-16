@@ -57,6 +57,13 @@ import Berw.R19TailMoments
 import Berw.TheoremB
 import Berw.SwitchedWindow
 import Berw.R17Switched
+import Berw.FixedWindowPGF
+import Berw.R18Tail
+import Berw.UniversalGumbel
+import Berw.TheoremCSelectedAverage
+import Berw.R16SpatialPPP
+import Berw.TheoremCTightness
+import Berw.MarkedPPP
 import Berw.External
 
 #print axioms Berw.B_zero
@@ -777,3 +784,106 @@ import Berw.External
 #print axioms Berw.R17.tendsto_meanDeviation
 #print axioms Berw.R17.totalDeviation_subset
 #print axioms Berw.R17.r17_normalized_totalActivity_tendsto_probability
+
+#print axioms Berw.exists_tendsto_fixedWindowPGF
+#print axioms Berw.exists_tendsto_fixedWindowFamilyPGF
+#print axioms Berw.tendsto_log_div_natCast_of_tendsto_atTop
+#print axioms Berw.integral_poissonMeasure_pgf
+#print axioms Berw.fixedWindowPGF_at_one
+
+#print axioms Berw.exp_div_rpow_eq_exp_sub_log
+#print axioms Berw.exp_div_rpow_le_one
+#print axioms Berw.exp_div_rpow_le_observationDeadline_power
+#print axioms Berw.R18LeftRateConst
+#print axioms Berw.R18LeftRateConst_pos
+#print axioms Berw.R18Rate_leftTail_lower
+#print axioms Berw.leftTail_rpow_cancellation
+#print axioms Berw.halfWindow_rpow_neg_le
+#print axioms Berw.R18LeftTailConst
+#print axioms Berw.R18LeftTailConst_nonneg
+#print axioms Berw.R18_leftTail_scalar_bound
+#print axioms Berw.exists_uniform_switched_leftAbsorption_exp_bound
+#print axioms Berw.neg_log_scale_le_switchedRescaledAbsorption
+#print axioms Berw.switched_leftAbsorption_eq_empty_of_log_lt
+#print axioms Berw.exists_uniform_switched_leftAbsorption_exp_bound_all
+
+#print axioms Berw.switchedRescaledAbsorption_gt_iff
+#print axioms Berw.measurableSet_switchedRescaledAbsorption_gt
+#print axioms Berw.switchedWindowKernel_rightTail_real
+#print axioms Berw.switchedWindowKernel_rightTail_le_R9
+#print axioms Berw.switchedCouplingMeasure_rightTail_real
+#print axioms Berw.switchedWindowWeight_nonneg
+#print axioms Berw.switchedWindowWeight_le_fullCount
+#print axioms Berw.integrable_switchedWindowWeight
+#print axioms Berw.integral_fullCountAt_succ
+#print axioms Berw.integral_switchedWindowWeight_le_initialMean
+#print axioms Berw.switchedCouplingMeasure_rightTail_le_initialMean
+#print axioms Berw.R10_observationTime_pow_le_source
+#print axioms Berw.le_R10_observationTime_of_log
+#print axioms Berw.exists_uniform_switched_rightAbsorption_bound
+#print axioms Berw.exists_uniform_switched_rightAbsorption_bound_rootFree
+#print axioms Berw.exists_uniform_switched_rightAbsorption_bound_canonical
+#print axioms Berw.exists_uniform_switched_absorption_twoSided_bound
+
+#print axioms Berw.zero_zero_pgf_eq_absorption_indicator
+#print axioms Berw.integral_zero_zero_pgf_eq_absorption_real
+#print axioms Berw.universalRescaledAbsorption_event
+#print axioms Berw.exists_universal_absorption_gumbel_error
+#print axioms Berw.scaledAbsorption_event
+#print axioms Berw.exists_scaled_absorption_mixedGumbel_error
+#print axioms Berw.tendsto_log_div_of_le
+#print axioms Berw.exists_tendsto_universal_absorption_gumbel
+
+#print axioms Berw.selectedObservationProduct_eq_observedR10Product
+#print axioms Berw.r10Sum_eq_selectedExtendedExponent
+#print axioms Berw.neg_r10Sum_eq_neg_selectedExtendedExponent
+#print axioms Berw.exists_uniform_selectedExtendedThreshold_error
+#print axioms Berw.measurable_selectedObservationProduct
+#print axioms Berw.measurable_of_finite_selection
+#print axioms Berw.integral_selectedObservationProduct_swap
+#print axioms Berw.abs_integral_sub_integral_le_of_uniform
+#print axioms Berw.observedHeights_firstSelectedThreshold_le
+#print axioms Berw.selectedExtendedExponent_firstSelectedThreshold
+#print axioms Berw.exists_uniform_selectedThreshold_markedLaplace_error
+
+#print axioms Berw.finitePoissonPointProcess
+#print axioms Berw.isProbabilityMeasure_finitePoissonPointProcess
+#print axioms Berw.integral_pointLaplace_finitePoissonPointProcess
+#print axioms Berw.finitePoissonPointProcess_voidEvent
+#print axioms Berw.finitePoissonPointProcess_real_voidEvent
+#print axioms Berw.finitePoissonKernel
+#print axioms Berw.coxSpatialKernel
+#print axioms Berw.coxSpatialPointLaw
+#print axioms Berw.coxSpatialPointLaw_voidEvent
+#print axioms Berw.coxSpatialPointLaw_real_voidEvent
+#print axioms Berw.coxSpatialPointLaw_real_void_univ
+#print axioms Berw.coxProfileSpatialPointLaw_real_void_univ
+#print axioms Berw.coxProfileSpatialPointLaw_real_void_univ_mittagLeffler
+
+#print axioms Berw.mul_measureReal_card_gt_le_of_pgf_approx
+#print axioms Berw.measureReal_card_gt_le_two_mul_of_pgf_approx
+#print axioms Berw.marksAbove_card_ae_eq_nonemptyLabels
+#print axioms Berw.selected_marksAbove_card_ae_eq_nonemptyLabels
+#print axioms Berw.tendsto_theoremB_error_components
+#print axioms Berw.exists_uniform_marksAbove_tail_of_theoremB
+#print axioms Berw.exists_uniform_disappearancePointMeasure_upperRectangle_tail
+
+#print axioms Berw.integral_poisson_power
+#print axioms Berw.integral_finitePPPProduct
+#print axioms Berw.integral_finitePPPLaw_exp_neg
+#print axioms Berw.finitePPPLaw_real_void
+#print axioms Berw.finitePPPIntensity_rate_mark
+#print axioms Berw.integral_finitePPPOfIntensity_exp_neg
+#print axioms Berw.finitePPPOfIntensity_real_void
+#print axioms Berw.theoremCHeightMeasure_Ioi
+#print axioms Berw.theoremCHeightMeasure_top
+#print axioms Berw.theoremCIntensityAbove_eq_restrict
+#print axioms Berw.integral_theoremCPointProcessAbove_exp_neg
+#print axioms Berw.theoremCPointProcessAbove_real_void
+#print axioms Berw.theoremCPointProcessAbove_real_rectangle_void
+#print axioms Berw.theoremCPointProcessAbove_real_top_void
+#print axioms Berw.integral_restrict_eq_of_nonneg_of_eq_zero_outside
+#print axioms Berw.integral_theoremCIntensity_eq_above
+#print axioms Berw.integral_theoremCPointProcessAbove_exp_neg_full
+#print axioms Berw.ae_theoremCPointProcessAbove_top_void
+#print axioms Berw.exists_integral_theoremCPointProcessAbove_exp_neg_full

@@ -173,3 +173,30 @@
 156. CHECK #151 [lean]: PASS R17Switched included in same clean integrated DAG and central standard-only audit — notes.md#53
 157. CHECK #153 [lean]: PASS SwitchedWindow included in same clean integrated DAG and central standard-only audit — notes.md#53
 - checkpoint after #157: progress
+158. PROVED: Fixed-window actual joint/family PGF limits with source hypotheses only, Poisson PGF target via exact integral formula; weak-law and compound-Poisson identification remain open, by #149 — notes.md#54
+159. CHECK #158 [lean]: PASS coordinator rebuilt revised FixedWindowPGF.lean and five standard-only axiom records; checked removal of hlog and exact source quantifiers — notes.md#54
+- checkpoint after #159: progress
+160. PROVED: Root-parametric actual R18 left-tail exponential estimate for all m≥3,x≥0 on switchedCouplingMeasure, with cutoff/rate cancellation/top cases proved; root construction wrapper and right tail remain open, by #153 — notes.md#55
+161. CHECK #160 [lean]: PASS coordinator rebuilt R18LeftAsymptotic and audit independently: 15 standard-only declarations, no diagnostics; exact root-parametric left-tail scope checked — notes.md#55
+- checkpoint after #161: progress
+162. PROVED: Actual R18 right-tail exponential estimate on switchedCouplingMeasure with rootFree and canonical-p continuous-root forms; strict/top events, R9 averaging, E V≤E S and cancellation proved; two-sided union remains open, by #51 #84 — notes.md#56
+163. CHECK #162 [lean]: PASS coordinator rebuilt SwitchedRightTail and 16 standard-only audits; checked actual R9 input, first-moment bound, discrete-root existence and canonical construction — notes.md#56
+- checkpoint after #163: progress
+164. PROVED: Deterministic universal Gumbel CDF convergence and general-a hcdf error from actual Theorem B, including top/floor events; stochastic R12 and real-valued TID packaging remain separate, by #149 — notes.md#57
+165. CHECK #164 [lean]: PASS coordinator rebuilt UniversalGumbel and eight standard-only axiom records; checked exact shifted absorption events, unique-root CDF limit and general-a hcdf shape — notes.md#57
+- checkpoint after #165: progress
+166. PROVED: Actual Theorem C selected-threshold averaging: full two-set R10/finite-top conversion plus marked disappearance Laplace error and exact selection Taylor term; tightness/vague/PPP remain open, by #90 #119 — notes.md#58
+167. CHECK #166 [lean]: PASS coordinator rebuilt TheoremCSelectedAverage and 11 standard-only audits; checked arbitrary J⊆I, absent/top labels, actual Step 1 identification and finite-selection Fubini — notes.md#58
+- checkpoint after #167: progress
+168. PROVED: Finite-intensity spatial PPP/Cox laws on Giry counting measures with exact Laplace/void formulas, actual full-history mixing and profile ML vacancy; sigma-finite disappearance/vague/highest limits remain open, by #140 — notes.md#59
+169. CHECK #168 [lean]: PASS coordinator rebuilt R16SpatialPPP and 13 standard-only audits; checked factorial product construction, probability/Laplace/void identities and actual scalar/profile mixing — notes.md#59
+- checkpoint after #169: progress
+170. PROVED: Actual Theorem C all-m stochastic tight counts and upper-rectangle real-mass bounds via PGF tail estimate plus finite initial cutoff; vague-topology/joint/PPP assembly remains open, by #122 #149 — notes.md#60
+171. CHECK #170 [lean]: PASS coordinator rebuilt TheoremCTightness and seven standard-only audits; checked PGF tail, exact timeline, all-m cutoff and real-mass rectangle conversion — notes.md#60
+- checkpoint after #171: progress
+172. PROVED: Per-upper-height marked PPP laws with exact compact-support Laplace and rectangle/top void formulas on actual Giry configurations; global superposition and BERW vague/Cox convergence remain open, by #122 — notes.md#61
+173. CHECK #172 [lean]: PASS coordinator rebuilt PPP.lean and AuditPPP.lean; 19 standard-only records, exact height intensities/top-null and compact-support exponents checked — notes.md#61
+- checkpoint after #173: progress
+174. PROVED: R18 complete: canonical continuous root shared, discrete roots constructed, actual strict left/right union has uniform exponential tail for all large m and x≥0 including top, by #160 #162 — notes.md#62
+175. CHECK #174 [lean]: PASS clean integrated 96-module DAG: 781 records over 780 declarations standard-only, focused R18 union and forbidden scan verified — notes.md#62
+- checkpoint after #175: progress

@@ -24,7 +24,7 @@ cd ../repro
 ./check.sh
 ```
 
-Exit code `0` của `check.sh` đồng nghĩa: clean rebuild thành công, audit `#print axioms` chạy được cho **686 axiom records (685 tên riêng biệt)**, và không có `sorry`/`admit`/`native_decide`/tiên đề riêng trong Lean source. Mọi record chỉ dùng `propext`, `Classical.choice`, `Quot.sound`. Trong giai đoạn campaign, lệnh này xếp hàng qua `flock` dùng chung để tránh quá tải 4 CPU.
+Exit code `0` của `check.sh` đồng nghĩa: clean rebuild thành công, audit `#print axioms` chạy được cho **781 axiom records (780 tên riêng biệt)**, và không có `sorry`/`admit`/`native_decide`/tiên đề riêng trong Lean source. Mọi record chỉ dùng `propext`, `Classical.choice`, `Quot.sound`. Trong giai đoạn campaign, lệnh này xếp hàng qua `flock` dùng chung để tránh quá tải 4 CPU.
 
 ## Các module Lean
 
@@ -50,6 +50,11 @@ Exit code `0` của `check.sh` đồng nghĩa: clean rebuild thành công, audit
 | `Berw/SwitchedWindow.lean` | Genuine switched coupling, second-half weight domination, R9 event identification và finite R18 left-tail bound |
 | `Berw/R17Switched.lean` | Full R17: actual normalized total activity convergence in probability trên switched measures |
 | `Berw/TheoremB.lean` | Uniform deterministic `eq:pgf` cho actual `E[y^{K_n}z^{A_n}]` từ R10, Fubini và Taylor variance |
+| `Berw/FixedWindowPGF.lean` | Actual fixed-window joint/family PGF limits và exact Poisson PGF |
+| `Berw/R18LeftAsymptotic.lean`; `Berw/SwitchedRightTail.lean`; `Berw/R18Tail.lean` | Full R18: left/right asymptotics và canonical two-sided exponential tail |
+| `Berw/UniversalGumbel.lean` | Deterministic universal absorption Gumbel CDF limit và general-a `hcdf` |
+| `Berw/TheoremCSelectedAverage.lean`; `Berw/TheoremCTightness.lean` | Full R10 selected averaging và all-m actual stochastic tight counts |
+| `Berw/MarkedPPP.lean`; `Berw/R16SpatialPPP.lean` | Per-height marked PPP targets, finite-intensity spatial PPP/Cox laws và exact void formulas |
 | `Berw/EarlyActivity.lean`; `Berw/R8ActualLate*.lean`; `Berw/R8Complete.lean`; `Berw/R10Dependent.lean` | Full actual dependent R8/R10 early/late activity và joint observation products |
 | `Berw/TheoremCStep1.lean` | Actual selected thresholds, floor deadlines, `+∞` handling và marked Laplace identity |
 | `Berw/TheoremCHighest.lean`; `Berw/TheoremCHighestTopology.lean` | Unique highest mark, stability/continuity và exact highest-point law |
@@ -81,6 +86,6 @@ Exit code `0` của `check.sh` đồng nghĩa: clean rebuild thành công, audit
 
 ## Giới hạn quan trọng
 
-Ba định lý chính A/B/C **chưa** được chứng minh toàn phần. R5, R7–R10, R13–R15, R17 và R21–R23, R25–R27 đã đóng theo phạm vi nguồn. Deterministic `eq:pgf` của Theorem B đã chứng minh trên actual PGF, nhưng Poisson/geometric và universal Gumbel corollaries còn mở. R18 có actual full-history increment transform cùng finite switched left-tail block, nhưng final two-sided exponential tail vẫn mở. Deterministic tail-staircases và explicit highest-point law đã có; stochastic PPP/vague/convergence transfer vẫn mở. Các gói accepted của campaign đã được tích hợp; mục tiêu A/B/C trong research ledger vẫn `OPEN`. Không được diễn giải build thành công là xác minh toàn bộ bản thảo.
+Ba định lý chính A/B/C **chưa** được chứng minh toàn phần. R5, R7–R10, R13–R15, R17–R18 và R21–R23, R25–R27 đã đóng theo phạm vi nguồn. Theorem B có uniform PGF, fixed-window PGF limits và deterministic universal Gumbel CDF; còn PMF/weak/compound-law identification và stochastic R12. R11 có selected averaging, tight counts và per-height PPP targets nhưng chưa global/vague convergence. R16 có finite spatial Cox laws nhưng chưa full sigma-finite disappearance/triple limit. Mục tiêu A/B/C trong research ledger vẫn `OPEN`.
 
 Các checkpoint đã được push lên `ngocngophuoc/ngocngophuoc.github.io`, nhánh `main`, giữ nguyên website và lịch sử có sẵn. Chỉ các bản qua integration và audit mới được push.
