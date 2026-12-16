@@ -25,4 +25,12 @@ Chưa phát hiện lỗi toán học được xác nhận trong các bước đ�
 - `Berw/Window.lean` (m3, cùng swarm): coordinator đã đối chiếu selection-before-removal và physical-slot sampling, fresh-build 16 declarations; không thấy lỗi trong phạm vi finite PMF/một-step mean. Chưa chứng minh R5/R6 hay tiệm cận nhiều bước.
 - `Berw/MittagLeffler.lean` và `Berw/GammaRatio.lean` (m7, cùng swarm): coordinator đã đọc Euler Gamma identity, xử lý riêng `t=0` và `-1<t<0`, fresh-build 21 declarations. Không giải quyết stochastic R23. Integrated audit hiện có 73 records, exit 0.
 
-- `Berw/Thresholds.lean` (m1, cùng swarm): coordinator đã soát min-top, strict tail inequalities, finite independence/unit atom và variance_sum_pi; fresh-build 14 audits. Đổi một header “Equation (5.2)” thành tên chính xác `eq:select`; không thay đổi chứng minh hay phát biểu. Integrated audit hiện có 87 records, exit 0.
+- `Berw/Thresholds.lean` (m1, cùng swarm): coordinator đã soát min-top, strict tail inequalities, finite independence/unit atom và variance_sum_pi; fresh-build 14 audits. Đổi một header “Equation (5.2)” thành tên chính xác `eq:select`; không thay đổi chứng minh hay phát biểu. Integrated audit sau cả tám gói hiện có 159 records/158 tên riêng biệt, exit 0.
+
+
+## Tích hợp tám gói: namespace và phạm vi
+
+- `Renewal.lean` và `FamilyMoments.lean` dùng lại `B_le_inv_one_sub` chuẩn từ `Bounded.lean`; tên xác suất-specific được đổi thành `B_le_inv_one_sub_prob`. Các wrapper `B_monotone`, `tendsto_B` xử lý riêng `m=0`; `B_le_succ_of_nonneg` được dùng thay vì gọi nhầm phiên bản cần `m>0`.
+- Trong `Activity.lean`, tên `Window`, `step`, `count` được đổi thành `BinaryWindow`, `shiftWindow`, `countOnes` để không xung đột với labelled `Window` kernel. Các bước build lỗi ở integration trên đã sửa và clean build cuối cùng exit 0.
+- Những thay đổi này là tích hợp API, không phải lỗi toán học mới trong bản thảo; không mở issue mới về bản thảo.
+- Các bước chưa có chứng minh sau swarm gồm residual matrix-power/mixing, `eq:approx`, R8–R10, exact history-to-PGF instantiation, PPP/vague limit, stopped/infinite activity, full R23, R19–R20 và toàn bộ Theorem A. Vì vậy swarm “solved” chỉ có nghĩa các submission tiền đề được chấm đạt, không phải mục tiêu A/B/C đã xong.

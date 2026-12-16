@@ -17,15 +17,30 @@ modules=(
   Berw/Defs
   Berw/Window
   Berw/Thresholds
+  Berw/Activity
+  Berw/Variance
+  Berw/Tails
   Berw/Recurrence
   Berw/Geometric
   Berw/Comparison
+  Berw/Bounded
+  Berw/FamilyMoments
+  Berw/PolynomialComparison
+  Berw/ConditionalComparison
+  Berw/Renewal
+  Berw/RenewalMass
+  Berw/RenewalBounds
+  Berw/RenewalFamily
+  Berw/ResidualLife
+  Berw/ResidualTilt
+  Berw/RenewalPhi
+  Berw/TiltRoot
+  Berw/RenewalKernel
   Berw/Weights
   Berw/Lambda
   Berw/Initial
   Berw/MittagLeffler
   Berw/GammaRatio
-  Berw/Bounded
   Berw/External
   Berw/Audit
   Berw

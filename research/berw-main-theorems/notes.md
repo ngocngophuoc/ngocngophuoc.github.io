@@ -17,3 +17,11 @@ Mục tiêu chỉ được coi là xong khi cả ba phát biểu A/B/C trong `pr
 7. Sau hai tích hợp trên, whole-project `./check.sh` exit 0 với **73** audit records, tất cả chỉ ba tiên đề chuẩn. A/B/C vẫn chưa được chứng minh.
 
 8. R11 Step 1 được m1 chứng minh trong `TheoremC.lean`: PMF lựa chọn Bernoulli không đồng nhất, min-ngưỡng top khi rỗng, eq:select, joint-label survival, CDF/expectation identity, bounded continuity và variance. Coordinator đã xóa build cũ và chạy lại 14 audits (`.scratch/berw-abc/m1-judge-check.log`). Integration dùng tên `Berw/Thresholds.lean`, sửa heading tài liệu từ “Equation (5.2)” thành `eq:select` duy nhất. Whole-project audit 87 records exit 0. R10, Taylor argument, vague/PPP convergence và last-label law vẫn OPEN.
+
+9. R5/R6 analytic package (m5) được chấp nhật: concrete recurrence-to-mean bridge, `Phi_second_deriv_one`, polynomial second-derivative comparison, và condExp/telescoping. Coordinator fresh-build 24 audits. Các giả thiết history/PGF instantiation vẫn OPEN, nên không đóng full R5/R6 hay Theorem B. Tích hợp khử trùng `B_le_inv_one_sub` bằng `B_prob_le_inv_one_sub`, đặt alias rõ `B_le_inv_one_sub_prob`.
+
+10. Renewal package (m2) được chấp nhật: tilt existence, Step 1 recursion/bounds, residual-life row sums/stationary law, Step 3 exact tilted sums và B∞ substitution. Coordinator fresh-build tất cả modules và 28 axiom records. Chưa có matrix-power/mixing/TV contraction, `eq:approx`, Dupper/Dsharp hoặc R8–R10. Tích hợp dùng `Bounded` chuẩn, wrapper `B_monotone`/`tendsto_B` có trường hợp `m=0`, tên riêng `B_le_succ_of_nonneg`.
+
+11. R17/R18 finite prerequisites (m4) được chấp nhận: path activity identities, conditional expectation/martingale/Bernoulli variance bounds, exact scalar chord/exponential-power estimates. Chưa stopped/infinite activity, process-specific birth-kernel on Window, actual global tail bound hay Theorem A. Tích hợp đổi `Window`/`step`/`count` thành `BinaryWindow`/`shiftWindow`/`countOnes` để tránh xung đột PMF kernel.
+
+12. Sau integration sửa beta-reduction, duplicate declaration và binder mismatches, whole-project `./check.sh` **exit 0** với **159 axiom records /158 tên riêng biệt**. Tám submission của swarm `smxpx7b5w` đều được judge chấm và tích hợp; swarm kết thúc solved ở nghĩa các submission tiền đề đạt, không phải mục tiêu A/B/C đã xong. Goal #1 vẫn OPEN.

@@ -16,3 +16,13 @@
 15. CHECK #14 [model]: PASS coordinator đọc empty-selection top, strict inequalities, true independence và integrable cutoff; chỉ Step 1 — notes.md#8
 16. CHECK #14 [lean]: PASS fresh private rebuild và 14 axiom audits; integrated 87 records exit 0 — notes.md#8
 - checkpoint after #16: progress
+17. PROVED: R5/R6 mechanism: recurrence and polynomial moments, conditional expectation/product comparison; chưa concrete BERW history/PGF instantiation — ultramath:smxpx7b5w/m5
+18. CHECK #17 [model]: PASS recurrence uniqueness, PGF double-root comparison và condExp telescoping đã được đọc; concrete instantiation còn OPEN — notes.md#9
+19. CHECK #17 [lean]: PASS fresh private build và 24 axiom audits chỉ ba tiên đề chuẩn; sau dedup cũng build chung — notes.md#9
+20. PROVED: R7 finite renewal/residual kernel: tilt, recursion, bounds, stationary law, tilted sums; chưa mixing/contraction/full asymptotics — ultramath:smxpx7b5w/m2
+21. CHECK #20 [model]: PASS direct audit of roots, min recurrence, induction bounds và stationary balance; full R7 chưa chứng minh — notes.md#10
+22. CHECK #20 [lean]: PASS full private dependency rebuild và 28 axiom audits; sau dedup integrated build cũng đạt — notes.md#10
+23. PROVED: R17/R18 finite prerequisites: activity paths, conditional variance bounds và scalar tail estimates; chưa stopped/profile-uniform results — ultramath:smxpx7b5w/m4
+24. CHECK #23 [model]: PASS kiểm tra shift potential, martingale conditional centering, Bernoulli L² và scalar bounds; không gọi là Theorem A — notes.md#11
+25. CHECK #23 [lean]: PASS fresh-private build và 20 axiom audits; sau binary-window renaming integrated audit đạt 159 records — notes.md#11
+- checkpoint after #25: progress

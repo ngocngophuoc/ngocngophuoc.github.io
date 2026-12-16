@@ -24,7 +24,7 @@ cd ../repro
 ./check.sh
 ```
 
-Exit code `0` của `check.sh` đồng nghĩa: clean rebuild thành công, audit `#print axioms` chạy được cho 87 định lý/helper, và không có `sorry`/`admit`/`native_decide`/tiên đề riêng trong Lean source. Trong giai đoạn campaign, lệnh này xếp hàng qua `flock` dùng chung để tránh quá tải 4 CPU.
+Exit code `0` của `check.sh` đồng nghĩa: clean rebuild thành công, audit `#print axioms` chạy được cho 159 axiom records (158 tên riêng biệt), và không có `sorry`/`admit`/`native_decide`/tiên đề riêng trong Lean source. Trong giai đoạn campaign, lệnh này xếp hàng qua `flock` dùng chung để tránh quá tải 4 CPU.
 
 ## Các module Lean
 
@@ -42,10 +42,13 @@ Exit code `0` của `check.sh` đồng nghĩa: clean rebuild thành công, audit
 | `Berw/Initial.lean` | Gamma recurrence `h_t(k+1)=(1+t/k)h_t(k)` |
 | `Berw/MittagLeffler.lean` | (5.2), product form và uniqueness của normalized recurrence |
 | `Berw/GammaRatio.lean` | Gamma-ratio limit và hai-phía bounds toàn miền `t>−1` |
+| `Berw/FamilyMoments.lean`; `Berw/PolynomialComparison.lean`; `Berw/ConditionalComparison.lean` | R5/R6: mean recurrence, product-PGF moments, condExp comparison; history instantiation còn thiếu |
+| `Berw/Renewal*.lean`; `Berw/Residual*.lean`; `Berw/TiltRoot.lean` | R7: tilt, renewal bounds, residual stationary law; chưa mixing/contraction và full Dupper/Dsharp |
+| `Berw/Activity.lean`; `Berw/Variance.lean`; `Berw/Tails.lean` | R17/R18: finite activity, martingale variance, scalar tail tools; stopping và uniform tail chưa xong |
 | `Berw/Audit.lean` | `#print axioms` cho mọi kết quả được report |
 
 ## Giới hạn quan trọng
 
-Ba định lý chính A/B/C và phần lớn lập luận xác suất **chưa** được formal hóa. Lemma 3.1–3.2 mới được chứng minh ở phần nội dung đại số nêu chi tiết trong báo cáo; R22 và R25 là hai tiền đề đã hoàn tất; R23 mới có các tiền đề giải tích, cửa sổ mới có một-step probability kernel, và Theorem C mới có Step 1 (random thresholds). Một swarm Ultramath đang khảo sát các phần xác suất/renewal/point-process còn lại. Không được diễn giải build thành công là xác minh toàn bộ bản thảo.
+Ba định lý chính A/B/C và phần lớn lập luận xác suất **chưa** được formal hóa. Lemma 3.1–3.2 mới được chứng minh ở phần nội dung đại số nêu chi tiết trong báo cáo; R22 và R25 là hai tiền đề đã hoàn tất; R23 mới có các tiền đề giải tích, cửa sổ mới có một-step probability kernel, Theorem C mới có Step 1 (random thresholds). Tám gói tiền đề của swarm `smxpx7b5w` đã được tích hợp; còn thiếu mixing/renewal asymptotics, concrete-history instantiation, PPP/vague convergence và stopped moment estimates. Một swarm Ultramath đang khảo sát các phần xác suất/renewal/point-process còn lại. Không được diễn giải build thành công là xác minh toàn bộ bản thảo.
 
 Phiên bản cũ đã được push lên `ngocngophuoc/ngocngophuoc.github.io`, nhánh `main`, commit hợp nhất `a3da637ccabe657af440df671eac3251ecf7949e`. Các bổ sung sau phải chờ integration và audit mới được push.
