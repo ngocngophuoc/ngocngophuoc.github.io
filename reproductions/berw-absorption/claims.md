@@ -50,3 +50,5 @@ Các mục dưới đây **không** được dùng làm giả định trong các
 | E4 | Jagers–Klebaner–Sagitov, PNAS 104 (2007), DOI `10.1073/pnas.0610816104` | Survival asymptotic dẫn tới Gumbel cho independent subcritical branching families. | Chỉ heuristic “Why a Gumbel law appears” | Chưa lấy nguồn; không dùng trong Lean |
 | E5 | Lindo–Sagitov (2018), DOI `10.1080/17442508.2017.1357722` | Linear-fractional branching populations. | Chỉ tham khảo nền cho R4 | Chưa lấy nguồn; không dùng trong Lean |
 | E6 | Lambert, Proposition 5.6, DOI `10.1214/09-AOP485` | Continuous-time counterpart của tỷ số tại `z=0`. | Chỉ so sánh sau R4 | Chưa lấy nguồn; không dùng trong Lean |
+| R26 | §4.1, `eq:approx` | Các chặn định lượng `0≤λ−λ_m≤C/m`, `|μ_m−μ|≤C/m`, và relative error của cumulative tilted mass so với `w(j/m)`, m≥2. | given (by right-integral and convexity) | R21, R25 | step |
+| R27 | §4.1, câu sau `eq:approx` | `λ_m≥log(1/p)`, nên `1−r=e^{0}−e^{−λ_m/m}` bị chặn trên/dưới bởi hằng số dương nhân `1/m`. | sketched | R26 | step |

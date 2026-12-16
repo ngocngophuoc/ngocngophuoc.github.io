@@ -2,7 +2,7 @@
 
 **Nguồn:** tệp TeX người dùng cung cấp, SHA-256 `67795ce69f1f764b5e47f6ccbee19747ab291d4bbdc9c216bf0ca35efd5ba0ef`, nhận ngày 2026-12-16. Tác giả để trống trong tệp; không có số phiên bản.
 
-> **Trạng thái:** ít nhất **25** kết quả trọng yếu được lập danh mục (inventory một phần); **14** được hình thức hóa toàn bộ hoặc một phần; **6** được chứng minh đúng như khẳng định đã chọn trong bản thảo (**0** từ giả định ngoài, **6** theo chứng minh của bản thảo); **0** bị bác bỏ; **8** chỉ được chứng minh ở dạng thu hẹp/tiền đề; **0** được hình thức hóa nhưng bỏ dở bằng `sorry`. Issues: **0 fatal, 0 major, 0 minor confirmed, 0 suspected**. Reproduction: **2/2** nhóm kiểm tra đạt. **Các định lý chính A, B, C chưa được chứng minh trong Lean.**
+> **Trạng thái:** ít nhất **26** kết quả trọng yếu được lập danh mục (inventory một phần); **15** được hình thức hóa toàn bộ hoặc một phần; **7** được chứng minh đúng như khẳng định đã chọn trong bản thảo (**0** từ giả định ngoài, **7** theo chứng minh của bản thảo); **0** bị bác bỏ; **8** chỉ được chứng minh ở dạng thu hẹp/tiền đề; **0** được hình thức hóa nhưng bỏ dở bằng `sorry`. Issues: **0 fatal, 0 major, 0 minor confirmed, 0 suspected**. Reproduction: **3/3** nhóm kiểm tra đạt. **Các định lý chính A, B, C chưa được chứng minh trong Lean.**
 
 ## 1. Bản thảo và phạm vi
 
@@ -35,6 +35,8 @@ Không có lỗi toán học được xác nhận trong phạm vi đã kiểm tr
 | Recurrence và product bound | `repro/check_recurrences.py`; bảng output `.txt`; tính lại độc lập bằng `Fraction` | Mọi equality chính xác; tolerance `0`; mọi inequality đúng | **1,614** checks đạt: `m=1..4`, ba giá trị `p`, `n=0..8`, `j=0..m`, bốn giá trị `z` | Agree trên miền hữu hạn đã khai báo |
 | Ví dụ `p=1/2` và weights | `repro/check_explicit.py`; SymPy + mpmath 50 digits | Moment bậc `0..30` trùng symbolic; sai số quadrature `<1e−30`; `w(1)=1` sai số `<1e−40` | Tất cả đạt; `λ=1.25643120862616967698…`, `C_p=0.42191678282618506211…` | Agree cho các biểu thức đã so sánh |
 
+| eq:approx (R26) | `repro/check_approximations.py`; `repro/check_approximations.txt` | Các explicit bound đúng sai số `<1e−25` (dấu `<1e−30`) | **153** inequalities đạt tại `p=1/4,1/2,4/5`, `m=2,3,10`, mọi `j≤m` | Agree trên bounded cases đã khai báo |
+
 Giá trị `C_p` trên là kết quả tính lại độc lập, không phải một số in sẵn trong bản thảo. Quadrature không được xem là chứng minh interval arithmetic.
 
 ## 5. Trạng thái Lean
@@ -59,7 +61,7 @@ Giá trị `C_p` trên là kết quả tính lại độc lập, không phải m
 | R14 | Weight identities | `integral_exp_mul`, `weight_zero`, `weight_eq_closed_form`, `weight_one` | **Exact**, giả định `λ≠0` và root equation | **Proved** | Follows the paper |
 | R15 | Mean weight | `integral_weight` | **Exact** cho phép tính `∫w=(1−p)/λ` | **Proved** | Follows the paper |
 | R16 | Corollary 5.1 | — | Not formalized | Not proved | n/a |
-| R17 | Proposition 5.2 | `Activity.lean`: `remainingWeight_step_add_count`, `activity_eq_initialWeight_sub_final`, `centered_births_sum_div`; `Variance.lean`: `variance_sum_martingale_differences`, `variance_sum_bernoulli_sub_le`, `variance_sum_bernoulli_sub_const_mul_le` | **Partial:** finite-horizon shift-window paths và exact conditional expectation variance; chưa actual absorption kernel/stopped infinite sum/profile limit | **Proved finite prerequisites**; Ultramath `smxpx7b5w/m4`, rebuild 20 audits | Follows the paper pre-stopping; full R17 chưa xong |
+| R17 | Proposition 5.2 | `ActivityLimit.lean`: `activity_mean_variance_of_summable`, `exists_l2_sum_martingale_differences`, `infiniteActivity_eq_of_summable`; `Activity.lean`: `remainingWeight_step_add_count`, `activity_eq_initialWeight_sub_final`, `centered_births_sum_div`; `Variance.lean`: `variance_sum_martingale_differences`, `variance_sum_bernoulli_sub_le`, `variance_sum_bernoulli_sub_const_mul_le` | **Partial:** finite-horizon shift-window paths và exact conditional expectation variance; chưa exact labelled trajectory, `hAsum` từ R6, và final profile/probability limit | **Proved infinite-horizon moment bounds under explicit inputs**; finite core: `smxpx7b5w/m4`, infinite part: `smxpyr32y/m1`, coordinator clean-rebuild cả hai | Follows the paper through infinite horizon; actual process/profile input còn OPEN |
 | R18 | Lemma 5.3 | `one_sub_exp_neg_mul_ge`, `rpow_mul_exp_neg_le`, `exp_neg_le_mul_rpow_neg`, `one_sub_exp_factor_pow_le_exp_neg` | **Partial:** exact scalar bounds, kể cả `θ^θe^−θ`; chưa conditional iteration, global bounds, negative moments của `Z_p` hay `P(|L_m|>x)≤Ce^{−θx}` | **Proved scalar analytic prerequisites**; m4 cùng swarm | Follows the scalar steps of the paper |
 | R19 | `eq:mgf`, moments | — | Not formalized | Not proved | n/a |
 | R20 | Bernoulli first step | — | Not formalized | Not proved | n/a |
@@ -68,8 +70,10 @@ Giá trị `C_p` trên là kết quả tính lại độc lập, không phải m
 | R23 | Lemma 5.1 | `initialMean_succ`, `eq_initialMean_of_recurrence`, `tendsto_initialH_div_rpow`, `tendsto_initialMean_div_rpow`, `exists_initialMean_div_rpow_bounds`, hai recurrence bridges; chi tiết `GammaRatio.lean` | **Partial:** đúng (5.2), recurrence và Gamma-ratio asymptotic/bounds toàn miền `t>−1`; chưa có stochastic process/martingale/UI/profile | **Proved analytic prerequisites**; Ultramath `smxpx7b5w/m7`, coordinator đọc và rebuild 21 audits | Follows deterministic parts of the paper; full R23 remains open |
 | R24 | Hai vị trí đầu/cuối | — | Not formalized | Not proved | n/a |
 | R25 | Existence/uniqueness của `λ` | `continuous_weight_one`, `strictMono_weight_one`, `tendsto_weight_one_atTop`, `exists_weight_one`, `exists_unique_lambda_integral`, `exists_unique_lambda` | **Exact:** `0<p<1`; cả tồn tại/duy nhất và hai dạng phương trình | **Proved**; Ultramath `smxpx7b5w/m8`, coordinator đọc và clean-rebuild lại | Follows the paper, làm chặt IVT và tính đơn điệu |
+| R26 | `eq:approx` | `finite_tilt_gap`, `finite_tilt_gap_const`, `discreteTiltMean_eq_approx`, `cumulativeTilt_relative_eq_approx`, `cumulativeTilt_relative_ratio_eq_approx`, `exists_discrete_root_all_eq_approx` | **Exact** dưới dạng uniform explicit inequalities cho `m≥2`, nghiệm thật của `tiltSum(p/m)` | **Proved**; Ultramath `smxpyr32y/m7`, coordinator clean-build 8 main audits và recompute 153 cases | Follows the integral/convexity argument of the paper |
+| R27 | Câu sau `eq:approx` về `λ_m≥log(1/p)` và `1−r` | — | Not formalized; R26 không tự động chứng minh hai bổ đề này | Not proved | n/a |
 
-Tổng cộng **159 axiom records** (158 tên riêng biệt) được liệt kê trong audit; con số này gồm các helper lemmas và không tương ứng với số kết quả của bản thảo. Tám gói được chấp nhận từ swarm `smxpx7b5w` đã được tích hợp. Đây là các tiền đề có kiểm chứng, không phải lời giải của toàn bộ A/B/C.
+Tổng cộng **178 axiom records** (177 tên riêng biệt) được liệt kê trong audit; con số này gồm các helper lemmas và không tương ứng với số kết quả của bản thảo. Tám gói được chấp nhận từ swarm `smxpx7b5w` đã được tích hợp. Đây là các tiền đề có kiểm chứng, không phải lời giải của toàn bộ A/B/C.
 
 ## 6. External assumptions
 
@@ -77,7 +81,7 @@ Tổng cộng **159 axiom records** (158 tên riêng biệt) được liệt kê
 
 | External axioms in Lean | Dùng bởi | Kết quả `#print axioms` |
 |---|---|---|
-| 0 | Không có | Chỉ `propext`, `Classical.choice`, `Quot.sound` cho cả 159 axiom records được audit |
+| 0 | Không có | Chỉ `propext`, `Classical.choice`, `Quot.sound` cho cả 178 axiom records được audit |
 
 ## 7. Commands và versions
 
@@ -92,8 +96,8 @@ Script xóa và tạo lại chỉ `lean/.build`, compile từng module theo th�
 
 ## 8. Chưa làm
 
-- Chưa formal hóa R1–R3, R8–R10, R12, R16, R19–R20, R24 đầy đủ; R6/R7/R17/R18/R23 mới chỉ đạt các phần đã liệt kê. **Không có A/B/C nào được tuyên bố đã chứng minh toàn phần**. Cần xây dựng probability process, conditional expectation, renewal/mixing estimates, asymptotic analysis, point-process topology và moment convergence.
+- Chưa formal hóa R1–R3, R8–R10, R12, R16, R19–R20, R24, R27 đầy đủ; R6/R7/R17/R18/R23 mới chỉ đạt các phần đã liệt kê. **Không có A/B/C nào được tuyên bố đã chứng minh toàn phần**. Cần xây dựng probability process, conditional expectation, renewal/mixing estimates, asymptotic analysis, point-process topology và moment convergence.
 - Chưa xác nhận E1–E6 với ấn bản gốc vì các kết quả Lean hiện tại không dùng chúng; không có phát biểu nào về tính đúng đắn của các citation này.
 - Chưa chạy bất kỳ code nào của tác giả; chỉ chạy code mới viết trong `repro/`.
-- R22 được viết bởi thành viên `m6` của Ultramath `smxpx7b5w` (`moonshotai/kimi-k3.1-pro`) và R25 bởi `m8`; coordinator đọc source, so với bản thảo, clean-rebuild riêng và đọc axiom output trước khi chấp nhận. Các gói còn lại được m1 (R11 Step 1), m2 (R7), m3 (window model), m4 (R17/R18), m5 (R5/R6) và m7 (R23) viết; coordinator cũng đọc và rebuild từng gói trước khi chấp nhận. Không có reviewer người độc lập.
+- R22 được viết bởi thành viên `m6` của Ultramath `smxpx7b5w` (`moonshotai/kimi-k3.1-pro`) và R25 bởi `m8`; coordinator đọc source, so với bản thảo, clean-rebuild riêng và đọc axiom output trước khi chấp nhận. Các gói còn lại ở vòng một được m1 (R11 Step 1), m2 (R7), m3 (window model), m4 (R17/R18), m5 (R5/R6) và m7 (R23) viết; coordinator cũng đọc và rebuild từng gói trước khi chấp nhận. Vòng hai: m7 của `smxpyr32y` chứng minh R26 và m1 chứng minh infinite-activity moment block; cả hai được coordinator đọc source và clean-rebuild. Không có reviewer người độc lập.
 - Phiên bản Lean cũ đã đưa lên repo `ngocngophuoc/ngocngophuoc.github.io`, nhánh `main`, commit hợp nhất `a3da637ccabe657af440df671eac3251ecf7949e`. Các bổ sung A/B/C/dependencies mới sẽ chỉ được push sau khi đã build/audit. Không sử dụng mật khẩu, token hay SSH key.

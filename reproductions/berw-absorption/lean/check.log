@@ -4,6 +4,14 @@ BUILD Berw/Thresholds
 BUILD Berw/Activity
 BUILD Berw/Variance
 BUILD Berw/Tails
+BUILD Berw/InfiniteActivity
+BUILD Berw/ActivityLimit
+Berw/ActivityLimit.lean:176:73: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+Berw/ActivityLimit.lean:291:4: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
 BUILD Berw/Recurrence
 BUILD Berw/Geometric
 BUILD Berw/Comparison
@@ -66,6 +74,19 @@ BUILD Berw/TiltRoot
 BUILD Berw/RenewalKernel
 BUILD Berw/Weights
 BUILD Berw/Lambda
+BUILD Berw/Approximations
+Try this:
+  [apply] ring_nf
+
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+Try this:
+  [apply] ring_nf
+
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
 BUILD Berw/Initial
 BUILD Berw/MittagLeffler
 BUILD Berw/GammaRatio
@@ -230,6 +251,25 @@ BUILD Berw/Audit
 'Berw.variance_sum_bernoulli_sub_le' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Berw.integral_sum_bernoulli_sub_eq_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Berw.variance_sum_bernoulli_sub_const_mul_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.finite_tilt_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.finite_tilt_gap_const' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.exists_discrete_root_eq_approx' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.discreteTiltMean_eq_approx' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.exists_discrete_root_rate_and_mean_eq_approx' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.cumulativeTilt_relative_eq_approx' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.cumulativeTilt_relative_ratio_eq_approx' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.exists_discrete_root_all_eq_approx' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.norm_sq_lp_two_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.exists_l2_sum_martingale_differences' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.exists_l2_sum_bernoulli_sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.exists_l2_sum_bernoulli_sub_const_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.remainingWeight_le_succ_mul_countOnes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.ae_summable_norm_of_summable_integral_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.ae_summable_and_integral_tsum_of_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.summable_births_and_remainingWeight_tendsto_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.infiniteActivity_eq_of_summable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.tendsto_centered_births_sum_of_summable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.activity_mean_variance_of_summable' depends on axioms: [propext, Classical.choice, Quot.sound]
 BUILD Berw
 AUDIT Berw/Audit.lean
 'Berw.B_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
@@ -391,6 +431,25 @@ AUDIT Berw/Audit.lean
 'Berw.variance_sum_bernoulli_sub_le' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Berw.integral_sum_bernoulli_sub_eq_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Berw.variance_sum_bernoulli_sub_const_mul_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.finite_tilt_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.finite_tilt_gap_const' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.exists_discrete_root_eq_approx' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.discreteTiltMean_eq_approx' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.exists_discrete_root_rate_and_mean_eq_approx' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.cumulativeTilt_relative_eq_approx' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.cumulativeTilt_relative_ratio_eq_approx' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.exists_discrete_root_all_eq_approx' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.norm_sq_lp_two_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.exists_l2_sum_martingale_differences' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.exists_l2_sum_bernoulli_sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.exists_l2_sum_bernoulli_sub_const_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.remainingWeight_le_succ_mul_countOnes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.ae_summable_norm_of_summable_integral_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.ae_summable_and_integral_tsum_of_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.summable_births_and_remainingWeight_tendsto_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.infiniteActivity_eq_of_summable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.tendsto_centered_births_sum_of_summable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.activity_mean_variance_of_summable' depends on axioms: [propext, Classical.choice, Quot.sound]
 FORBIDDEN-TOKEN SCAN
 PASS: no sorry/admit/native_decide/axiom tokens in Lean sources
 PASS: clean build and axiom audit completed

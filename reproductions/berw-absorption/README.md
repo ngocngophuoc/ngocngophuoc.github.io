@@ -5,7 +5,7 @@
 ## Điều hướng
 
 - **Báo cáo và phạm vi:** [`REPORT.md`](REPORT.md)
-- **Danh mục 25 kết quả:** [`claims.md`](claims.md)
+- **Danh mục 26 kết quả:** [`claims.md`](claims.md)
 - **Audit vấn đề:** [`issues.md`](issues.md)
 - **Nguồn TeX nguyên byte:** [`source/BERW_absorption.tex`](source/BERW_absorption.tex)
 - **Entrypoint Lean:** [`lean/Berw.lean`](lean/Berw.lean)
@@ -24,7 +24,7 @@ cd ../repro
 ./check.sh
 ```
 
-Exit code `0` của `check.sh` đồng nghĩa: clean rebuild thành công, audit `#print axioms` chạy được cho 159 axiom records (158 tên riêng biệt), và không có `sorry`/`admit`/`native_decide`/tiên đề riêng trong Lean source. Trong giai đoạn campaign, lệnh này xếp hàng qua `flock` dùng chung để tránh quá tải 4 CPU.
+Exit code `0` của `check.sh` đồng nghĩa: clean rebuild thành công, audit `#print axioms` chạy được cho 178 axiom records (177 tên riêng biệt), và không có `sorry`/`admit`/`native_decide`/tiên đề riêng trong Lean source. Trong giai đoạn campaign, lệnh này xếp hàng qua `flock` dùng chung để tránh quá tải 4 CPU.
 
 ## Các module Lean
 
@@ -45,6 +45,8 @@ Exit code `0` của `check.sh` đồng nghĩa: clean rebuild thành công, audit
 | `Berw/FamilyMoments.lean`; `Berw/PolynomialComparison.lean`; `Berw/ConditionalComparison.lean` | R5/R6: mean recurrence, product-PGF moments, condExp comparison; history instantiation còn thiếu |
 | `Berw/Renewal*.lean`; `Berw/Residual*.lean`; `Berw/TiltRoot.lean` | R7: tilt, renewal bounds, residual stationary law; chưa mixing/contraction và full Dupper/Dsharp |
 | `Berw/Activity.lean`; `Berw/Variance.lean`; `Berw/Tails.lean` | R17/R18: finite activity, martingale variance, scalar tail tools; stopping và uniform tail chưa xong |
+| `Berw/Approximations.lean` | R26: explicit quantitative `eq:approx` cho actual discrete root |
+| `Berw/InfiniteActivity.lean`; `Berw/ActivityLimit.lean` | Infinite-horizon martingale và moment activity; cần filtered trajectory và `hAsum` thực tế |
 | `Berw/Audit.lean` | `#print axioms` cho mọi kết quả được report |
 
 ## Giới hạn quan trọng

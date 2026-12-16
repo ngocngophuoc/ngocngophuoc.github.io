@@ -21,3 +21,12 @@ The eight submissions established deterministic, finite-probability and analytic
 - stopped/infinite activity, full R23, R16/R17 completion, R19–R20 and assembly of Theorem A.
 
 `research/berw-main-theorems/work/phase2.md` lists those remaining targets. A status of *solved* on the completed swarm refers to its accepted prerequisite submissions, not to the main theorems.
+
+
+## Phase 2 integration (accepted so far)
+
+- `Approximations.lean` from `smxpyr32y/m7` completes R26 (the explicit form of `eq:approx`); 153 independent numerical inequalities were checked as an additional reproduction.
+- `InfiniteActivity.lean` and `ActivityLimit.lean` from `smxpyr32y/m1` close the infinite-horizon R17 moment block under summable expected activity; the actual filtered BERW trajectory and that sum remain open.
+- Import prefix `InfiniteActivity` was corrected to `Berw.InfiniteActivity` on integration.
+
+The current integrated audit is **178 records / 177 distinct names**. The target A/B/C remains open, and later phase-2 submissions have not been counted here.

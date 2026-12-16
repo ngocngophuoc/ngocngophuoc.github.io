@@ -20,6 +20,8 @@ modules=(
   Berw/Activity
   Berw/Variance
   Berw/Tails
+  Berw/InfiniteActivity
+  Berw/ActivityLimit
   Berw/Recurrence
   Berw/Geometric
   Berw/Comparison
@@ -38,6 +40,7 @@ modules=(
   Berw/RenewalKernel
   Berw/Weights
   Berw/Lambda
+  Berw/Approximations
   Berw/Initial
   Berw/MittagLeffler
   Berw/GammaRatio

@@ -20,3 +20,9 @@
 8. R16–R20 và assembly các moment của Theorem A, sau khi R3/R11 đã xong.
 
 Mọi module phải compile cùng namespace hiện tại (Lean 4.33.1). Không thay phát biểu chính bằng phiên bản yếu hơn. Nếu không hoàn thành, báo cáo exact missing theorem/counterexample thay vì đưa giả định mới vào `External.lean`.
+
+## Tiến độ đã tích hợp sau phase 2 (m7, m1)
+
+- **R26 / `eq:approx` hoàn tất:** `Berw/Approximations.lean` với actual discrete roots, 8 main audits và 153 numerical checks. R27 và residual Power/mixing vẫn OPEN.
+- **R17 infinite moment block:** `Berw/InfiniteActivity.lean` và `Berw/ActivityLimit.lean`; mean/bound đã chứng minh dưới conditional means + summable expected activity. Hai việc còn lại là exact filtered trajectory và `hAsum` của R6.
+- Root audit hiện có **178 records/177 tên riêng biệt**. Mọi hạng mục 1–8 chưa giải quyết khác vẫn OPEN; không ghép rời rạc thành A/B/C.

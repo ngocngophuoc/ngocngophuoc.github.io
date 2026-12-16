@@ -34,3 +34,9 @@ Chưa phát hiện lỗi toán học được xác nhận trong các bước đ�
 - Trong `Activity.lean`, tên `Window`, `step`, `count` được đổi thành `BinaryWindow`, `shiftWindow`, `countOnes` để không xung đột với labelled `Window` kernel. Các bước build lỗi ở integration trên đã sửa và clean build cuối cùng exit 0.
 - Những thay đổi này là tích hợp API, không phải lỗi toán học mới trong bản thảo; không mở issue mới về bản thảo.
 - Các bước chưa có chứng minh sau swarm gồm residual matrix-power/mixing, `eq:approx`, R8–R10, exact history-to-PGF instantiation, PPP/vague limit, stopped/infinite activity, full R23, R19–R20 và toàn bộ Theorem A. Vì vậy swarm “solved” chỉ có nghĩa các submission tiền đề được chấm đạt, không phải mục tiêu A/B/C đã xong.
+
+## Vòng hai: R26 và infinite activity
+
+- m7 (`smxpyr32y`) chứng minh đầy đủ ba thành phần của `eq:approx` theo exact constants. Coordinator đọc toàn bộ mã, fresh-build 8 main audits và tái tính 153 inequalities với mpmath. R7 toàn phần vẫn chưa xong; matrix-power/mixing và Dupper/Dsharp vẫn OPEN. Câu R27 về lower bound `λ_m` và `1−r` được tách riêng, chưa formal hóa.
+- m1 (`smxpyr32y`) chứng minh infinite-horizon R17 moment package. Coordinator đã kiểm tra L² construction, a.e. subsequence identification và dấu `R_n−R0`; hai tiền đề còn OPEN là exact filtered trajectory và summable expected activity từ R6. Đây không phải full Theorem A hay profile limit.
+- Integration sửa một prefix import thành `Berw.InfiniteActivity`. Clean whole-project audit gồm **178 records/177 tên riêng biệt** exit 0; reproduction ba nhóm exit 0.

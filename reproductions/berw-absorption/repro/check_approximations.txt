@@ -1,0 +1,2 @@
+PASS: 153 numeric inequalities; tolerance < 1e-25 (sign tolerance 1e-30)
+Range: p=1/4,1/2,4/5; m=2,3,10; j=1,...,m

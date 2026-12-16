@@ -26,3 +26,11 @@
 24. CHECK #23 [model]: PASS kiểm tra shift potential, martingale conditional centering, Bernoulli L² và scalar bounds; không gọi là Theorem A — notes.md#11
 25. CHECK #23 [lean]: PASS fresh-private build và 20 axiom audits; sau binary-window renaming integrated audit đạt 159 records — notes.md#11
 - checkpoint after #25: progress
+26. PROVED: R26: full quantitative eq:approx với actual discrete roots, mu_m và cumulative tilt ratio bounds đúng range của nguồn — ultramath:smxpyr32y/m7
+27. CHECK #26 [model]: PASS coordinator đọc right-mesh/convexity, actual discrete root, ratio denominator dương và các explicit constants — notes.md#13
+28. CHECK #26 [lean]: PASS clean private build và 8 main axiom records; sót phần mixing/R7, không thêm giả thiết — notes.md#13
+29. CHECK #26 [compute]: PASS 153 inequality checks tại p=1/4,1/2,4/5 và m=2,3,10, tolerance <1e-25; chỉ kiểm tra hữu hạn bổ trợ — notes.md#13
+30. PROVED: R17 infinite-horizon moment block dưới conditional birth means và summable expected activity; chưa trajectory/profile instantiation — ultramath:smxpyr32y/m1
+31. CHECK #30 [model]: PASS L² limit identification, dấu boundary R_n−R0, mean/variance scaling; hai giả thiết instantiation còn OPEN — notes.md#14
+32. CHECK #30 [lean]: PASS clean private build và 11 axiom audits chỉ ba tiên đề chuẩn; không thay thế A/B/C — notes.md#14
+- checkpoint after #32: progress

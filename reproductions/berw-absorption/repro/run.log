@@ -13,3 +13,5 @@ p=1/2: lambda=1.25643120862616967698273761661
         mu=0.602047452684083455213940427978, kappa=1.66099863979448967318896692969
         beta=0.254013924345168366133545834254, C_p=0.421916782826185062112113108663
 PASS: weight normalisation and average agree; tolerances 1e-40 and 1e-30
+PASS: 153 numeric inequalities; tolerance < 1e-25 (sign tolerance 1e-30)
+Range: p=1/4,1/2,4/5; m=2,3,10; j=1,...,m
