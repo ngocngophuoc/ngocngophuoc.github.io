@@ -70,3 +70,10 @@ The final clean combined build exited 0 and passed the forbidden scan. Measured 
 ## R27: two-sided finite-root decay
 
 The coordinator added `R27.lean` directly from the integrated root bounds. It proves `−log p ≤ λ_m` and the explicit p-only estimate `(-log p)e^{-2/p}/m ≤ 1-r ≤ (2/p)/m`, including the packaged source-form quantifiers. The proof separates `t/m ≤ 2/(pm)` from `2/(pm) ≤ 2/p` and uses only `1+x≤exp x`. Four declarations were added to the central audit. The full clean DAG passed with **360 records / 359 distinct declarations**, all standard-only; A/B/C remain open.
+
+
+## Phase 3: actual full-history R23 core
+
+Accepted and integrated `smxq0kvjc/m3`: `RpowUI`, `FullHistory`, `FullMoments`, `FullConvergence`, `FullMomentLimits`, `FullUI`, and `FullProfile`. Independent review rebuilt all seven original modules and 18 audits before acceptance; integration only added `Berw.` import prefixes.
+
+These files construct the genuine full-memory BERW by Ionescu–Tulcea, prove its conditional `h_t` recursion and normalized martingales, derive the almost-sure normalized limit and strict positivity, establish real-order UI and exact moments, and prove the floor-indexed profile-mass limit. They do not yet assemble empirical finite-measure weak convergence or the MGF series, so R23 stays partial and A/B/C stay open. The full clean root build passed with **378 records / 377 distinct names**, all standard-only. Phase 3 ended with eight accepted component submissions; “solved” is not a claim that the main goal is solved.

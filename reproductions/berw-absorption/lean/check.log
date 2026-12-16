@@ -467,6 +467,125 @@ BUILD Berw/ActualActivity
 BUILD Berw/Initial
 BUILD Berw/MittagLeffler
 BUILD Berw/GammaRatio
+BUILD Berw/RpowUI
+Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+Berw/RpowUI.lean:15:28: warning: Variable name `hB` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hB
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Berw/RpowUI.lean:23:49: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+Berw/RpowUI.lean:48:62: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+BUILD Berw/FullHistory
+Berw/FullHistory.lean:39:30: warning: Variable name `i` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _i
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Berw/FullHistory.lean:54:56: warning: Variable name `i` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _i
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Berw/FullHistory.lean:68:14: warning: Variable name `i` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _i
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Berw/FullHistory.lean:94:11: warning: Variable name `i` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _i
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Berw/FullHistory.lean:102:46: warning: Variable name `i` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _i
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Berw/FullHistory.lean:192:12: warning: Variable name `i` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _i
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Berw/FullHistory.lean:242:54: warning: This simp argument is unused:
+  Nat.cast_add
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [stepBit, Bool.false_eq_true, ↓reduceIte, Nat.cast_one, Nat.cast_zero, add_zero, smul_eq_mul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Berw/FullHistory.lean:242:68: warning: This simp argument is unused:
+  Nat.cast_one
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [stepBit, Bool.false_eq_true, ↓reduceIte, Nat.cast_add, Nat.cast_zero, add_zero, smul_eq_mul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Berw/FullHistory.lean:243:4: warning: This simp argument is unused:
+  Nat.cast_zero
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [stepBit, Bool.false_eq_true, ↓reduceIte, Nat.cast_add, Nat.cast_one, add_zero, smul_eq_mul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+BUILD Berw/FullMoments
+BUILD Berw/FullConvergence
+BUILD Berw/FullMomentLimits
+BUILD Berw/FullUI
+Berw/FullUI.lean:202:40: warning: Variable name `hp₀` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hp₀
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Berw/FullUI.lean:202:60: warning: Variable name `hp₁` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hp₁
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Berw/FullUI.lean:240:54: warning: Variable name `hp₀` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hp₀
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Berw/FullUI.lean:241:5: warning: Variable name `hp₁` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hp₁
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+BUILD Berw/FullProfile
+Berw/FullProfile.lean:46:75: warning: This simp argument is unused:
+  hn
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [profileMass, k, fullCountAt, if_neg hk0, Function.comp_apply, Nat.cast_add, Nat.cast_one]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Berw/FullProfile.lean:59:63: warning: Variable name `hp₁` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hp₁
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
 BUILD Berw/TheoremACumulants
 Berw/TheoremACumulants.lean:66:12: warning: This simp argument is unused:
   one_div
@@ -978,6 +1097,24 @@ BUILD Berw/Audit
 'Berw.mgf_sub_integral_expClamp_le_of_exp_abs' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Berw.tendsto_mgf_of_tendstoInDistribution_of_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Berw.tendsto_mgf_of_tendstoInDistribution_of_real_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.fullMeasure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.condExp_stepBit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.condExp_initialH' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.integral_initialH_prefix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.martingale_normalizedH' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.ae_tendsto_scaledFullLimit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.ae_tendsto_prefixCount_div_rpow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.ae_fullLimit_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.ae_prefixCount_atTop' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.ae_tendsto_normalizedH_to_fullLimit_rpow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.uniformIntegrable_of_integral_rpow_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.uniformIntegrable_normalizedH' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.integral_fullLimit_rpow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.integral_fullLimit_rpow_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.exists_prefixRpow_integral_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.tendsto_profileMass_of_tendsto' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.ae_tendsto_profileMass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.ae_tendsto_profileMass_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
 BUILD Berw
 AUDIT Berw/Audit.lean
 'Berw.B_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
@@ -1350,6 +1487,24 @@ AUDIT Berw/Audit.lean
 'Berw.mgf_sub_integral_expClamp_le_of_exp_abs' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Berw.tendsto_mgf_of_tendstoInDistribution_of_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Berw.tendsto_mgf_of_tendstoInDistribution_of_real_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.fullMeasure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.condExp_stepBit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.condExp_initialH' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.integral_initialH_prefix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.martingale_normalizedH' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.ae_tendsto_scaledFullLimit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.ae_tendsto_prefixCount_div_rpow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.ae_fullLimit_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.ae_prefixCount_atTop' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.ae_tendsto_normalizedH_to_fullLimit_rpow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.uniformIntegrable_of_integral_rpow_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.uniformIntegrable_normalizedH' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.integral_fullLimit_rpow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.integral_fullLimit_rpow_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.exists_prefixRpow_integral_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.tendsto_profileMass_of_tendsto' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.ae_tendsto_profileMass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.ae_tendsto_profileMass_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
 FORBIDDEN-TOKEN SCAN
 PASS: no sorry/admit/native_decide/axiom tokens in Lean sources
 PASS: clean build and axiom audit completed

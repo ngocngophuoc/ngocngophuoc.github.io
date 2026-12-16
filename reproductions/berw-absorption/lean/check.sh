@@ -63,6 +63,13 @@ modules=(
   Berw/Initial
   Berw/MittagLeffler
   Berw/GammaRatio
+  Berw/RpowUI
+  Berw/FullHistory
+  Berw/FullMoments
+  Berw/FullConvergence
+  Berw/FullMomentLimits
+  Berw/FullUI
+  Berw/FullProfile
   Berw/TheoremACumulants
   Berw/R19TailMoments
   Berw/External

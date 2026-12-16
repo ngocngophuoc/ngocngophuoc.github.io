@@ -69,13 +69,13 @@ Giá trị `C_p` trên là kết quả tính lại độc lập, không phải m
 | R20 | Bernoulli first step | — | Not formalized | Not proved | n/a |
 | R21 | `eq:B`, first difference | `B_zero`, `B_rec`, `B_step`; hỗ trợ bởi `one_le_B` | **Exact:** integer recurrence, negative indices và first difference | **Proved** | Follows the paper |
 | R22 | Monotone/bounded `B`, `B_∞` | `B_nat_mono`, `B_int_mono`, `B_le_inv_one_sub`, `B_le_inv_one_sub_int`, `tendsto_B_inv_one_sub`; các hệ quả `B_prob_*` | **Exact** với `0≤p<1`, `0<m`; dạng tổng quát `0≤b`, `0<m`, `mb<1` | **Proved**; Ultramath `smxpx7b5w/m6`, coordinator đọc và clean-rebuild lại | Follows the paper, chi tiết hóa phép hội tụ đơn điệu |
-| R23 | Lemma 5.1 | `initialMean_succ`, `eq_initialMean_of_recurrence`, `tendsto_initialH_div_rpow`, `tendsto_initialMean_div_rpow`, `exists_initialMean_div_rpow_bounds`, hai recurrence bridges; chi tiết `GammaRatio.lean` | **Partial:** đúng (5.2), recurrence và Gamma-ratio asymptotic/bounds toàn miền `t>−1`; chưa có stochastic process/martingale/UI/profile | **Proved analytic prerequisites**; Ultramath `smxpx7b5w/m7`, coordinator đọc và rebuild 21 audits | Follows deterministic parts of the paper; full R23 remains open |
+| R23 | Lemma 5.1 | `fullMeasure`, `condExp_initialH`, `martingale_normalizedH`, `ae_tendsto_prefixCount_div_rpow`, `ae_fullLimit_pos`, `uniformIntegrable_normalizedH`, `integral_fullLimit_rpow_all`, `exists_prefixRpow_integral_bound`, `ae_tendsto_profileMass`; analytic `GammaRatio.lean` | **Partial:** actual full-memory process, a.s. normalized limit/positivity, real-order moments/UI và floor-indexed profile-mass limits đã chứng minh; empirical finite-measure weak topology và MGF-series assembly còn OPEN | **Proved actual probabilistic core**; phase-3/m3, coordinator rebuild seven modules + 18 audits | Follows the martingale/Vitali/CDF argument; không gọi profileMass là weak convergence |
 | R24 | Hai vị trí đầu/cuối | — | Not formalized | Not proved | n/a |
 | R25 | Existence/uniqueness của `λ` | `continuous_weight_one`, `strictMono_weight_one`, `tendsto_weight_one_atTop`, `exists_weight_one`, `exists_unique_lambda_integral`, `exists_unique_lambda` | **Exact:** `0<p<1`; cả tồn tại/duy nhất và hai dạng phương trình | **Proved**; Ultramath `smxpx7b5w/m8`, coordinator đọc và clean-rebuild lại | Follows the paper, làm chặt IVT và tính đơn điệu |
 | R26 | `eq:approx` | `finite_tilt_gap`, `finite_tilt_gap_const`, `discreteTiltMean_eq_approx`, `cumulativeTilt_relative_eq_approx`, `cumulativeTilt_relative_ratio_eq_approx`, `exists_discrete_root_all_eq_approx` | **Exact** dưới dạng uniform explicit inequalities cho `m≥2`, nghiệm thật của `tiltSum(p/m)` | **Proved**; Ultramath `smxpyr32y/m7`, coordinator clean-build 8 main audits và recompute 153 cases | Follows the integral/convexity argument of the paper |
 | R27 | Câu sau `eq:approx` về `λ_m≥log(1/p)` và `1−r` | `one_sub_exp_neg_tiltRoot_div_bounds`, `exists_R27_tiltDecay_bounds`, `R27LowerConst_pos`, `R27UpperConst_pos` | **Exact:** `−log p≤λ_m` và `(-log p)e^{-2/p}/m ≤1−r≤(2/p)/m` cho actual root, với explicit p-only constants | **Proved**; coordinator, focused compile + clean DAG 4 audits | Follows the paper; chỉ dùng `1+x≤e^x` và root bounds |
 
-Tổng cộng **360 axiom records** (359 tên riêng biệt) được liệt kê trong audit; con số này gồm các helper lemmas và không tương ứng với số kết quả của bản thảo. Các gói accepted từ ba swarm đã được tích hợp và clean-rebuild trong cùng DAG. Đây là các kết quả và tiền đề có kiểm chứng, không phải lời giải của toàn bộ A/B/C.
+Tổng cộng **378 axiom records** (377 tên riêng biệt) được liệt kê trong audit; con số này gồm các helper lemmas và không tương ứng với số kết quả của bản thảo. Các gói accepted từ ba swarm đã được tích hợp và clean-rebuild trong cùng DAG. Đây là các kết quả và tiền đề có kiểm chứng, không phải lời giải của toàn bộ A/B/C.
 
 ## 6. External assumptions
 
@@ -83,7 +83,7 @@ Tổng cộng **360 axiom records** (359 tên riêng biệt) được liệt kê
 
 | External axioms in Lean | Dùng bởi | Kết quả `#print axioms` |
 |---|---|---|
-| 0 | Không có | Chỉ `propext`, `Classical.choice`, `Quot.sound` cho cả 360 axiom records được audit |
+| 0 | Không có | Chỉ `propext`, `Classical.choice`, `Quot.sound` cho cả 378 axiom records được audit |
 
 ## 7. Commands và versions
 

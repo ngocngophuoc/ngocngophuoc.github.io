@@ -81,3 +81,7 @@
 73. CHECK #72 [self]: PASS source checked: tách t/m≤2/(pm)≤2/p và hai exp inequalities; packaged form giữ đúng m≥2, root equation và quantifier order — notes.md#29
 74. CHECK #72 [lean]: PASS focused R27 compile rồi full clean DAG exit 0; four new audits standard-only; combined 360/359 — notes.md#29
 - checkpoint after #74: progress
+75. PROVED: Actual full-memory R23 probabilistic core: canonical process, normalized limit/positivity, real-order UI/moments và floor profile masses; weak empirical topology và MGF series OPEN — ultramath:smxq0kvjc/m3
+76. CHECK #75 [model]: PASS checked zero-based kernel, exact h_t recursion, strict positivity by negative-order divergence, higher-order UI và floor indexing; không nhầm profileMass với weak convergence — notes.md#30
+77. CHECK #75 [lean]: PASS independently rebuilt all seven source modules and 18 standard-only audits; integrated clean DAG 378/377, forbidden scan pass — notes.md#30
+- checkpoint after #77: progress
