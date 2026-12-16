@@ -1,0 +1,670 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[margin=1.05in]{geometry}
+\usepackage{microtype}
+\usepackage{xcolor}
+\definecolor{paperlink}{RGB}{0,0,114}
+\usepackage{hyperref}
+\hypersetup{colorlinks=true,linktoc=all,linkcolor=paperlink,citecolor=paperlink,urlcolor=paperlink,pdfstartview=Fit,
+  pdftitle={Absorption times and late families in Bernoulli elephant random walks},
+  pdfsubject={Probability theory. Random walks with memory and extreme values}}
+\usepackage{fancyhdr}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small Absorption times in Bernoulli elephant random walks}
+\fancyhead[R]{\small\thepage}
+\setlength{\headheight}{14pt}
+\setlength{\emergencystretch}{1em}
+\setlength{\parindent}{1.25em}
+\setlength{\parskip}{0pt}
+\setlength{\footskip}{26pt}
+\setcounter{tocdepth}{1}
+\numberwithin{equation}{section}
+\newtheorem{mainthm}{Theorem}
+\renewcommand{\themainthm}{\Alph{mainthm}}
+\newtheorem{lemma}{Lemma}[section]
+\newtheorem{proposition}[lemma]{Proposition}
+\newtheorem{corollary}[lemma]{Corollary}
+\newcommand{\Pp}{\mathbb P}
+\newcommand{\E}{\mathbb E}
+\newcommand{\R}{\mathbb R}
+\newcommand{\Var}{\operatorname{Var}}
+\newcommand{\ind}{\mathbf{1}}
+\newcommand{\F}{\mathcal F}
+\newcommand{\I}{\mathcal I}
+\newcommand{\dd}{\,\mathrm d}
+\newcommand{\goas}{\xrightarrow{\mathrm{a.s.}}}
+\newcommand{\gop}{\xrightarrow{\Pp}}
+\newcommand{\doi}[2]{\href{https://doi.org/#1}{#2}}
+\newcommand{\mld}{\mathcal E_p}
+\newcommand{\ppp}{\operatorname{PPP}}
+\raggedbottom
+\clubpenalty=9000
+\widowpenalty=9000
+\displaywidowpenalty=9000
+\allowdisplaybreaks[1]
+\title{Absorption times and late families in\\Bernoulli elephant random walks}
+\author{}
+\date{}
+\begin{document}
+\maketitle
+\vspace{-3.25em}
+\begin{abstract}
+A Bernoulli elephant random walk with memory of its last~$m$ steps is absorbed when the memory first contains only zeros. We start with a unit step and use the full history until the window fills. For a fixed copying probability~$0<p<1$, we prove that the absorption time~$\tau_m$ satisfies
+$\lambda(\tau_m-m)/m-p\log m\Rightarrow G+\log(C_p Z_p)$,
+where~$G$ is standard Gumbel, $Z_p$ has the Mittag--Leffler law of order~$p$, and the two variables are independent. We determine both constants and prove convergence of all polynomial moments. For arbitrary initial windows, a weighted count of the ones determines the centring whenever this count diverges. We also identify the Poisson limit of the family disappearance times marked by their initial positions. The proof compares generating functions with those of independent branching families and bounds the error caused by allowing only one copy per update.
+\end{abstract}
+
+\noindent\textbf{Keywords.} Random walk with memory, absorption time, Gumbel distribution, Mittag--Leffler distribution, Poisson point process.
+
+\smallskip
+\noindent\textbf{2020 Mathematics Subject Classification.} Primary 60G50, secondary 60G70, 60J80.
+
+\section{Introduction}\label{sec:intro}
+A Bernoulli elephant random walk takes steps of size zero or one. With probability~$p$ it repeats a step chosen uniformly from its memory, and otherwise it takes a zero step. Suppose that it remembers all its steps until it has taken~$m$ of them, and thereafter remembers only the most recent~$m$. Once the memory contains only zeros, the walk can never move again. How long does the walk continue to move, and how much of its early history can be recovered from the time of absorption?
+
+Fix~$0<p<1$. To compare different window lengths, take a single full-memory sequence~$(Y_j)_{j\geq 1}$ with~$Y_1=1$. Write~$S_n=\sum_{j=1}^n Y_j$ and~$\F_n=\sigma(Y_1,\ldots,Y_n)$. The conditional probabilities are
+\begin{equation}\label{eq:prep}
+ \Pp(Y_{n+1}=1\mid\F_n)=p\,\frac{S_n}{n}\,,\qquad n\geq 1\,.
+\end{equation}
+For each~$m$, set~$X^{(m)}_j=Y_j$ for~$1\leq j\leq m$. From then on, use fresh random choices independent of~$\F_\infty=\sigma(Y_j:j\geq 1)$. Given the past of this walk, the probability of a one at step~$n+1$ is
+\begin{equation}\label{eq:transition}
+ \frac p m\sum_{j=n-m+1}^{n}X_j^{(m)}\,,\qquad n\geq m\,.
+\end{equation}
+Let~$\tau_m$ be the first~$n\geq m$ for which the sum in~\eqref{eq:transition} is zero, and let~$S_\infty^{(m)}=\sum_{j\geq1} X_j^{(m)}$. Both are finite almost surely. In each successive block of~$m$ updates the conditional probability of appending only zeros is at least~$(1-p)^m$. The last one occurs at time~$\tau_m-m$, so the distinction between the last move and absorption matters on the fluctuation scale.
+
+The initial window contains about~$m^p Z_p$ ones, where~$Z_p$ is the almost sure limit of~$S_n/n^p$. Its Mittag--Leffler law has moment generating function
+\begin{equation*}
+ \E e^{t Z_p}=\mld(t)=\sum_{k=0}^\infty\frac{t^k}{\Gamma(1+pk)}\,,\qquad t\in\R\,.
+\end{equation*}
+We recall the proof in Section~\ref{sec:full}, including the negative moments needed to control early absorption.
+
+A one near the end of the initial window remains available for copying longer than a one near the beginning. To quantify this effect, let~$\lambda=\lambda_p>0$ be the unique solution of
+\begin{equation}\label{eq:lambda}
+ p\int_0^1 e^{\lambda u}\dd u=1\,,\qquad\text{equivalently}\qquad p(e^\lambda-1)=\lambda\,.
+\end{equation}
+The integral increases strictly from~$p$ to infinity. Define
+\begin{equation}\label{eq:weight}
+ w(s)=p\int_0^s e^{\lambda u}\dd u\,,\qquad
+ \mu=p\int_0^1 u e^{\lambda u}\dd u\,,\qquad
+ \kappa=\frac{1-p}{p\mu}\,.
+\end{equation}
+The weight increases from~$w(0)=0$ to~$w(1)=1$. The cumulative proportion of initial ones up to position~$\lfloor ms\rfloor$ tends to~$s^p$. Accordingly, the constant for a full-memory start is
+\begin{equation}\label{eq:Cp}
+ \beta_p=\int_0^1 w(s)p s^{p-1}\dd s\,,\qquad C_p=\kappa\beta_p\,.
+\end{equation}
+
+\begin{mainthm}\label{thm:full}
+For the walk~\eqref{eq:prep}--\eqref{eq:transition}, put~$L_m=\lambda(\tau_m-m)/m-p\log m$. For every~$x\in\R$,
+\begin{equation}\label{eq:conditional}
+ \Pp(L_m\leq x\mid\F_\infty)\goas \exp\{-C_pZ_p e^{-x}\}\,.
+\end{equation}
+Let~$G$ be independent of~$Z_p$ with~$\Pp(G\leq x)=\exp(-e^{-x})$. Then
+\begin{equation}\label{eq:joint}
+ \left(\frac{S_m}{m^p},\frac{S_\infty^{(m)}}{m^p},L_m\right)
+ \ \Longrightarrow\
+ \left(Z_p,\frac{Z_p}{1-p^2},G+\log(C_p Z_p)\right)\,.
+\end{equation}
+The distribution function of the last coordinate is~$\mld(-C_p e^{-x})$. All polynomial moments of~$L_m$ converge. In particular, with Euler's constant~$\gamma$,
+\begin{align}
+ \E\tau_m&=m+\frac{m}{\lambda}\bigl(p\log m+\log C_p+p\gamma\bigr)+o(m)\,,\label{eq:mean}\\
+ \Var(\tau_m)&=\frac{\pi^2(2-p^2)}{6\lambda^2}\,m^2+o(m^2)\,.\label{eq:var}
+\end{align}
+\end{mainthm}
+
+The random shift can be removed with an observation made at the time of the switch. Indeed,~\eqref{eq:joint} gives
+\begin{equation*}
+ \left(\frac{S_m}{m^p},\frac{\lambda(\tau_m-m)}m-\log(C_p S_m)\right)
+ \ \Longrightarrow\ (Z_p,G)\,.
+\end{equation*}
+The independent Gumbel fluctuation describes the final stage after allowing for the random number of moves already made.
+
+\paragraph{An explicit case.}
+For~$p=1/2$, the duplication formula for the gamma function shows that the moments of~$Z_{1/2}$ coincide with those of the absolute value of a centred Gaussian of variance two. Both moment generating functions are finite everywhere. With~$q=C_{1/2}e^{-x}$, completing the square gives
+\begin{equation*}
+ \lim_{m\to\infty}\Pp(L_m\leq x)
+ =\frac{1}{\sqrt{\pi}}\int_0^\infty e^{-qu-u^2/4}\dd u
+ =e^{q^2}\frac{2}{\sqrt{\pi}}\int_q^\infty e^{-v^2}\dd v\,.
+\end{equation*}
+
+\paragraph{Relation to earlier work.}
+Sch\"utz and Trimper~\cite{ST} introduced the elephant walk with signed steps. The full-memory rule~\eqref{eq:prep} is the case with no spontaneous moves in the minimal walk of Harbola, Kumar and Lindenberg~\cite{HKL}. Miyazaki and Takei~\cite{MT} studied this case. The same recursion describes the number of nonzero steps in the elephant walk with stops~\cite{Bercu}. Gut and Stadtm\"uller~\cite{GS} considered Bernoulli elephant walks under several memory rules. Their Theorem~2.2(i) gives the almost sure Mittag--Leffler limit conditional on an initial one. In Remark~3.1 they identify absorption for a fixed recent memory with a run of consecutive zeros. We study the distribution of this time as the length of the memory tends to infinity.
+
+The recursion after the switch is also a discrete autoregression of order~$m$ with a uniform lag and innovations identically zero, started from a nonstationary window. See Williams, Lillo and Latora~\cite[Eq.~(1)]{WLL} for the binary recursion with random innovations. A different way to favour recent steps is to sample from the entire past with power law weights. Roy, Takei and Tanemura~\cite{RTT} determine when the total number of moves is finite for that walk.
+
+\paragraph{Why a Gumbel law appears.}
+Give each initial one a distinct label and pass its label to every copy. Absorption occurs when the last family disappears. For independent subcritical branching families in continuous time, a survival probability asymptotic to~$c e^{-\alpha t}$ leads to logarithmic centring and a Gumbel fluctuation, as in Jagers, Klebaner and Sagitov~\cite{JKS}. Here the families compete for the same update. Moreover, the time for which each initial one can be copied depends on its position, and the offspring law changes with~$m$.
+
+Section~\ref{sec:windows} gives the limit for a prescribed window. In Section~\ref{sec:compar} we compare the dependent families to independent families that have the same mean number of offspring at each update. The comparison uses the chance that a copy still has descendants at the observation time. This makes the accumulated error small even when the initial window is full of ones. Section~\ref{sec:uniform} proves this estimate and identifies the weight~$w$ by a renewal argument. Section~\ref{sec:families} gives the joint limit of the family lifetimes and initial positions. Section~\ref{sec:full} combines these results with the random initial history to prove Theorem~\ref{thm:full}.
+
+\section{The initial memory window}\label{sec:windows}
+We first start from a deterministic binary window~$\eta=(\eta(1),\ldots,\eta(m))$, ordered from oldest to newest. Time zero in this description is the instant at which the window is prescribed. Write~$\eta_n$ for its state after~$n$ updates and~$\Pp_\eta$ for the law started from~$\eta$. At an update we select each current one with probability~$b=p/m$, with the choices mutually exclusive. We append a one if a selection is made, and a zero otherwise. In either case we discard the oldest entry. Selection precedes removal, so a one in position~$j$ has exactly~$j$ opportunities to be copied.
+
+Give each initial one its position~$i$ as a label. Whenever a one is copied, its copy inherits the same label. These labels distinguish the families present at the start of the restricted-memory dynamics, even if two initial ones had a common ancestor before the switch. Write
+\begin{equation*}
+ \I=\{i:\eta(i)=1\}\,,\qquad
+ A_{i,n}=\#\{\text{entries with label }i\text{ at time }n\}\,,\qquad
+ A_n=\sum_{i\in\I}A_{i,n}\,.
+\end{equation*}
+Denote by~$K_n$ the number of labels still present. Let~$T_i=\inf\{n\geq0:A_{i,n}=0\}$ for~$i\in\I$ and~$T=\inf\{n\geq0:A_n=0\}$. Since a lost label cannot return,~$T=\max_{i\in\I}T_i$, with the empty maximum taken as zero. For the initial window~$(Y_1,\ldots,Y_m)$, we have~$T=\tau_m-m$.
+
+A weighted sum of the initial entries determines the centring of~$T$ whenever this sum diverges. For~$1<a\leq m$ define
+\begin{equation}\label{eq:V}
+ V=V_m(\eta)=\sum_{i\in\I}w(i/m)\,,\qquad
+ n_m(a,x)=\left\lfloor\frac{m}{\lambda}(\log a+x)\right\rfloor\,.
+\end{equation}
+We consider~$a\to\infty$ and bounded~$x$, so~$n_m(a,x)$ is eventually positive. Write~$g(z)=(1-p)z/(1-pz)$ for the generating function of a geometric variable on~$\{1,2,\ldots\}$ with success probability~$1-p$. We use~$0^0=1$ in generating functions.
+
+\begin{mainthm}\label{thm:window}
+Fix~$0<p<1$ and~$R,M>0$. There are constants~$c>0$, $C<\infty$ and~$a_0>1$, depending only on~$p,R,M$, with the following property. For~$a_0\leq a\leq m$, every deterministic window with~$V\leq Ma$, all~$|x|\leq R$ and all~$y,z\in[0,1]$, at~$n=n_m(a,x)$ we have
+\begin{equation}\label{eq:pgf}
+ \left|\E_\eta[y^{K_n}z^{A_n}]
+ -\exp\left\{-\kappa\frac Va e^{-x}\bigl(1-y g(z)\bigr)\right\}\right|
+ \leq C\left(a^{-c}+\frac{\log a}{m}\right)\,.
+\end{equation}
+\end{mainthm}
+
+For fixed~$x$, if~$V/a\to v>0$, the number of families at~$n_m(a,x)$ converges to a Poisson variable with mean~$\kappa v e^{-x}$. In the limit, conditional on a count of~$k$ families, the active population is the sum of~$k$ independent geometric variables with generating function~$g$. In particular, setting~$y=0$ gives the absorption probability. Taking~$a=V$ and replacing~$x$ by~$x+\log\kappa$ shows that every sequence of windows with~$V\to\infty$ satisfies
+\begin{equation}\label{eq:universal}
+ \frac{\lambda T}{m}-\log(\kappa V)\ \Longrightarrow\ G\,.
+\end{equation}
+The number of initial ones may be much larger than~$V$.
+
+\begin{corollary}\label{cor:mixed}
+Let the initial window be random, with fresh random choices independent of the initial window. Suppose that~$a_m\to\infty$, $a_m\leq m$ and~$V/a_m\Rightarrow W$, where~$0<W<\infty$ almost surely. Then
+\begin{equation*}
+ \left(\frac V{a_m},\frac{\lambda T}{m}-\log a_m\right)
+ \ \Longrightarrow\ \bigl(W,G+\log(\kappa W)\bigr)\,,
+\end{equation*}
+where~$G$ is independent of~$W$.
+\end{corollary}
+\begin{proof}
+For fixed~$x$ multiply the conditional zero-family probability in~\eqref{eq:pgf} by a bounded continuous function of~$V/a_m$ and take expectations. On~$\{V\leq Ma_m\}$ the error vanishes uniformly. Tightness of~$V/a_m$ makes the contribution of the complement arbitrarily small as~$M\to\infty$. The limiting conditional distribution function at~$W$ is~$\exp(-\kappa W e^{-x})$, which gives the joint law.
+\end{proof}
+
+\paragraph{The effect of location.}
+For a window of ones,~$V/m\to\int_0^1 w(s)\dd s=(1-p)/\lambda$. Thus~$\lambda T/m-\log m$ has limiting law~$G+\log(\kappa(1-p)/\lambda)$. A sharper distinction arises if the same~$k=\lfloor m^\rho\rfloor$ ones are placed at opposite ends of a window, with~$1/2<\rho<1$. The newest~$k$ positions give~$V\sim k$. For the oldest~$k$, the expansion~$w(s)=ps+O(s^2)$ gives~$V\sim pk^2/(2m)$. By~\eqref{eq:universal}, the two limits in probability of~$T/(m\log m)$ are~$\rho/\lambda$ and~$(2\rho-1)/\lambda$, respectively.
+
+\section{Comparison with independent families}\label{sec:compar}
+Each active entry has probability~$b=p/m$ of being copied at an update. The constraint of at most one copy per update couples the families. We compare their generating functions with those of a population in which every entry produces an independent geometric number of copies with the same mean. The geometric law gives an explicit formula at every time. At each update we bound the error by the square of the total contribution of potential newborns to the observation.
+
+\subsection{A family with a prescribed remaining lifetime}
+
+In the comparison population, an individual with~$j$ steps remaining produces offspring at the next update and then has~$j-1$ steps remaining. At zero it is removed. Each offspring starts with~$m$ steps. Offspring counts are independent across individuals and updates, with generating function~$z\mapsto(1+b(1-z))^{-1}$. This is a discrete age-dependent branching process. Linear-fractional laws for branching populations are treated in~\cite{LS}. The ratio below at~$z=0$ has a continuous-time counterpart for splitting trees in~\cite[Proposition 5.6]{Lambert}. We give a direct derivation since the rule at the last update affects the indices.
+
+Define~$B_n=0$ for~$n<0$ and set
+\begin{equation}\label{eq:B}
+ B_n=1+b\sum_{k=1}^m B_{n-k}\quad(n\geq0)\,,\qquad
+ D_n(j)=B_n-B_{n-j}\quad(0\leq j\leq m)\,.
+\end{equation}
+In particular~$B_0=1$ and~$B_{n+1}-B_n=bD_n(m)$ for~$n\geq0$. Induction shows that~$B_n$ is increasing and bounded by~$(1-p)^{-1}$. Passing to the limit in~\eqref{eq:B} gives~$B_\infty=(1-p)^{-1}$.
+
+\begin{lemma}\label{lem:geometric}
+For~$n\geq0$, $0\leq j\leq m$ and~$0\leq z\leq1$, the generating function of the number present at time~$n$ from one individual with~$j$ steps remaining is
+\begin{equation}\label{eq:phi}
+ \Phi_n(j,z)=1-\frac{(1-z)D_n(j)}{1+(1-z)(B_n-1)}\,.
+\end{equation}
+For~$j=0$ the starting population is empty. The mean is~$D_n(j)$ and the probability of a nonempty family is~$D_n(j)/B_n$. For~$j\geq1$, conditional on this event, the family size is geometric on the positive integers with mean~$B_n$.
+\end{lemma}
+
+\begin{proof}
+Condition on the first update. For~$j\geq1$ the newborns and the parent, if still present, evolve independently, giving the recursion
+\begin{equation}\label{eq:recphi}
+ \Phi_{n+1}(j,z)=\frac{\Phi_n(j-1,z)}{1+b(1-\Phi_n(m,z))}\,.
+\end{equation}
+Set~$H_n(z)=z+(1-z)B_n$ for every integer~$n$. The expression in~\eqref{eq:phi} is~$H_{n-j}(z)/H_n(z)$. It equals~$z$ at time zero for~$j\geq1$, and equals one for~$j=0$. Since~$H_{n+1}(z)-H_n(z)=b(1-z)D_n(m)$ for~$n\geq0$, substitution gives~\eqref{eq:recphi}. The remaining assertions follow by writing
+\begin{equation*}
+ \Phi_n(j,z)=1-\frac{D_n(j)}{B_n}
+       +\frac{D_n(j)}{B_n}\frac{z}{B_n-(B_n-1)z}\,.\qedhere
+\end{equation*}
+\end{proof}
+
+\subsection{The cost of a single birth per update}
+
+We allow the families to be observed at different times. This will let us count the labels surviving at several thresholds without assuming that their disappearance times are independent. Write~$\mathcal A_s$ for the set of pairs~$(i,j)$ such that position~$j$ carries label~$i$ at time~$s$ in the original window.
+
+\begin{lemma}\label{lem:comparison}
+Fix a deterministic window~$\eta$ and a nonempty subset~$J\subseteq\I$. For~$i\in J$ choose an integer~$n_i\geq0$ and~$z_i\in[0,1]$. Put~$H=\max_{i\in J}n_i$ and
+\begin{equation*}
+ U_s=b\sum_{\substack{(i,j)\in\mathcal A_s\\ i\in J,\ n_i>s}}
+       \bigl(1-\Phi_{n_i-s-1}(m,z_i)\bigr)\,,\qquad 0\leq s<H\,.
+\end{equation*}
+Then
+\begin{equation}\label{eq:compare}
+ 0\leq \prod_{i\in J}\Phi_{n_i}(i,z_i)
+       -\E_\eta\prod_{i\in J}z_i^{A_{i,n_i}}
+ \leq \sum_{s=0}^{H-1}\E_\eta U_s^2\,.
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+At time~$s$ retain the observations already made and apply the independent-family formula to the remaining entries. The resulting variable is
+\begin{equation*}
+ F_s=
+ \prod_{\substack{i\in J\\n_i\leq s}} z_i^{A_{i,n_i}}
+ \prod_{\substack{(i,j)\in\mathcal A_s\\i\in J,\ n_i>s}}
+ \Phi_{n_i-s}(j,z_i)\,.
+\end{equation*}
+Thus~$F_0$ is the first product in~\eqref{eq:compare}, and~$F_H$ is the product inside the expectation. A label observed at the next update is handled by~$\Phi_0(j,z)=z$ for~$j\geq1$.
+
+Condition on the labelled history through~$s$. Let~$Q_s$ be the product of the recorded factors and the factors~$\Phi_{n_i-s-1}(j-1,z_i)$ for the entries in the second product. An entry with~$j=1$ contributes one to~$Q_s$, but may still produce a copy. For each pair in that second product put~$u_{i,j}=b(1-\Phi_{n_i-s-1}(m,z_i))$. Formula~\eqref{eq:recphi} and the mutually exclusive parent choices give, respectively,
+\begin{equation*}
+ F_s=Q_s\prod_{i,j}(1+u_{i,j})^{-1}\,,\qquad
+ \E_\eta[F_{s+1}\mid\text{history through }s]=Q_s(1-U_s)\,.
+\end{equation*}
+Indeed, a copy from a given entry multiplies~$Q_s$ by the corresponding newborn factor. Summing the reductions over all eligible parents gives~$U_s$.
+
+For nonnegative~$u_{i,j}$ with sum~$U_s$,
+\begin{equation*}
+ 1-U_s\leq e^{-U_s}\leq\prod_{i,j}(1+u_{i,j})^{-1}
+ \leq (1+U_s)^{-1}\leq 1-U_s+U_s^2\,.
+\end{equation*}
+Since~$0\leq Q_s\leq1$, taking expectations and summing the differences proves~\eqref{eq:compare}.
+\end{proof}
+
+\paragraph{First and second moments.}
+Let~$f_s=\E_\eta A_s$. In both populations the conditional mean number of newborns equals~$b$ times the current population, and all remaining lifetimes decrease by one. The vectors of expected counts at each remaining lifetime thus follow the same linear recursion. Lemma~\ref{lem:geometric} gives
+\begin{equation}\label{eq:first}
+ f_s=\sum_{i\in\I}D_s(i)\,,\qquad
+ \sum_{s\geq0}f_s=B_\infty\sum_{i\in\I}i\leq\frac{m V}{p(1-p)}\,.
+\end{equation}
+For the second identity, telescope~$B_s-B_{s-i}$ and use~$w(i/m)\geq p\,i/m$.
+
+The second moment vanishes for an empty initial window. Otherwise take~$J=\I$, all observations at time~$s$ and all arguments equal to~$z$ in~\eqref{eq:compare}. The two generating functions agree at~$z=1$ and have equal first derivatives there. Their ordering on~$[0,1]$ therefore orders their second derivatives at one. Both are finite by~\eqref{eq:phi} and~$A_s\leq m$. Each independent family contributes the second factorial moment~$2(B_s-1)D_s(i)$. Bounding the cross terms by~$f_s^2$ yields
+\begin{equation}\label{eq:second}
+ \E_\eta A_s^2\leq f_s^2+(2B_\infty-1)f_s\,.
+\end{equation}
+
+\section{Uniform estimates for large windows}\label{sec:uniform}
+To use~\eqref{eq:compare} we need the probability that a newborn family survives to a distant observation time. The interval between renewals grows with~$m$, so a renewal limit for each fixed~$m$ would leave the error at times of order~$m\log m$ undetermined. We obtain a uniform bound by running a residual lifetime chain in blocks of~$m$ steps. Throughout this section, constants~$c,C>0$ may change between occurrences and depend only on~$p$ unless other parameters are indicated.
+
+\subsection{A renewal estimate}
+
+For~$m\geq2$ let~$\lambda_m>0$ be the unique solution of~$b\sum_{k=1}^m e^{\lambda_m k/m}=1$. Introduce the decay factor and the probability mass function
+\begin{equation}\label{eq:tilt}
+ r=e^{-\lambda_m/m}\,,\qquad
+ \pi_m(k)=b r^{-k}\quad(1\leq k\leq m)\,,\qquad
+ \mu_m=\sum_{k=1}^m (k/m)\pi_m(k)\,.
+\end{equation}
+The sum at~$\lambda$ is at least its integral and differs from it by~$O(m^{-1})$. Its derivative with respect to the exponent parameter is at least~$p/2$ on~$[0,\lambda]$. Consequently
+\begin{equation}\label{eq:approx}
+ 0\leq\lambda-\lambda_m\leq C/m\,,\qquad
+ |\mu_m-\mu|\leq C/m\,,\qquad
+ \sum_{k=1}^j\pi_m(k)=w(j/m)\bigl(1+O(m^{-1})\bigr)\,.
+\end{equation}
+The last error is relative even for~$j=1$, since on each mesh interval the right endpoint value~$e^{\lambda_m k/m}$ differs from~$e^{\lambda u}$ by a factor~$1+O(m^{-1})$. Also~$\lambda_m\geq\log(1/p)$, so~$1-r$ is bounded above and below by positive multiples of~$1/m$.
+
+\begin{lemma}\label{lem:renewal}
+There are~$c,C>0$ depending only on~$p$ such that for all~$m\geq2$, $1\leq j\leq m$ and~$n\geq m$,
+\begin{equation}\label{eq:Dupper}
+ c\, w(j/m) r^n \leq D_n(j)\leq C\,w(j/m) r^n\,.
+\end{equation}
+For~$n\geq2m$ and~$z\in[0,1]$ we have uniformly in~$j,z$,
+\begin{equation}\label{eq:Dsharp}
+ 1-\Phi_n(j,z)
+ =\kappa w(j/m)r^n\bigl(1-g(z)\bigr)
+ \left(1+O\bigl(m^{-1}+e^{-cn/m}\bigr)\right)\,.
+\end{equation}
+The constant in the error depends only on~$p$.
+\end{lemma}
+
+\begin{proof}
+\emph{Step 1. Renewal masses.}
+Taking first differences in~\eqref{eq:B} and using~\eqref{eq:tilt}, we find that~$u_n=r^{-n}(B_n-B_{n-1})$ satisfies
+\begin{equation*}
+ u_0=1\,,\qquad
+ u_n=\sum_{k=1}^{\min(n,m)}\pi_m(k)u_{n-k}\quad(n\geq1)\,.
+\end{equation*}
+Thus~$u_n$ is the probability of a renewal at~$n$ for independent interarrival times with law~$\pi_m$, starting with a renewal at zero. We have~$p/m\leq\pi_m(k)\leq C_0/m$ with~$C_0=p e^\lambda$. For~$1\leq n\leq m$ the term~$k=n$ gives the lower bound~$p/m$, and iteration of~$u_n\leq(C_0/m)\sum_{\ell=0}^{n-1}u_\ell$ gives~$u_n\leq(C_0/m)(1+C_0/m)^{n-1}$. For~$n>m$ the recursion is a convex average. Hence
+\begin{equation}\label{eq:u}
+ p/m\leq u_n\leq C/m\qquad(n\geq1)\,.
+\end{equation}
+
+\emph{Step 2. Convergence uniformly in the window length.}
+Consider the chain with transition matrix~$P$ on~$\{0,\ldots,m-1\}$ which moves from~$i>0$ to~$i-1$ and from zero to~$J-1$ for a fresh~$J$ with law~$\pi_m$. Then~$P^n(0,0)=u_n$. Its stationary probabilities are~$\rho_j=\Pp(J>j)/(m\mu_m)$, by the balance equations and the tail sum formula.
+
+Set~$d=\lfloor m/2\rfloor$. For every initial state~$i$ and~$0\leq j\leq d$, partition according to the last visit to zero strictly before~$m$. This gives
+\begin{equation*}
+ P^m(i,j)=\sum_{s=\max(i,j)}^{m-1}u_{s-i}\,\pi_m(m+j-s)\,.
+\end{equation*}
+If~$i\geq d$, the term~$s=i$ is at least~$p/m$. If~$i<d$, the terms from~$s=d$ through~$m-1$ are each at least~$p^2/m^2$ by~\eqref{eq:u}. Hence every row of~$P^m$ dominates a fixed positive multiple of the uniform law on~$\{0,\ldots,d\}$. Subtracting this common part contracts total variation by a factor at most~$1-\varepsilon$ per block, for some~$\varepsilon>0$ depending only on~$p$.
+
+One further block gives the factor~$1/m$ needed for a relative estimate. Indeed,~$P^m(i,0)=u_{m-i}\leq C/m$ for every~$i$. For~$n\geq m$,
+\begin{equation}\label{eq:mix}
+ \left|u_n-\frac{1}{m\mu_m}\right|
+ =\left|\sum_i\bigl(P^{n-m}(0,i)-\rho_i\bigr)P^m(i,0)\right|
+ \leq \frac C m e^{-cn/m}\,.
+\end{equation}
+
+\emph{Step 3. Returning to the family.}
+For~$n\geq m$, the difference~$D_n(j)$ sums the last~$j$ renewal increments,
+\begin{equation*}
+ D_n(j)=r^n\sum_{\ell=0}^{j-1} r^{-\ell}u_{n-\ell}\,,\qquad
+ \frac1m\sum_{\ell=0}^{j-1} r^{-\ell}=\frac r p\sum_{k=1}^j\pi_m(k)\,.
+\end{equation*}
+This yields~\eqref{eq:Dupper} by~\eqref{eq:u}. For~$n\geq2m$,~\eqref{eq:mix} applies to every term, so
+\begin{equation*}
+ D_n(j)=\frac{w(j/m)r^n}{p\mu}
+ \left(1+O\bigl(m^{-1}+e^{-cn/m}\bigr)\right)\,.
+\end{equation*}
+Also~$B_\infty-B_n=\sum_{k>n}r^k u_k\leq C r^n$. In~\eqref{eq:phi} the denominator is at least one. Replacing~$B_n$ by~$B_\infty$ therefore incurs a relative error of order~$r^n$, and
+\begin{equation*}
+ \frac{1-z}{1+(1-z)(B_\infty-1)}=(1-p)(1-g(z))\,.
+\end{equation*}
+This proves~\eqref{eq:Dsharp}, with both sides zero at~$z=1$.
+\end{proof}
+
+\subsection{A uniform bound for the dependence error}
+
+The first~$m$ updates need separate treatment. Many entries may be close to removal during that period. Their total expected time in the window is controlled by~\eqref{eq:first}, even when the initial count is large relative to~$V$.
+
+\begin{proposition}\label{prop:deadlines}
+In the setting of Lemma~\ref{lem:comparison}, let~$h=\min_{i\in J} n_i$ and~$H=\max_{i\in J}n_i$. If~$h\geq2m$ and~$m\geq2$, then, for a constant~$C$ depending only on~$p$,
+\begin{equation}\label{eq:cost}
+ 0\leq\prod_{i\in J}\Phi_{n_i}(i,z_i)-\E_\eta\prod_{i\in J}z_i^{A_{i,n_i}}
+ \leq C\left(Vr^{2h}+\frac{H}{m^2}V^2r^{2h}+\frac{V}{m}r^{2h-H}\right)\,.
+\end{equation}
+\end{proposition}
+
+\begin{proof}
+For all~$k\geq0$,~$1-\Phi_k(m,z)\leq C r^k$ by~\eqref{eq:Dupper} when~$k\geq m$ and by~$r^k\geq e^{-\lambda}$ otherwise. Every entry contributing to~$U_s$ has an observation time at least~$h$, so~$U_s\leq C m^{-1}A_s r^{h-s}$. For~$s<m$ use~$A_s^2\leq m A_s$ and~\eqref{eq:first} to obtain
+\begin{equation*}
+ \sum_{s=0}^{m-1}\E_\eta U_s^2\leq\frac{C r^{2h}}m\sum_{s=0}^{m-1}f_s
+ \leq C V r^{2h}\,.
+\end{equation*}
+For~$s\geq m$,~\eqref{eq:first} and~\eqref{eq:Dupper} give~$f_s\leq CVr^s$. Using~\eqref{eq:second} and~$\sum_{s=m}^{H-1}r^{-s}\leq Cmr^{-H}$ yields
+\begin{equation*}
+ \sum_{s=m}^{H-1}\E_\eta U_s^2
+ \leq \frac{C r^{2h}}{m^2}\sum_{s=m}^{H-1}(V^2+V r^{-s})
+ \leq C\left(\frac H{m^2}V^2r^{2h}+\frac Vm r^{2h-H}\right)\,.
+\end{equation*}
+Apply~\eqref{eq:compare} to the two sums.
+\end{proof}
+
+Two bounds outside the central range will also be useful. For all initial windows,
+\begin{equation}\label{eq:global}
+ \Pp_\eta(T\leq n)\leq e^{-cV r^n}\quad(n\geq0)\,,\qquad
+ \Pp_\eta(T>n)\leq CVr^n\quad(n\geq m)\,.
+\end{equation}
+For the first bound take all arguments zero in~\eqref{eq:compare}. Each factor is~$1-D_n(i)/B_n$. If~$n<i$ it vanishes. If~$n\geq i$, the sum for~$D_n(i)$ in Step~3 of Lemma~\ref{lem:renewal} uses only positive indices, so~\eqref{eq:u} gives~$D_n(i)/B_n\geq c\, w(i/m)r^n$. The second bound follows from~$\Pp_\eta(A_n>0)\leq f_n$.
+
+\subsection{Observations near absorption}
+
+The next estimate keeps the individual observation times. In Section~\ref{sec:families} we will use this freedom to recover the joint law of late family lifetimes.
+
+\begin{proposition}\label{prop:product}
+Fix~$R,M>0$. For~$a_0\leq a\leq m$ and~$V\leq Ma$, choose for every~$i$ in a subset~$J\subseteq\I$ a number~$x_i\in[-R,R]$ and an argument~$z_i\in[0,1]$. Set~$n_i=n_m(a,x_i)$. Then
+\begin{equation}\label{eq:product}
+ \E_\eta\prod_{i\in J}z_i^{A_{i,n_i}}
+ =\exp\left\{-\frac{\kappa}{a}\sum_{i\in J}w(i/m)e^{-x_i}(1-g(z_i))\right\}
+ +O\left(a^{-c}+\frac{\log a}{m}\right)\,,
+\end{equation}
+where~$a_0>1$, $c>0$ and the implied constant depend only on~$p,R,M$.
+\end{proposition}
+
+\begin{proof}
+The empty product is one. Otherwise, choose~$a_0$ large enough that the smallest observation time is at least~$2m$. The bound on~$\lambda_m-\lambda$ in~\eqref{eq:approx} and the rounding in~\eqref{eq:V} give
+\begin{equation}\label{eq:rtime}
+ r^{n_i}=a^{-1}e^{-x_i}\bigl(1+O((\log a)/m)\bigr)
+\end{equation}
+uniformly in~$i$. Thus both~$r^h$ and~$r^H$ are between positive constant multiples of~$1/a$, and~$H=O(m\log a)$. The three terms in~\eqref{eq:cost} are respectively~$O(1/a)$, $O((\log a)/m)$ and~$O(1/m)$.
+
+Write~$d_i=1-\Phi_{n_i}(i,z_i)$. Equations~\eqref{eq:Dsharp} and~\eqref{eq:rtime} yield, for some~$c\in(0,1]$,
+\begin{equation*}
+ d_i=\frac{\kappa}{a}w(i/m)e^{-x_i}(1-g(z_i))
+ \left(1+O\left(a^{-c}+\frac{\log a}{m}\right)\right)\,.
+\end{equation*}
+Since~$\max_i d_i\leq C/a$ and~$\sum_i d_i\leq C V/a$, the error in replacing~$\sum_{i\in J}\log(1-d_i)$ by~$-\sum_{i\in J}d_i$ is~$O(1/a)$. Exponentiation and the comparison bound give~\eqref{eq:product}.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:window}]
+At a common time~$n=n_m(a,x)$, independently assign to each label an argument~$\zeta_i$ equal to~$z$ with probability~$y$ and zero otherwise. Conditional on the observed counts,
+\begin{equation*}
+ \E\left[\prod_{i\in\I}\zeta_i^{A_{i,n}}\ \middle|\ (A_{i,n})_{i\in\I}\right]
+ =y^{K_n}z^{A_n}\,.
+\end{equation*}
+Apply~\eqref{eq:product} conditionally on the arguments and average. The exponential on the right takes the form~$e^{-D}$ with
+\begin{equation*}
+ D=\frac{\kappa e^{-x}}a\sum_{i\in\I}w(i/m)(1-g(\zeta_i))\,.
+\end{equation*}
+The mean of~$D$ is~$\kappa e^{-x}(V/a)(1-y g(z))$, and its variance is bounded by~$C a^{-2}\sum_{i\in\I}w(i/m)^2\leq C M/a$. Taylor's formula on~$[0,\infty)$ gives~$|\E e^{-D}-e^{-\E D}|\leq\Var(D)/2$. This proves~\eqref{eq:pgf}.
+\end{proof}
+
+\section{The last surviving families}\label{sec:families}
+The event~$\{T\leq n\}$ records only the latest disappearance. We now keep the time at which each label disappears and the position that label occupied initially. This identifies which parts of the memory have descendants near the time of absorption.
+
+Take deterministic initial windows indexed by~$m$ and numbers~$a=a_m\leq m$ with~$a_m\to\infty$. Define the initial measure and the rescaled disappearance times by
+\begin{equation}\label{eq:profile}
+ \nu_m=\frac1a\sum_{i\in\I}w(i/m)\delta_{i/m}\,,\qquad
+ \xi_{m,i}=\frac{\lambda T_i}{m}-\log a\,.
+\end{equation}
+Here~$\delta_s$ is a unit mass at~$s$. We use the space~$E=[0,1]\times(-\infty,\infty]$, with the second coordinate identified with~$[0,\infty)$ by~$x\mapsto e^{-x}$. In this topology every region~$[0,1]\times[L,\infty]$ is compact. Thus a family surviving exceptionally long remains visible when we take a point process limit.
+
+\begin{mainthm}\label{thm:points}
+Suppose that~$\nu_m$ converges weakly on~$[0,1]$ to a finite measure~$\nu$. Then, in distribution for the vague topology on point measures on~$E$,
+\begin{equation}\label{eq:pp}
+ \Xi_m=\sum_{i\in\I}\delta_{(i/m,\xi_{m,i})}
+ \ \Longrightarrow\ \Xi\,,
+ \qquad \Xi\sim\ppp\bigl(\kappa\,\nu(\dd s)e^{-x}\dd x\bigr)\,.
+\end{equation}
+Here~$\ppp$ denotes the law of a Poisson point process with the indicated intensity, assigning no mass to~$x=+\infty$. If~$v=\nu([0,1])>0$ and~$I_m$ is the label of the last family to disappear, then
+\begin{equation}\label{eq:last}
+ \left(\frac{I_m}{m},\frac{\lambda T}{m}-\log a\right)
+ \ \Longrightarrow\ (U,G+\log(\kappa v))\,,
+\end{equation}
+where~$U$ has law~$\nu/v$ and is independent of~$G$.
+\end{mainthm}
+
+\begin{proof}
+\emph{Step 1. Joint observations of surviving labels.}
+Take finitely many real thresholds~$x_1<\cdots<x_d$ and nonnegative continuous functions~$f_1,\ldots,f_d$ on~$[0,1]$. Put
+\begin{equation*}
+ F(s,x)=\sum_{\ell=1}^d f_\ell(s)\ind_{\{x>x_\ell\}}\,.
+\end{equation*}
+We will compute the Laplace functional~$\E_\eta\exp(-\int F\dd\Xi_m)$. Observations of the same family at different thresholds are nested. To use~\eqref{eq:product} we replace them by one randomly chosen threshold per label.
+
+For each~$i\in\I$ select each~$x_\ell$ independently with probability~$1-\exp(-f_\ell(i/m))$. Use independent selections for different labels, independent also of the walk. Let~$R_i$ be the smallest selected threshold, or~$+\infty$ if none is selected. For finite~$x$,
+\begin{equation}\label{eq:select}
+ \Pp(R_i\geq x)=e^{-F(i/m,x)}\,.
+\end{equation}
+Conditionally on the walk,~$\exp(-\int F\dd\Xi_m)$ is therefore the probability that~$\xi_{m,i}\leq R_i$ for every~$i$. Given the selections, these events require~$A_{i,n_m(a,R_i)}=0$ for each label with~$R_i<\infty$.
+
+Weak convergence gives~$V/a=\nu_m([0,1])=O(1)$. Proposition~\ref{prop:product} with arguments zero, uniformly over the selections, yields
+\begin{equation*}
+ \E_\eta\exp\left(-\int F\dd\Xi_m\right)
+ = \E e^{-Q_m}+o(1)\,,\qquad
+ Q_m=\frac{\kappa}{a}\sum_{i\in\I}w(i/m)e^{-R_i}\,.
+\end{equation*}
+Independence gives~$\Var(Q_m)\leq C V/a^2=o(1)$. Integrating~\eqref{eq:select} and using~$\int_{R_i}^{\infty}e^{-x}\dd x=e^{-R_i}$ gives
+\begin{equation*}
+ \E Q_m
+ =\kappa\int_{[0,1]}\int_{\R}\bigl(1-e^{-F(s,x)}\bigr)e^{-x}\dd x\,\nu_m(\dd s)
+ \ \longrightarrow\
+ \kappa\int_{[0,1]}\int_{\R}\bigl(1-e^{-F(s,x)}\bigr)e^{-x}\dd x\,\nu(\dd s)\,.
+\end{equation*}
+The inner integral is bounded and continuous in~$s$. The negative exponential of the limit is the Poisson Laplace functional at~$F$. By allowing nonnegative multipliers on the~$f_\ell$, we obtain joint convergence of the integrals of all finite lists of functions~$f(s)\ind_{\{x>t\}}$ with~$f$ nonnegative and continuous.
+
+\emph{Step 2. Continuous test functions.}
+Every continuous compactly supported function on~$E$ vanishes below some finite level~$L$. It can be approximated uniformly by linear combinations of the preceding functions vanishing for~$x\leq L$. Indeed, partition the compact interval~$[0,e^{-L}]$ in the coordinate~$e^{-x}$, use a constant section in~$x$ on each subinterval and take differences of tail indicators. Signed coefficients in~$s$ are differences of nonnegative continuous functions. The total number of points above~$L$ is tight by Step~1 with~$f=1$. The approximation error in each integral is thus bounded by the uniform error times a tight count. The same holds for the limit. This proves joint convergence against finite lists of continuous compactly supported tests. For every positive integer~$k$, the count on~$[0,1]\times[-k,\infty]$ is bounded by the tight count above~$-k-1$. Choosing bounds on these compact sets with summable failure probabilities of arbitrarily small total gives tightness for the vague topology. Indeed, a diagonal subsequence on this compact exhaustion gives relative compactness under the count bounds. The joint test integrals determine every subsequential law.
+
+\emph{Step 3. The largest time.}
+When~$v>0$, the initial window is eventually nonempty and only one entry is removed at each update. Thus the final label is unique. The limiting process has a finite, unique largest height almost surely. On every compact region above a fixed level~$L$, taking the highest point is continuous at finite simple configurations with distinct heights and no point at the boundary, using a separate value for the empty configuration. The limiting probability of no point above~$L$ is~$\exp(-\kappa v e^{-L})$, which tends to zero as~$L\to-\infty$. This proves convergence of the highest point. In the coordinate~$t=e^{-x}$ this is the first point of a homogeneous Poisson process of rate~$\kappa v$. For a Borel set~$B\subseteq[0,1]$, the points with positions in~$B$ and in its complement form independent Poisson processes of rates~$\kappa\nu(B)$ and~$\kappa(v-\nu(B))$. Hence the probability that the first point occurs in~$\dd t$ and has position in~$B$ is~$\kappa\nu(B)e^{-\kappa v t}\dd t$. The position law is therefore~$\nu/v$, independent of the first time. Transforming back gives~\eqref{eq:last}.
+\end{proof}
+
+\section{Initialisation by the full history}\label{sec:full}
+At the switch the total weight and the distribution of positions come from the same full-memory path. The overall random factor determines the time shift. It cancels when we normalise the distribution of the last label.
+
+\subsection{The initial profile and the last label}
+
+The almost sure limit in the next lemma is known for the minimal random walk~\cite[Corollary 2.2 and (2.6)]{MT}, for the number of moves in an elephant walk with stops~\cite[Lemma 2.1]{Bercu}, and for the Bernoulli walk~\cite[Theorem 2.2(i)]{GS}. We include a real-order moment calculation to handle the lower tail uniformly in the window length.
+
+\begin{lemma}\label{lem:initial}
+For the process~\eqref{eq:prep} there is a positive random variable~$Z_p$ such that~$S_n/n^p\goas Z_p$. For every real~$t>-1$,
+\begin{equation}\label{eq:mellin}
+ \sup_{n\geq1}\E (S_n/n^p)^t<\infty\,,\qquad
+ \E Z_p^t=\frac{\Gamma(1+t)}{\Gamma(1+pt)}\,.
+\end{equation}
+Almost surely, as finite measures on~$[0,1]$,
+\begin{equation}\label{eq:empirical}
+ \frac1{m^p}\sum_{j=1}^m Y_j\delta_{j/m}
+ \ \longrightarrow\ Z_p\,p s^{p-1}\dd s
+ \qquad\text{weakly}\,.
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+For~$k\geq1$ let~$h_t(k)=\Gamma(k+t)/\Gamma(k)$. The identity~$h_t(k+1)=(1+t/k)h_t(k)$ gives
+\begin{equation*}
+ \E[h_t(S_{n+1})\mid\F_n]=(1+pt/n)h_t(S_n)\,.
+\end{equation*}
+Iteration from~$S_1=1$ yields
+\begin{equation}\label{eq:gamma}
+ \E h_t(S_n)=\frac{\Gamma(1+t)\Gamma(n+pt)}{\Gamma(1+pt)\Gamma(n)}\,.
+\end{equation}
+For fixed~$t>-1$ the ratio~$h_t(k)/k^t$ tends to one by Stirling's formula and is bounded above and below by positive constants. This proves the uniform bound in~\eqref{eq:mellin}.
+
+At~$t=1$ the recursion makes~$S_n\Gamma(n)/\Gamma(n+p)$ a martingale, bounded in~$L^2$ by the preceding estimate. Its almost sure limit is also the limit of~$S_n/n^p$. Fatou's lemma with~$-1<t<0$ rules out an atom at zero. Thus~$S_n\to\infty$ almost surely. For each~$t>-1$ choose~$q>1$ with~$qt>-1$. The uniform bound at order~$qt$ gives uniform integrability of~$n^{-pt}h_t(S_n)$. Passing to the limit in~\eqref{eq:gamma} proves the moment identity. For integer orders it gives the series for~$\E e^{tZ_p}$ in the introduction, first by monotone convergence for~$t\geq0$ and then by absolute convergence for all real~$t$.
+
+On the event of almost sure convergence, for every~$s\in(0,1]$ the mass of~$[0,s]$ on the left of~\eqref{eq:empirical} is~$S_{\lfloor ms\rfloor}/m^p\to Z_ps^p$, with~$S_0=0$. The limit is continuous at every point, including zero, and the total masses converge. This proves~\eqref{eq:empirical}.
+\end{proof}
+
+Taking~$a=m^p$ in~\eqref{eq:profile}, continuity of~$w$ gives almost surely
+\begin{equation}\label{eq:randomnu}
+ \nu_m\longrightarrow Z_p w(s)p s^{p-1}\dd s\quad\text{weakly}\,,\qquad
+ V/m^p\longrightarrow\beta_p Z_p\,.
+\end{equation}
+We may now apply Theorem~\ref{thm:points} conditionally on the entire preparation path.
+
+\begin{corollary}\label{cor:cox}
+For the full-memory start with~$a=m^p$, the conditional laws of~$\Xi_m$ given~$\F_\infty$ converge weakly almost surely to a Poisson law with random intensity
+\begin{equation}\label{eq:cox}
+ \kappa Z_p\,w(s)p s^{p-1}\dd s\,e^{-x}\dd x\,.
+\end{equation}
+Unconditionally the limit is a Cox process. Moreover,
+\begin{equation*}
+ \left(\frac{S_m}{m^p},\frac{I_m}{m}, L_m\right)
+ \ \Longrightarrow\ (Z_p,U_p,G+\log(C_p Z_p))\,,
+\end{equation*}
+where~$Z_p,U_p,G$ are independent and~$U_p$ has density~$w(s)p s^{p-1}/\beta_p$ on~$(0,1)$.
+\end{corollary}
+\begin{proof}
+Fix a path on which~\eqref{eq:randomnu} holds, $S_m/m^p\to Z_p$ and~$0<Z_p<\infty$. These conditions hold almost surely. The conditional window law is the deterministic initial-state law of Section~\ref{sec:windows}. Theorem~\ref{thm:points} gives~\eqref{eq:cox} and the joint law of the highest point. Normalising the spatial part by its total mass removes~$Z_p$. Integrating the conditional limits against bounded continuous tests and using~$S_m/m^p\goas Z_p$ gives the joint assertion.
+\end{proof}
+
+\subsection{The number of moves after the switch}
+
+Each one can contribute to the copying probability only while it remains in the window. Summing these contributions gives a conditional identity for the total number of later moves.
+
+\begin{proposition}\label{prop:activity}
+Start from a deterministic window~$\eta$ and let~$N$ denote the total number of ones appended after time zero. Then
+\begin{equation}\label{eq:activity}
+ \E_\eta N=\frac{p}{m(1-p)}\sum_{i\in\I}i\,,\qquad
+ \Var_\eta(N)\leq\frac{\E_\eta N}{(1-p)^2}\,.
+\end{equation}
+For the start~\eqref{eq:prep} we have~$S_\infty^{(m)}/m^p\gop Z_p/(1-p^2)$.
+\end{proposition}
+
+\begin{proof}
+Write~$J_{s+1}$ for the indicator of a birth at update~$s+1$. The conditional birth probability is~$bA_s$. Each initial one is present for~$i$ updates if its label is~$i$, and every subsequent one is present for~$m$ updates. Counting on each path gives
+\begin{equation*}
+ \sum_{s\geq0}A_s=\sum_{i\in\I}i+mN\,.
+\end{equation*}
+The expectation on the left is finite by~\eqref{eq:first}. Summing the conditional birth probabilities gives the formula for~$\E_\eta N$. The martingale differences~$J_{s+1}-bA_s$ have total expected conditional variance bounded by~$\sum_{s\geq0}b f_s=\E_\eta N$. Their sum thus converges in~$L^2$ and satisfies
+\begin{equation*}
+ \sum_{s\geq0}(J_{s+1}-bA_s)=(1-p)(N-\E_\eta N)\,.
+\end{equation*}
+Orthogonality gives the variance bound.
+
+For~$\eta=(Y_1,\ldots,Y_m)$,~\eqref{eq:empirical} applied to~$s\mapsto s$ implies
+\begin{equation*}
+ \frac{\E[N\mid\F_\infty]}{m^p}
+ =\frac{p}{1-p}\,\frac1{m^p}\sum_{j=1}^m \frac jm Y_j
+ \goas\frac{p^2}{1-p^2} Z_p\,.
+\end{equation*}
+The expected conditional variance of~$N/m^p$ is~$O(m^{-p})$ by~\eqref{eq:activity} and~$\E S_m=O(m^p)$. Adding back~$S_m/m^p$ gives the asserted limit.
+\end{proof}
+
+\subsection{Early and late absorption}
+
+The conditional distribution in~\eqref{eq:conditional} yields convergence in law. For moments we also need to control the paths with an unusually small initial weight. Throughout the second half of the initial window the conditional probability of a move is at least~$p S_{\lfloor m/2\rfloor}/m$.
+
+\begin{lemma}\label{lem:tails}
+For each~$0<\theta<1$ there are~$m_0$ and~$C<\infty$, depending only on~$p,\theta$, such that for~$m\geq m_0$ and~$x\geq0$,
+\begin{equation}\label{eq:tails}
+ \Pp(|L_m|>x)\leq C e^{-\theta x}\,.
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+For the right tail take~$n=n_m(m^p,x)$, which is at least~$m$ for all sufficiently large~$m$. From~\eqref{eq:approx},~$\lambda_m/\lambda\geq\theta$ eventually and~$m^{p(1-\lambda_m/\lambda)}$ is bounded. Thus~$r^n\leq C m^{-p}e^{-\theta x}$. Use~\eqref{eq:global} conditionally on the initial path and~$\E V\leq\E S_m=O(m^p)$ to obtain the required upper bound.
+
+For the left tail it suffices to consider~$0\leq x\leq p\log m$, since~$T\geq0$. Now~$n=n_m(m^p,-x)\geq0$ and~$r^n\geq m^{-p}e^x$ because~$\lambda_m\leq\lambda$. Put~$\ell=\lfloor m/2\rfloor$ and~$u=e^x/m^p\leq1$. The lower bound~$V\geq w(1/2)(S_m-S_\ell)$ and~\eqref{eq:global} give
+\begin{equation*}
+ \Pp(L_m\leq-x)\leq \E\exp\{-c u(S_m-S_\ell)\}
+\end{equation*}
+for some~$c>0$ depending only on~$p$. At every step from~$\ell+1$ to~$m$ the conditional probability of a one is at least~$p S_\ell/m$. Iterating conditional expectations gives, with a constant~$c'>0$,
+\begin{equation*}
+ \E[e^{-c u(S_m-S_\ell)}\mid\F_\ell]
+ \leq\left(1-\frac{p S_\ell}{m}(1-e^{-c u})\right)^{m-\ell}
+ \leq \exp(-c' u S_\ell)\,.
+\end{equation*}
+Here~$1-e^{-c u}\geq u(1-e^{-c})$ for~$0\leq u\leq1$. Using~$e^{-v}\leq C_\theta v^{-\theta}$ for~$v>0$ and~\eqref{eq:mellin} at~$t=-\theta$, we obtain
+\begin{equation*}
+ \Pp(L_m\leq-x)\leq C u^{-\theta}\E S_\ell^{-\theta}
+ \leq C e^{-\theta x}\,.\qedhere
+\end{equation*}
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:full}]
+For almost every preparation path, apply Theorem~\ref{thm:window} at~$y=0$ with~$a=m^p$. By~\eqref{eq:randomnu},~$V/a$ is bounded along that path and tends to~$\beta_p Z_p$. This gives~\eqref{eq:conditional}. Averaging over the path gives~$\mld(-C_p e^{-x})$. Joint convergence with~$Z_p$ follows by multiplying the conditional probabilities by a bounded continuous function of~$Z_p$ and using dominated convergence. Lemma~\ref{lem:initial} and Proposition~\ref{prop:activity} then give~\eqref{eq:joint}.
+
+Lemma~\ref{lem:tails} gives uniform integrability of every fixed power of~$|L_m|$. It also gives convergence of the moment generating functions at every~$|t|<1$ by choosing~$|t|<\theta<1$. Since~$e^{-G}$ is exponential with mean one, independence and~\eqref{eq:mellin} yield
+\begin{equation}\label{eq:mgf}
+ \lim_{m\to\infty}\E e^{t L_m}
+ = C_p^t\,\frac{\Gamma(1-t)\Gamma(1+t)}{\Gamma(1+pt)}\,,\qquad -1<t<1\,.
+\end{equation}
+The first two derivatives at zero of the logarithm of the right-hand side are~$\log C_p+p\gamma$ and~$(2-p^2)\pi^2/6$, by the expansion~$\log\Gamma(1+t)=-\gamma t+\pi^2 t^2/12+O(t^3)$. Returning to~$\tau_m=m+(m/\lambda)(p\log m+L_m)$ gives~\eqref{eq:mean} and~\eqref{eq:var}.
+\end{proof}
+
+\paragraph{A Bernoulli first step.}
+Gut and Stadtm\"uller~\cite[Eq.~(1.5)]{GS} take the first step to be one with probability~$p$. Under this convention an initial zero forces every step to be zero, so~$\tau_m=m$ and~$L_m=-p\log m$ on that event. Conditional on an initial one, Theorem~\ref{thm:full} applies. Hence, for every finite~$x$,
+\begin{equation*}
+ \lim_{m\to\infty}\Pp(L_m\leq x)=1-p+p\,\mld(-C_p e^{-x})\,.
+\end{equation*}
+The limiting law on the extended line has mass~$1-p$ at~$-\infty$. The variance also changes order. By total variance and~\eqref{eq:mean}--\eqref{eq:var}, the contribution from the two conditional means dominates, giving~$\Var(\tau_m)\sim p^3(1-p)m^2(\log m)^2/\lambda^2$.
+
+\clearpage
+\begin{thebibliography}{10}
+\small
+\bibitem{Bercu}
+B.~Bercu. \doi{10.1007/s10955-022-02980-w}{On the elephant random walk with stops playing hide and seek with the Mittag--Leffler distribution}. \emph{J. Stat. Phys.} \textbf{189} (2022), article~12.
+
+\bibitem{GS}
+A.~Gut and U.~Stadtm\"uller. \doi{10.1007/s10959-026-01517-1}{Bernoulli elephant random walks}. \emph{J. Theoret. Probab.} \textbf{39} (2026), article~60.
+
+\bibitem{HKL}
+U.~Harbola, N.~Kumar and K.~Lindenberg. \doi{10.1103/PhysRevE.90.022136}{Memory-induced anomalous dynamics in a minimal random walk model}. \emph{Phys. Rev. E} \textbf{90} (2014), 022136.
+
+\bibitem{JKS}
+P.~Jagers, F.~C.~Klebaner and S.~Sagitov. \emph{Proc. Natl. Acad. Sci. USA} \textbf{104} (2007), 6107--6111. \doi{10.1073/pnas.0610816104}{doi:10.1073/pnas.0610816104}.
+
+\bibitem{Lambert}
+A.~Lambert. \doi{10.1214/09-AOP485}{The contour of splitting trees is a L\'evy process}. \emph{Ann. Probab.} \textbf{38} (2010), 348--395.
+
+\bibitem{LS}
+A.~Lindo and S.~Sagitov. \doi{10.1080/17442508.2017.1357722}{General linear-fractional branching processes with discrete time}. \emph{Stochastics} \textbf{90} (2018), 364--378.
+
+\bibitem{MT}
+T.~Miyazaki and M.~Takei. \doi{10.1007/s10955-020-02590-4}{Limit theorems for the \lq laziest\rq{} minimal random walk model of elephant type}. \emph{J. Stat. Phys.} \textbf{181} (2020), 587--602.
+
+\bibitem{RTT}
+R.~Roy, M.~Takei and H.~Tanemura. \doi{10.1214/24-ECP647}{Phase transitions for a unidirectional elephant random walk with a power law memory}. \emph{Electron. Commun. Probab.} \textbf{29} (2024), article~78.
+
+\bibitem{ST}
+G.~M.~Sch\"utz and S.~Trimper. \doi{10.1103/PhysRevE.70.045101}{Elephants can always remember: Exact long-range memory effects in a non-Markovian random walk}. \emph{Phys. Rev. E} \textbf{70} (2004), 045101(R).
+
+\bibitem{WLL}
+O.~E.~Williams, F.~Lillo and V.~Latora. \doi{10.1088/1367-2630/ab13fb}{Effects of memory on spreading processes in non-Markovian temporal networks}. \emph{New J. Phys.} \textbf{21} (2019), 043028.
+\end{thebibliography}
+
+\end{document}

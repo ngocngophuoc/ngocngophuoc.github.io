@@ -1,0 +1,38 @@
+#!/usr/bin/env bash
+set -euo pipefail
+cd "$(dirname "$0")"
+
+# Clean rebuild: no stale .olean can make the audit pass.
+rm -rf .build
+mkdir -p .build/Berw
+modules=(
+  Berw/Defs
+  Berw/Recurrence
+  Berw/Geometric
+  Berw/Comparison
+  Berw/Weights
+  Berw/Initial
+  Berw/External
+  Berw/Audit
+  Berw
+)
+for module in "${modules[@]}"; do
+  echo "BUILD $module"
+  LEAN_PATH=".build${LEAN_PATH:+:$LEAN_PATH}" \
+    lean -R . -o ".build/${module}.olean" "${module}.lean"
+done
+
+echo "AUDIT Berw/Audit.lean"
+LEAN_PATH=".build${LEAN_PATH:+:$LEAN_PATH}" \
+  lean -R . Berw/Audit.lean > audit.txt 2>&1
+cat audit.txt
+
+echo "FORBIDDEN-TOKEN SCAN"
+if rg -n --glob '*.lean' '\b(sorry|admit|native_decide|axiom)\b' .; then
+  echo "Forbidden proof placeholder or project axiom found" >&2
+  exit 1
+else
+  echo "PASS: no sorry/admit/native_decide/axiom tokens in Lean sources"
+fi
+
+echo "PASS: clean build and axiom audit completed"

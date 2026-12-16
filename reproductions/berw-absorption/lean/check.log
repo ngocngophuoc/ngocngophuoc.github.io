@@ -1,0 +1,47 @@
+BUILD Berw/Defs
+BUILD Berw/Recurrence
+BUILD Berw/Geometric
+BUILD Berw/Comparison
+BUILD Berw/Weights
+BUILD Berw/Initial
+BUILD Berw/External
+BUILD Berw/Audit
+'Berw.B_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.B_rec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.B_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.one_le_B' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.Phi_eq_H_div' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.Phi_recursion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.generatingFunction_eq_Phi' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.Phi_geometric_decomposition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.Phi_at_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.comparison_product_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.integral_exp_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.weight_eq_closed_form' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.weight_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.integral_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.initialH_succ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.initialH_zero_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.initialH_one_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD Berw
+AUDIT Berw/Audit.lean
+'Berw.B_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.B_rec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.B_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.one_le_B' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.Phi_eq_H_div' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.Phi_recursion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.generatingFunction_eq_Phi' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.Phi_geometric_decomposition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.Phi_at_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.comparison_product_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.integral_exp_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.weight_eq_closed_form' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.weight_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.integral_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.initialH_succ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.initialH_zero_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.initialH_one_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+FORBIDDEN-TOKEN SCAN
+PASS: no sorry/admit/native_decide/axiom tokens in Lean sources
+PASS: clean build and axiom audit completed

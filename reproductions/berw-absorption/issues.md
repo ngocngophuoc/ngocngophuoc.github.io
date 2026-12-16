@@ -1,0 +1,21 @@
+# Audit các vấn đề trong chứng minh
+
+## Kết quả
+
+Chưa phát hiện lỗi toán học được xác nhận trong các bước đã rà soát. Không có ID `I…` nào được tạo; việc chưa hình thức hóa một kết quả **không** được tính là lỗi của bản thảo.
+
+| Fatal | Major | Minor confirmed | Suspected |
+|---:|---:|---:|---:|
+| 0 | 0 | 0 | 0 |
+
+## Phạm vi đã rà soát thủ công
+
+- Chỉ số và điều kiện đầu trong `B_n`, `D_n(j)`, `Φ_n(j,z)`, đặc biệt `j=0`, `z=0,1`, và `B_n=0` với `n<0`.
+- Phép thế `Φ_n=H_{n-j}/H_n`: cần mẫu khác không; từ `B_n≥1` và `0≤z≤1` suy ra `H_n≥1`. Bản thảo có đủ dữ kiện này, nên đây không phải issue.
+- Hai bất đẳng thức tích trong Lemma 3.2, gồm empty product `U=0`.
+- Các bước đếm/sai phân dùng trong R7–R10 và các phép đổi biến trong R18–R19 ở mức đọc thủ công, **chưa** được Lean xác nhận.
+- Ví dụ `p=1/2`, hai biểu thức của hàm phân phối và moment Gaussian.
+
+## Giới hạn
+
+Đây chưa phải audit từng dòng của toàn bộ lập luận xác suất và giải tích. Các chứng minh về Markov chain mixing, vague tightness, Cox convergence, uniform integrability và hội tụ moment chưa được tái cấu trúc đầy đủ thành chuỗi Lean. Vì vậy không được kết luận “bản thảo đã được xác minh toàn bộ”. Không có reviewer độc lập; chỉ có tác giả agent tự rà soát và các kiểm tra Lean/Python nêu trong báo cáo.
