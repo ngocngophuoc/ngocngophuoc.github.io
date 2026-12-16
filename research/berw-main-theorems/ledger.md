@@ -34,3 +34,22 @@
 31. CHECK #30 [model]: PASS L² limit identification, dấu boundary R_n−R0, mean/variance scaling; hai giả thiết instantiation còn OPEN — notes.md#14
 32. CHECK #30 [lean]: PASS clean private build và 11 axiom audits chỉ ba tiên đề chuẩn; không thay thế A/B/C — notes.md#14
 - checkpoint after #32: progress
+33. PROVED: Actual trajectory common-time R5 và raw subcritical second-moment E[A_N²] từ rational denominator clearing; chưa multivariate/global product — ultramath:smxpyr32y/m3
+34. CHECK #33 [model]: PASS kiểm tra actual trajectory PGF recursion, denominator clearing và raw second moment; phạm vi multivariate/global budget còn OPEN — notes.md#16
+35. CHECK #33 [lean]: PASS independent clean build và 10 central audits chỉ standard axioms — notes.md#16
+36. PROVED: R7 Step 2 với exact residual powers, minorization, TV contraction, tilt-root amplitude và extra-block C/m exp(-c·n/m) — ultramath:smxpyr32y/m4
+37. CHECK #36 [model]: PASS đã đọc last-renewal và amplitude proof, không giả định stationary convergence hay eq:approx — notes.md#17
+38. CHECK #36 [lean]: PASS full rerun job jmxq01534 exit 0 với toàn bộ 12 modules, bundle và 17 records; lỗi invocation trước đó đã khắc phục — notes.md#17
+39. PROVED: Full eq:Dupper, geometric B∞ tail và denominator substitution; chưa sharp relative D_n(j) — ultramath:smxpyr32y/m5
+40. CHECK #39 [model]: PASS xét toàn bộ n,j,root params, Btail và exact denominator error; full R7/Dsharp chưa kết luận — notes.md#18
+41. CHECK #39 [lean]: PASS private check jmxq027aw exit 0 với 19 declarations standard-only — notes.md#18
+42. PROVED: Theorem C Step 1 Taylor bằng iterated derivatives và independent selection profile/weak-mean convergence; chưa R10/PPP — ultramath:smxpyr32y/m6
+43. CHECK #42 [model]: PASS Taylor 1/2, centered first-order term, label-dependent positions và weak profile hypotheses; không dùng R10 — notes.md#19
+44. CHECK #42 [lean]: PASS clean private threshold/Taylor rebuild và 14 axiom audits — notes.md#19
+45. PROVED: Actual conditional thinning/exponent mean-variance và random-window CDF/tightness mixing; chưa actual absorption CDF/full Corollary — ultramath:smxpyr32y/m8
+46. CHECK #45 [model]: PASS 0^0 handling, two-choice exponent, Prokhorov tails, BCF cutoff và hcdf clarity; chưa R10/actual CDF — notes.md#19
+47. CHECK #45 [lean]: PASS clean private RandomWindow/RandomWindowMixing build và 22 axiom audits — notes.md#19
+48. PROVED: R8 budget và early/late sum E U_s² trên literal occupancy; actual U/late R6-R7/final Prop 4.2 chưa đóng — ultramath:smxpyr32y/m2
+49. CHECK #48 [model]: PASS kiểm tra ẩn constants, hU scope thực, time bounds và inverse-powered cancellations; partial R8 chứ không phải full proposition — notes.md#20
+50. CHECK #48 [lean]: PASS fresh dependency rebuild và 19 audits của activity-second moment; integrated 279 axiom records đã đạt — notes.md#20
+- checkpoint after #50: progress

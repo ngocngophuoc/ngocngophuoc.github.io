@@ -2,7 +2,7 @@
 
 **Nguồn:** tệp TeX người dùng cung cấp, SHA-256 `67795ce69f1f764b5e47f6ccbee19747ab291d4bbdc9c216bf0ca35efd5ba0ef`, nhận ngày 2026-12-16. Tác giả để trống trong tệp; không có số phiên bản.
 
-> **Trạng thái:** ít nhất **26** kết quả trọng yếu được lập danh mục (inventory một phần); **15** được hình thức hóa toàn bộ hoặc một phần; **7** được chứng minh đúng như khẳng định đã chọn trong bản thảo (**0** từ giả định ngoài, **7** theo chứng minh của bản thảo); **0** bị bác bỏ; **8** chỉ được chứng minh ở dạng thu hẹp/tiền đề; **0** được hình thức hóa nhưng bỏ dở bằng `sorry`. Issues: **0 fatal, 0 major, 0 minor confirmed, 0 suspected**. Reproduction: **3/3** nhóm kiểm tra đạt. **Các định lý chính A, B, C chưa được chứng minh trong Lean.**
+> **Trạng thái:** ít nhất **27** kết quả trọng yếu được lập danh mục (inventory một phần); **17** được hình thức hóa toàn bộ hoặc một phần; **7** được chứng minh đúng như khẳng định đã chọn trong bản thảo (**0** từ giả định ngoài, **7** theo chứng minh của bản thảo); **0** bị bác bỏ; **10** chỉ được chứng minh ở dạng thu hẹp/tiền đề; **0** được hình thức hóa nhưng bỏ dở bằng `sorry`. Issues: **0 fatal, 0 major, 0 minor confirmed, 0 suspected**. Reproduction: **3/3** nhóm kiểm tra đạt. **Các định lý chính A, B, C chưa được chứng minh trong Lean.**
 
 ## 1. Bản thảo và phạm vi
 
@@ -22,7 +22,7 @@ Chưa hình thức hóa mô hình xác suất đầy đủ của cửa sổ, abs
 - **Theorem B (R3):** làm mỏng nhãn, dùng product PGF rồi khử phương sai của tổng mũ ngẫu nhiên.
 - **Theorem C (R11):** tính Laplace functional bằng ngưỡng ngẫu nhiên, chứng minh vague tightness và lấy điểm cao nhất.
 
-Phần Lean hiện tại đi theo đúng chiến lược của Lemma 3.1: định nghĩa `B` bằng strong recursion, chứng minh first difference, viết `Φ=H_{n−j}/H_n`, kiểm tra first-update equation rồi chứng minh tính duy nhất. Phần Lemma 3.2 đã có product bound và conditional-expectation telescoping; việc gắn nó vào exact labelled BERW history vẫn chưa xong.
+Phần Lean hiện tại đi theo đúng chiến lược của Lemma 3.1: định nghĩa `B` bằng strong recursion, chứng minh first difference, viết `Φ=H_{n−j}/H_n`, kiểm tra first-update equation rồi chứng minh tính duy nhất. Lemma 3.2 đã có common-time comparison trên trajectory thật; trường hợp nhiều observation times và hệ quả đầy đủ của nó vẫn chưa được ghép.
 
 ## 3. Issues
 
@@ -49,14 +49,14 @@ Giá trị `C_p` trên là kết quả tính lại độc lập, không phải m
 | R2 | Explicit `p=1/2` | — | Chỉ reproduction bằng SymPy/mpmath | Not proved in Lean | n/a |
 | R3 | Theorem B | — | Not formalized | Not proved | n/a |
 | R4 | Lemma 3.1 | `B_rec`, `Phi_eq_H_div`, `Phi_recursion`, `generatingFunction_eq_Phi`, `Phi_geometric_decomposition`, `Phi_at_zero` | **Modified:** recurrence và closed form chính xác; chưa formal hóa random branching process/probability space | **Proved algebraic formulation**, không dùng giả định ngoài | Follows the paper |
-| R5 | Lemma 3.2 | `comparison_product_bounds`, `conditional_product_step_bounds`, `integral_conditional_step_bounds`, `expectation_comparison_of_conditional_steps` | **Partial:** chứng minh product bound, `condExp` telescoping và final `0≤E F0−E FH≤ΣE U_s²`; concrete labelled history/PGF instantiation vẫn là giả thiết cần discharge | **Proved conditional mechanism**; Ultramath `smxpx7b5w/m5`, rebuild 24 audits | Follows the paper; chưa hoàn tất R5 trên BERW |
-| R6 | `eq:first`, `eq:second` | `mean_eq_D_of_recursion`, `sum_D_range_add`, `tendsto_sum_D`, `tendsto_window_mean_subcritical`, `Phi_second_deriv_one`, `R6_second_moment_bound_of_pgf_comparison` | **Partial:** exact recurrence/mean asymptotic và polynomial-level second-moment comparison; chưa xây dựng PGF của history thật để thỏa premises | **Proved analytic prerequisites**; m5 cùng swarm | Follows algebraic/probabilistic steps of the paper |
-| R7 | Lemma 4.1 | `exists_unique_tiltSum_eq_one`, `tiltedRenewal_rec_min`, `tiltedRenewal_lower_bound`, `tiltedRenewal_upper_bound`, `residualStationary_balance`, `tiltedResidual_chain`, `D_bounds_of_tilt`, `B_infty_geometric_identity`; entry `RenewalKernel.lean` | **Partial:** tilt existence, Step 1, residual-life stationarity, Step 3 identities; **chưa matrix-power mixing/contraction, `eq:approx`, Dupper/Dsharp** | **Proved finite prerequisites**; Ultramath `smxpx7b5w/m2`, rebuild 28 audits | Steps 1–3 tách mô-đun; full R7 chưa xong |
-| R8 | Proposition 4.2 | — | Not formalized | Not proved | n/a |
+| R5 | Lemma 3.2 | `comparison_product_bounds`, `conditional_product_step_bounds`, `integral_conditional_step_bounds`, `expectation_comparison_of_conditional_steps`; `trajectory_pgf_comparison`, `remainingProduct_advance`, `remainingProduct_succ`, `integral_remainingProduct_step` | **Partial:** common-time R5 trên actual trajectory được chứng minh (independent product, one-step condition và exact quadratic error). Multivariate/different-time R5 vẫn OPEN | **Proved actual common-time comparison**; phase-2/m3, clean rebuild 10 central audits | Follows the common-time case; chưa toàn bộ multivariate R5 |
+| R6 | `eq:first`, `eq:second` | `trajectory_mean`, `trajectory_second_moment_subcritical`; `mean_eq_D_of_recursion`, `sum_D_range_add`, `tendsto_window_mean_subcritical`, `Phi_second_deriv_one`, `R6_second_moment_bound_of_pgf_comparison`; `window_mean_partial_sum_le` | **Partial:** actual-trajectory first identity và full raw `E A_N²` subcritical bound. Infinite expected-activity instantiation/multivariate extension vẫn cần ghép | **Proved actual-history second-moment bound**; m5 analytic + phase-2/m3 + phase-2/m2 budget | Follows raw second-moment statement on actual trajectory; không kéo dài thành asymptotic B |
+| R7 | Lemma 4.1 | `RenewalKernel.lean`; `ResidualStep2Complete.lean`: `exists_tiltedRenewal_step2_source_form`; `Dupper_explicit`, `B_infty_sub_le_explicit`, `one_sub_Phi_limit_factor_error`; R26 `eq:approx` | **Partial:** Step 1, full Step 2/mixing, `eq:approx` và full `eq:Dupper` + tail + denominator. **Chưa sharp relative `D_n(j)` estimate và `eq:Dsharp`** | **Proved substantive components**; R7/m2 và phase-2/m4 residual mixing, phase-2/m5 tail | Đã kiểm chứng Step 2 thật; ghép R7 còn lại |
+| R8 | Proposition 4.2 | `R8Activity.lean`: `window_mean_partial_sum_le`, `early_sum_integral_sq_le`, `late_sum_integral_sq_le`, `r8_sum_occupancy_sq_le_of_D` | **Partial:** weighted mean budget và full early/late analytic comparison trên literal `occupancy`; actual `U`, trajectory mean, late R6/R7 input và `eq:cost` chưa được ghép | **Proved quantitative bridge**; phase-2/m2, 19 audits | Follows the paper's R6/R7 mechanics; không phải full Prop 4.2 |
 | R9 | `eq:global` | — | Not formalized | Not proved | n/a |
 | R10 | Proposition 4.3 | — | Not formalized | Not proved | n/a |
-| R11 | Theorem C | `Thresholds.lean`: `selectionSurvival_real`, `firstSelectedThreshold_survival_real`, `jointSelectionSurvival_real`, `continuous_laplaceInner`, `integral_expNeg_firstSelectedThreshold`, `variance_weighted_expNeg_firstSelectedThreshold_le` | **Partial — exactly Step 1:** eq:select, min selected `+∞`, finite joint labels, bounded-continuous inner integral và variance; chưa R10/PPP/vague/highest-point law | **Proved Step-1 prerequisites**; Ultramath `smxpx7b5w/m1`, coordinator rebuild 14 audits | Follows Step 1; Steps 2–3 còn OPEN |
-| R12 | Corollary 2.1 | — | Not formalized | Not proved | n/a |
+| R11 | Theorem C | `Thresholds.lean`; `TheoremCLaplace.lean`: Taylor `|Ee^{-Q}-e^{-EQ}|≤Var(Q)/2`, label-dependent means/variances, initial profiles, `tendsto_integral_exp_neg_selectedThresholdQ` | **Partial:** Step 1 selection và profile convergence đầy đủ dưới đúng position marks; chưa actual R10, PPP/vague tightness/highest-point joint law | **Proved selection/profile block**; `smxpx7b5w/m1` + `smxpyr32y/m6`, rebuild 14 Laplace audits ngoài base | Follows Step 1; Steps 2–3 vẫn OPEN |
+| R12 | Corollary 2.1 | `RandomWindow.lean`: exact conditional thinning/exponent mean/variance; `RandomWindowMixing.lean`: cutoff error, weak convergence→tail bounds, `tendsto_randomWindow_gumbel_cdf_tests`, conditional-expectation pullout | **Partial:** actual finite thinning và bounded-test/CDF mixing đã xong; vẫn cần actual absorption CDF/hcdf và law-topology packaging | **Proved mixing components**; `smxpyr32y/m8`, coordinator rebuild 22 audits | Follows random-V argument; full Corollary chưa xong |
 | R13 | Gamma recurrence | `initialH_succ`, `initialH_zero_order`, `initialH_one_order` | **Exact**, với `k≥1`, `t>−1` | **Proved** | Follows the paper |
 | R14 | Weight identities | `integral_exp_mul`, `weight_zero`, `weight_eq_closed_form`, `weight_one` | **Exact**, giả định `λ≠0` và root equation | **Proved** | Follows the paper |
 | R15 | Mean weight | `integral_weight` | **Exact** cho phép tính `∫w=(1−p)/λ` | **Proved** | Follows the paper |
@@ -73,7 +73,7 @@ Giá trị `C_p` trên là kết quả tính lại độc lập, không phải m
 | R26 | `eq:approx` | `finite_tilt_gap`, `finite_tilt_gap_const`, `discreteTiltMean_eq_approx`, `cumulativeTilt_relative_eq_approx`, `cumulativeTilt_relative_ratio_eq_approx`, `exists_discrete_root_all_eq_approx` | **Exact** dưới dạng uniform explicit inequalities cho `m≥2`, nghiệm thật của `tiltSum(p/m)` | **Proved**; Ultramath `smxpyr32y/m7`, coordinator clean-build 8 main audits và recompute 153 cases | Follows the integral/convexity argument of the paper |
 | R27 | Câu sau `eq:approx` về `λ_m≥log(1/p)` và `1−r` | — | Not formalized; R26 không tự động chứng minh hai bổ đề này | Not proved | n/a |
 
-Tổng cộng **178 axiom records** (177 tên riêng biệt) được liệt kê trong audit; con số này gồm các helper lemmas và không tương ứng với số kết quả của bản thảo. Tám gói được chấp nhận từ swarm `smxpx7b5w` đã được tích hợp. Đây là các tiền đề có kiểm chứng, không phải lời giải của toàn bộ A/B/C.
+Tổng cộng **279 axiom records** (278 tên riêng biệt) được liệt kê trong audit; con số này gồm các helper lemmas và không tương ứng với số kết quả của bản thảo. Các gói được chấp nhận từ swarm `smxpx7b5w` và tám gói còn lại từ swarm `smxpyr32y` đã được tích hợp. Đây là các tiền đề có kiểm chứng, không phải lời giải của toàn bộ A/B/C.
 
 ## 6. External assumptions
 
@@ -81,7 +81,7 @@ Tổng cộng **178 axiom records** (177 tên riêng biệt) được liệt kê
 
 | External axioms in Lean | Dùng bởi | Kết quả `#print axioms` |
 |---|---|---|
-| 0 | Không có | Chỉ `propext`, `Classical.choice`, `Quot.sound` cho cả 178 axiom records được audit |
+| 0 | Không có | Chỉ `propext`, `Classical.choice`, `Quot.sound` cho cả 279 axiom records được audit |
 
 ## 7. Commands và versions
 
@@ -96,7 +96,7 @@ Script xóa và tạo lại chỉ `lean/.build`, compile từng module theo th�
 
 ## 8. Chưa làm
 
-- Chưa formal hóa R1–R3, R8–R10, R12, R16, R19–R20, R24, R27 đầy đủ; R6/R7/R17/R18/R23 mới chỉ đạt các phần đã liệt kê. **Không có A/B/C nào được tuyên bố đã chứng minh toàn phần**. Cần xây dựng probability process, conditional expectation, renewal/mixing estimates, asymptotic analysis, point-process topology và moment convergence.
+- Chưa formal hóa đủ R1–R3, R5 (multivariate), R6 (global budget/product), R7 (Dsharp), R8–R10, R12, R16–R20, R23–R24, R27. **Không có A/B/C nào được tuyên bố đã chứng minh toàn phần**. Cần xây dựng probability process, conditional expectation, renewal/mixing estimates, asymptotic analysis, point-process topology và moment convergence.
 - Chưa xác nhận E1–E6 với ấn bản gốc vì các kết quả Lean hiện tại không dùng chúng; không có phát biểu nào về tính đúng đắn của các citation này.
 - Chưa chạy bất kỳ code nào của tác giả; chỉ chạy code mới viết trong `repro/`.
 - R22 được viết bởi thành viên `m6` của Ultramath `smxpx7b5w` (`moonshotai/kimi-k3.1-pro`) và R25 bởi `m8`; coordinator đọc source, so với bản thảo, clean-rebuild riêng và đọc axiom output trước khi chấp nhận. Các gói còn lại ở vòng một được m1 (R11 Step 1), m2 (R7), m3 (window model), m4 (R17/R18), m5 (R5/R6) và m7 (R23) viết; coordinator cũng đọc và rebuild từng gói trước khi chấp nhận. Vòng hai: m7 của `smxpyr32y` chứng minh R26 và m1 chứng minh infinite-activity moment block; cả hai được coordinator đọc source và clean-rebuild. Không có reviewer người độc lập.

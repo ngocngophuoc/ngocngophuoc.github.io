@@ -30,3 +30,12 @@ The eight submissions established deterministic, finite-probability and analytic
 - Import prefix `InfiniteActivity` was corrected to `Berw.InfiniteActivity` on integration.
 
 The current integrated audit is **178 records / 177 distinct names**. The target A/B/C remains open, and later phase-2 submissions have not been counted here.
+
+
+## Completion of phase 2 submissions
+
+Added and independently reviewed `ObservationPGF`/`TrajectorySecondMoment`, `ResidualStep2Complete`, `Dupper`/`RenewalTail`/`PhiDenominator`, `TheoremCLaplace`, `RandomWindow`/`RandomWindowMixing`, and `R8Activity`.
+
+Standalone imports were prefixed, the trajectory auxiliary `D_nonneg` was renamed `D_nonneg_of_mono`, and the minor root-bound helper in `Dupper` was renamed `lambda_le_two_div_of_root_simple` to avoid collisions with `Approximations`. The root DAG, including the standalone residual Step 2 bundle, was then rebuilt successfully.
+
+Current measured audit: **279 records / 278 distinct declarations**. The eight phase-2 submissions are integrated, but A/B/C remain open. In particular, full `Dsharp`, multivariate R5 and R8–R10, PPP/vague/highest-point argument, exact filtered trajectory/profile convergence and Theorem A assembly have not been proved.

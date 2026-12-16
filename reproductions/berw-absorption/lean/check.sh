@@ -29,6 +29,10 @@ modules=(
   Berw/FamilyMoments
   Berw/PolynomialComparison
   Berw/ConditionalComparison
+  Berw/ObservationPGF
+  Berw/PGFMoments
+  Berw/TrajectoryMean
+  Berw/TrajectorySecondMoment
   Berw/Renewal
   Berw/RenewalMass
   Berw/RenewalBounds
@@ -38,9 +42,17 @@ modules=(
   Berw/RenewalPhi
   Berw/TiltRoot
   Berw/RenewalKernel
+  Berw/TheoremCLaplace
+  Berw/RandomWindow
+  Berw/RandomWindowMixing
+  Berw/ResidualStep2Complete
   Berw/Weights
   Berw/Lambda
   Berw/Approximations
+  Berw/Dupper
+  Berw/RenewalTail
+  Berw/PhiDenominator
+  Berw/R8Activity
   Berw/Initial
   Berw/MittagLeffler
   Berw/GammaRatio

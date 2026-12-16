@@ -31,3 +31,15 @@ Mục tiêu chỉ được coi là xong khi cả ba phát biểu A/B/C trong `pr
 14. Infinite-activity moment package được m1 của cùng swarm chứng minh: L² martingale limit, pathwise infinite activity/birth identity, exact mean và `Var N≤E N/(1-p)^2` từ summable expected activity và conditional birth means. Coordinator rebuild 11 audits (`.scratch/berw-abc/m1-phase2-judge.log`) và kiểm tra việc giữ `R_n−R0` thay vì mất boundary term. Hai tiền đề còn OPEN là actual filtered BERW trajectory và `hAsum` của R6; full profile limit/Theorems A/B/C chưa được kết luận.
 
 15. Sau tích hợp R26 và activity (sửa prefix import `InfiniteActivity` thành `Berw.InfiniteActivity`), whole-project audit exit 0 với **178 records/177 tên riêng biệt**. `repro/check.sh` ba nhóm outputs cũng exit 0. Mục tiêu #1 vẫn OPEN.
+
+16. Phase-2 m3 chứng minh trên actual `trajectory`: common-time R5, exact first identity và raw second-moment subcritical. Đúng hướng là khử affine denominator của `Phi` thay vì cắt bậc như polynomial; coordinator đã đọc proof substitution và rebuild 10 central audits (`.scratch/berw-abc/m3-phase2-judge.log`). Chưa giải multivariate R5 hay toàn bộ global-expected-activity product.
+
+17. Phase-2 m4 chứng minh residual Step 2 thật: exact matrix-power last renewal, two-case minorization, Doeblin TV contraction, amplitude từ tilt root và extra-block. Coordinator đọc all-times/extra-block và chạy lại thành công job `jmxq01534` với 17 axiom records. Lỗi gọi `bash check.sh` qua PATH và timeout trước đó đã ghi nhận/khắc phục, không phải lỗi toán. Step 2 không dùng eq:approx làm assumption.
+
+18. Phase-2 m5 chứng minh full `eq:Dupper`, B tail bằng block telescoping và PGF denominator error. Coordinator clean-check `jmxq027aw` thành công, 19 declarations chỉ standard axioms. Sharp relative `D_n(j)` vẫn thiếu nên R7/Dsharp chưa được đóng.
+
+19. Phase-2 m6 chứng minh sharp `1/2` Taylor estimate bằng iterated derivatives và independent threshold selection với label-dependent positions. R10/PPP/highest-point chưa có; 14 Laplace audits qua kiểm tra. Phase-2 m8 chứng minh actual conditional thinning `y^K z^A`, exponent variance, tightness/tails và random-V CDF mixing; Theorem B/Corollary chưa gắn CDF thật, 22 audits khác cũng đạt.
+
+20. Phase-2 m2 chứng minh weighted mean budget và full early/late activity-second-moment mechanics trên literal occupancy. Coordinator fresh-build 19 audits. Vẫn cần actual `U`, trajectory `hmeanD` fit với initial labels, late R6/R7 instantiation và Prop 4.2 assembly; không nhầm đây là full R8.
+
+21. Toàn bộ tám submission phase 2 đã tích hợp, gồm prefix fixes (`PGFMoments`, `TrajectoryMean`, `TrajectorySecondMoment`, `RenewalTail`, `PhiDenominator`, `RandomWindowMixing`), namespace fixes (`D_nonneg_of_mono`, `lambda_le_two_div_of_root_simple`). Clean root DAG audit thành công: **279 records/278 tên riêng biệt**, không pending placeholder. Goal A/B/C vẫn OPEN. Hai danh mục bổ sung R26 (exact) và R8/R12 (partial) đã được phản ánh trong report: tổng 27 IDs, 17 formalized, 7 exact and 10 partial.

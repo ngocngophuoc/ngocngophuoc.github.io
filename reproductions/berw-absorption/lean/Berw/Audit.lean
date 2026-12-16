@@ -15,7 +15,13 @@ import Berw.ActivityLimit
 import Berw.FamilyMoments
 import Berw.PolynomialComparison
 import Berw.ConditionalComparison
+import Berw.TrajectorySecondMoment
 import Berw.RenewalKernel
+import Berw.ResidualStep2Complete
+import Berw.TheoremCLaplace
+import Berw.RandomWindowMixing
+import Berw.R8Activity
+import Berw.PhiDenominator
 import Berw.External
 
 #print axioms Berw.B_zero
@@ -203,3 +209,104 @@ import Berw.External
 #print axioms Berw.infiniteActivity_eq_of_summable
 #print axioms Berw.tendsto_centered_births_sum_of_summable
 #print axioms Berw.activity_mean_variance_of_summable
+#print axioms Berw.PMF.integral_bind_fintype
+#print axioms Berw.remainingProduct_advance
+#print axioms Berw.remainingProduct_succ
+#print axioms Berw.integral_remainingProduct_step
+#print axioms Berw.trajectory_pgf_comparison
+#print axioms Berw.moments_countingPGF_one
+#print axioms Berw.trajectory_mean
+#print axioms Berw.trajectory_second_moment_bound
+#print axioms Berw.trajectory_second_moment_expectation_bound
+#print axioms Berw.trajectory_second_moment_subcritical
+#print axioms Berw.residualPow_from_zero_of_renewal
+#print axioms Berw.tiltedResidualPow_return_zero
+#print axioms Berw.tiltedResidualPow_m
+#print axioms Berw.residualPow_m_minorization
+#print axioms Berw.tiltedResidualPow_m_minorization
+#print axioms Berw.residualPush_l1_le_of_minorization
+#print axioms Berw.tiltedResidual_block_l1
+#print axioms Berw.tiltedResidual_error_geometric
+#print axioms Berw.tiltedResidual_error_all_times
+#print axioms Berw.tiltedRenewal_mixing_all_times
+#print axioms Berw.tiltedRenewal_mixing_one_more_block
+#print axioms Berw.exp_half_le_of_tilt_root
+#print axioms Berw.residualRenewalAmplitude_le_of_tilt_root
+#print axioms Berw.tiltedRenewal_mixing_of_tilt_root
+#print axioms Berw.exists_tiltedRenewal_step2
+#print axioms Berw.tiltedRenewal_mixing_source_form_of_tilt_root
+#print axioms Berw.exists_tiltedRenewal_step2_source_form
+#print axioms Berw.weight_le_mul_exp_of_nonneg
+#print axioms Berw.mul_le_weight_of_nonneg
+#print axioms Berw.tiltSum_linear_lower
+#print axioms Berw.lambda_le_two_div_of_root_simple
+#print axioms Berw.tiltRoot_le_two_div_of_prob
+#print axioms Berw.tilted_inverse_sum_lower
+#print axioms Berw.tilted_inverse_sum_upper
+#print axioms Berw.D_bounds_of_tiltRoot
+#print axioms Berw.DupperLowerConst_pos
+#print axioms Berw.DupperUpperConst_pos
+#print axioms Berw.Dupper_explicit
+#print axioms Berw.log_inv_le_tiltRoot_of_prob
+#print axioms Berw.B_block_telescope
+#print axioms Berw.sum_geom_succ_le
+#print axioms Berw.B_block_bound
+#print axioms Berw.BtailConst_pos
+#print axioms Berw.B_infty_sub_le_explicit
+#print axioms Berw.one_sub_Phi_factor_error_identity
+#print axioms Berw.one_sub_Phi_limit_factor_error
+#print axioms Berw.abs_exp_neg_taylor_residual_le
+#print axioms Berw.abs_integral_exp_neg_sub_exp_neg_integral_le_variance_div_two
+#print axioms Berw.selectedThresholdQ_nonneg
+#print axioms Berw.integral_weighted_expNeg_firstSelectedThreshold_at
+#print axioms Berw.variance_weighted_expNeg_firstSelectedThreshold_le_at
+#print axioms Berw.abs_integral_exp_neg_selectedThresholdQ_sub_exp_mean_le
+#print axioms Berw.abs_integral_exp_neg_normalizedSelectedThresholdQ_sub_exp_mean_le
+#print axioms Berw.abs_integral_exp_neg_normalizedSelectedThresholdQ_le_inv_scale
+#print axioms Berw.tendsto_normalizedSelectedThresholdQ_error_bound
+#print axioms Berw.integral_initialProfileMeasure
+#print axioms Berw.integral_normalizedSelectedThresholdQ_eq_initialProfile
+#print axioms Berw.tendsto_integral_laplaceInner
+#print axioms Berw.tendsto_scaled_integral_laplaceInner
+#print axioms Berw.tendsto_integral_exp_neg_selectedThresholdQ
+#print axioms Berw.integral_labelThinning_pgf
+#print axioms Berw.integral_labelThinning_window_pgf
+#print axioms Berw.integral_exp_neg_thinnedWeight
+#print axioms Berw.integral_thinnedWeight
+#print axioms Berw.variance_thinnedWeight
+#print axioms Berw.integral_twoChoiceWeight
+#print axioms Berw.variance_twoChoiceWeight
+#print axioms Berw.integral_exp_neg_twoChoiceWeight
+#print axioms Berw.integral_theoremBExponent
+#print axioms Berw.variance_theoremBExponent
+#print axioms Berw.variance_theoremBExponent_le_sq_weight_sum
+#print axioms Berw.sum_sq_le_sum_of_weights_mem_Icc
+#print axioms Berw.variance_theoremBExponent_le_weight_sum
+#print axioms Berw.integral_exp_neg_theoremBExponent
+#print axioms Berw.integral_test_cdf_sub_le_truncated
+#print axioms Berw.isTightMeasureSet_range_map_of_tendstoInDistribution
+#print axioms Berw.tendsto_integral_comp_of_tendstoInDistribution
+#print axioms Berw.exists_forall_real_tail_le_of_isTightMeasureSet
+#print axioms Berw.exists_forall_real_tail_le_of_tendstoInDistribution
+#print axioms Berw.tendsto_mixed_cdf_tests
+#print axioms Berw.tendsto_randomWindow_gumbel_cdf_tests
+#print axioms Berw.integral_mul_condExp_of_aestronglyMeasurable
+#print axioms Berw.weight_ge_mul
+#print axioms Berw.lifetime_le_mul_weight
+#print axioms Berw.sum_D_range_le_lifetime
+#print axioms Berw.window_mean_partial_sum_le
+#print axioms Berw.geom_sum_Ico_le_of_one_lt
+#print axioms Berw.geom_sum_Ico_le_mul
+#print axioms Berw.integral_sq_early_of_activity_bound
+#print axioms Berw.early_sum_integral_sq_le
+#print axioms Berw.pow_two_mul_inv_pow_two
+#print axioms Berw.pow_one_mul_inv_pow_two
+#print axioms Berw.integral_sq_late_of_activity_bound
+#print axioms Berw.late_sum_integral_sq_le
+#print axioms Berw.early_sum_integral_sq_le_of_D
+#print axioms Berw.r8_sum_integral_sq_le
+#print axioms Berw.r8_sum_occupancy_sq_le_of_D
+#print axioms Berw.inv_exp_neg_div
+#print axioms Berw.exp_tilt_early_factor
+#print axioms Berw.exp_tilt_gap
+#print axioms Berw.exp_neg_div_le_one

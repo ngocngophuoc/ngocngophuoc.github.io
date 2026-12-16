@@ -40,3 +40,11 @@ Chưa phát hiện lỗi toán học được xác nhận trong các bước đ�
 - m7 (`smxpyr32y`) chứng minh đầy đủ ba thành phần của `eq:approx` theo exact constants. Coordinator đọc toàn bộ mã, fresh-build 8 main audits và tái tính 153 inequalities với mpmath. R7 toàn phần vẫn chưa xong; matrix-power/mixing và Dupper/Dsharp vẫn OPEN. Câu R27 về lower bound `λ_m` và `1−r` được tách riêng, chưa formal hóa.
 - m1 (`smxpyr32y`) chứng minh infinite-horizon R17 moment package. Coordinator đã kiểm tra L² construction, a.e. subsequence identification và dấu `R_n−R0`; hai tiền đề còn OPEN là exact filtered trajectory và summable expected activity từ R6. Đây không phải full Theorem A hay profile limit.
 - Integration sửa một prefix import thành `Berw.InfiniteActivity`. Clean whole-project audit gồm **178 records/177 tên riêng biệt** exit 0; reproduction ba nhóm exit 0.
+
+## Tích hợp tám gói tiếp theo của phase 2
+
+- Trajectory truth (m3): chứng minh actual first identity, common-time PGF comparison và raw second-moment bằng common affine denominator, không cắt bậc Phi. Chưa toàn bộ multivariate R5 hay global activity budget.
+- Residual mixing (m4): xác minh kernel powers, minorization, ℓ¹ contraction, amplitude từ tilt root và extra-block rate C/m exp(-c·n/m). Một lỗi gọi `bash check.sh` qua PATH và một foreground timeout khi review đã được khắc phục; rerun thành công với 17 core axiom records.
+- Dupper (m5): full two-sided estimate, B tail và denominator substitution; README của agent cũng xác nhận chưa có sharp relative D_n(j), nên R7 chưa xong.
+- Theorem C profile (m6), random-window (m8), R8 activity (m2): đều đã qua clean build, giữ nguyên giới hạn là chưa R10/PPP/highest point, chưa CDF thật, chưa actual `U` và late R6/R7 instantiation.
+- Integration repaired standalone imports, duplicate `D_nonneg` (đổi thành `D_nonneg_of_mono`) và `lambda_le_two_div_of_root` (tách thành `lambda_le_two_div_of_root_simple`). Clean whole-project audit hiện có **279 records / 278 distinct names** exit 0.

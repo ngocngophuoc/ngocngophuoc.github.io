@@ -5,7 +5,7 @@
 ## Điều hướng
 
 - **Báo cáo và phạm vi:** [`REPORT.md`](REPORT.md)
-- **Danh mục 26 kết quả:** [`claims.md`](claims.md)
+- **Danh mục 27 kết quả:** [`claims.md`](claims.md)
 - **Audit vấn đề:** [`issues.md`](issues.md)
 - **Nguồn TeX nguyên byte:** [`source/BERW_absorption.tex`](source/BERW_absorption.tex)
 - **Entrypoint Lean:** [`lean/Berw.lean`](lean/Berw.lean)
@@ -24,7 +24,7 @@ cd ../repro
 ./check.sh
 ```
 
-Exit code `0` của `check.sh` đồng nghĩa: clean rebuild thành công, audit `#print axioms` chạy được cho 178 axiom records (177 tên riêng biệt), và không có `sorry`/`admit`/`native_decide`/tiên đề riêng trong Lean source. Trong giai đoạn campaign, lệnh này xếp hàng qua `flock` dùng chung để tránh quá tải 4 CPU.
+Exit code `0` của `check.sh` đồng nghĩa: clean rebuild thành công, audit `#print axioms` chạy được cho 279 axiom records (278 tên riêng biệt), và không có `sorry`/`admit`/`native_decide`/tiên đề riêng trong Lean source. Trong giai đoạn campaign, lệnh này xếp hàng qua `flock` dùng chung để tránh quá tải 4 CPU.
 
 ## Các module Lean
 
@@ -47,10 +47,16 @@ Exit code `0` của `check.sh` đồng nghĩa: clean rebuild thành công, audit
 | `Berw/Activity.lean`; `Berw/Variance.lean`; `Berw/Tails.lean` | R17/R18: finite activity, martingale variance, scalar tail tools; stopping và uniform tail chưa xong |
 | `Berw/Approximations.lean` | R26: explicit quantitative `eq:approx` cho actual discrete root |
 | `Berw/InfiniteActivity.lean`; `Berw/ActivityLimit.lean` | Infinite-horizon martingale và moment activity; cần filtered trajectory và `hAsum` thực tế |
+| `Berw/ObservationPGF.lean`; `Berw/PGFMoments.lean`; `Berw/TrajectoryMean.lean`; `Berw/TrajectorySecondMoment.lean` | Actual-trajectory common-time R5 và subcritical second-moment bound |
+| `Berw/ResidualStep2Complete.lean` | Full residual renewal mixing Step 2, m-step minorization và TV contraction |
+| `Berw/Dupper.lean`; `Berw/RenewalTail.lean`; `Berw/PhiDenominator.lean` | Full `eq:Dupper`, `B` tail và denominator substitution |
+| `Berw/TheoremCLaplace.lean` | Taylor `1/2`, selected thresholds và initial-profile convergence |
+| `Berw/RandomWindow.lean`; `Berw/RandomWindowMixing.lean` | Conditional thinning, exponent mean/variance, CDF mixing và tight tails |
+| `Berw/R8Activity.lean` | Weighted mean budget và early/late activity-second-moment bridge |
 | `Berw/Audit.lean` | `#print axioms` cho mọi kết quả được report |
 
 ## Giới hạn quan trọng
 
-Ba định lý chính A/B/C và phần lớn lập luận xác suất **chưa** được formal hóa. Lemma 3.1–3.2 mới được chứng minh ở phần nội dung đại số nêu chi tiết trong báo cáo; R22 và R25 là hai tiền đề đã hoàn tất; R23 mới có các tiền đề giải tích, cửa sổ mới có một-step probability kernel, Theorem C mới có Step 1 (random thresholds). Tám gói tiền đề của swarm `smxpx7b5w` đã được tích hợp; còn thiếu mixing/renewal asymptotics, concrete-history instantiation, PPP/vague convergence và stopped moment estimates. Một swarm Ultramath đang khảo sát các phần xác suất/renewal/point-process còn lại. Không được diễn giải build thành công là xác minh toàn bộ bản thảo.
+Ba định lý chính A/B/C và phần lớn lập luận xác suất **chưa** được formal hóa. Lemma 3.1–3.2 mới được chứng minh ở phần nội dung đại số nêu chi tiết trong báo cáo; R22 và R25 là hai tiền đề đã hoàn tất; R23 mới có các tiền đề giải tích, cửa sổ mới có một-step probability kernel, Theorem C mới có Step 1 (random thresholds). Các gói của hai swarm `smxpx7b5w` và `smxpyr32y` đã được tích hợp; còn thiếu mixing/renewal asymptotics, concrete-history instantiation, PPP/vague convergence và stopped moment estimates. Một swarm Ultramath đang khảo sát các phần xác suất/renewal/point-process còn lại. Không được diễn giải build thành công là xác minh toàn bộ bản thảo.
 
 Phiên bản cũ đã được push lên `ngocngophuoc/ngocngophuoc.github.io`, nhánh `main`, commit hợp nhất `a3da637ccabe657af440df671eac3251ecf7949e`. Các bổ sung sau phải chờ integration và audit mới được push.
