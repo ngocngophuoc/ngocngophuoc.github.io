@@ -39,3 +39,8 @@ Added and independently reviewed `ObservationPGF`/`TrajectorySecondMoment`, `Res
 Standalone imports were prefixed, the trajectory auxiliary `D_nonneg` was renamed `D_nonneg_of_mono`, and the minor root-bound helper in `Dupper` was renamed `lambda_le_two_div_of_root_simple` to avoid collisions with `Approximations`. The root DAG, including the standalone residual Step 2 bundle, was then rebuilt successfully.
 
 Current measured audit: **279 records / 278 distinct declarations**. The eight phase-2 submissions are integrated, but A/B/C remain open. In particular, full `Dsharp`, multivariate R5 and R8–R10, PPP/vague/highest-point argument, exact filtered trajectory/profile convergence and Theorem A assembly have not been proved.
+
+
+## Phase 3: actual global absorption
+
+`GlobalAbsorption.lean` integrates `smxq0kvjc/m4` and gives the actual proof of R9 on the finite BERW `trajectory`, including the exact early-time `j≤n` treatment, without assuming R10. The integrated total is 289 axiom records over 288 names, after a clean whole-DAG rebuild. Dsharp and the principal theorems remain open.

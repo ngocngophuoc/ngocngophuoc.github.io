@@ -50,6 +50,7 @@ modules=(
   Berw/Lambda
   Berw/Approximations
   Berw/Dupper
+  Berw/GlobalAbsorption
   Berw/RenewalTail
   Berw/PhiDenominator
   Berw/R8Activity

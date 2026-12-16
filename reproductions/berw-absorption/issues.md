@@ -48,3 +48,7 @@ Chưa phát hiện lỗi toán học được xác nhận trong các bước đ�
 - Dupper (m5): full two-sided estimate, B tail và denominator substitution; README của agent cũng xác nhận chưa có sharp relative D_n(j), nên R7 chưa xong.
 - Theorem C profile (m6), random-window (m8), R8 activity (m2): đều đã qua clean build, giữ nguyên giới hạn là chưa R10/PPP/highest point, chưa CDF thật, chưa actual `U` và late R6/R7 instantiation.
 - Integration repaired standalone imports, duplicate `D_nonneg` (đổi thành `D_nonneg_of_mono`) và `lambda_le_two_div_of_root` (tách thành `lambda_le_two_div_of_root_simple`). Clean whole-project audit hiện có **279 records / 278 distinct names** exit 0.
+
+## Phase 3: R9 hoàn tất
+
+m4 (`smxq0kvjc`) chứng minh R9 trên actual trajectory: early time được tách theo `n<j`, remaining-family empty factor được bound rồi transfer qua actual comparison; survival dùng trajectory mean và Markov bound. Coordinator independently rebuilt 10 records, đều chỉ standard axioms. R10, Dsharp, PPP và A/B/C không được gộp vào kết quả này. Integrated audit đạt 289 records/288 distinct names.

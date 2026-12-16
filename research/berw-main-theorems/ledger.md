@@ -53,3 +53,7 @@
 49. CHECK #48 [model]: PASS kiểm tra ẩn constants, hU scope thực, time bounds và inverse-powered cancellations; partial R8 chứ không phải full proposition — notes.md#20
 50. CHECK #48 [lean]: PASS fresh dependency rebuild và 19 audits của activity-second moment; integrated 279 axiom records đã đạt — notes.md#20
 - checkpoint after #50: progress
+51. PROVED: R9 complete: absorption and survival probabilities on actual BERW trajectory with correct n/j split and p-only constants — ultramath:smxq0kvjc/m4
+52. CHECK #51 [model]: PASS kiểm tra no hidden independence/approximation, exact Phi at zero, Dlower j≤n và trajectory mean/Markov bound — notes.md#22
+53. CHECK #51 [lean]: PASS fresh GlobalAbsorption build và 10 axiom records chỉ standard axioms; root audit 289/288 khớp — notes.md#22
+- checkpoint after #53: progress

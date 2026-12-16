@@ -22,6 +22,7 @@ import Berw.TheoremCLaplace
 import Berw.RandomWindowMixing
 import Berw.R8Activity
 import Berw.PhiDenominator
+import Berw.GlobalAbsorption
 import Berw.External
 
 #print axioms Berw.B_zero
@@ -310,3 +311,14 @@ import Berw.External
 #print axioms Berw.exp_tilt_early_factor
 #print axioms Berw.exp_tilt_gap
 #print axioms Berw.exp_neg_div_le_one
+
+#print axioms Berw.Dlower_of_lifetime_le_time
+#print axioms Berw.Phi_zero_le_exp_R9
+#print axioms Berw.remainingProduct_zero_le_exp_R9
+#print axioms Berw.integral_zero_pow_occupancy
+#print axioms Berw.survival_real_le_integral_occupancy
+#print axioms Berw.remainingMean_le_R9
+#print axioms Berw.R9_absorption_bound_of_birthParam
+#print axioms Berw.R9_survival_bound_of_birthParam
+#print axioms Berw.R9_absorption_bound
+#print axioms Berw.R9_survival_bound
