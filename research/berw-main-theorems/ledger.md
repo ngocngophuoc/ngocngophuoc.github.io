@@ -112,3 +112,7 @@
 100. CHECK #99 [self]: PASS sum split, exact moment transfer, final R5 comparison và replacement δ=-log p; source three terms/quantifiers giữ nguyên — notes.md#36
 101. CHECK #99 [lean]: PASS focused compile sau correction rồi full clean DAG 454/453 standard-only, forbidden scan pass — notes.md#36
 - checkpoint after #101: progress
+102. PROVED: R10 observation-time and uniform independent-product half: exact eq:rtime, sharp-D/product exponential và finite cutoffs; dependent expectation OPEN — ultramath:smxq2qz95/m1
+103. CHECK #102 [model]: PASS root sign/floor identities, time power decay, product log/quadratic estimates, V-bounded defect sum và uniform cutoff được soát — notes.md#37
+104. CHECK #102 [lean]: PASS independent aggregate build và 14 standard-only audits; integrated root 468/467, forbidden scan pass — notes.md#37
+- checkpoint after #104: progress

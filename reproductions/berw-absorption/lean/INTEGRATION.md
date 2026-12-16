@@ -105,3 +105,10 @@ The following accepted packages were independently reviewed and rebuilt before i
 Finally, the coordinator's `R8Complete.lean` splits the total activity sum into early and late blocks, applies both proved estimates with `δ=-log p`, and inserts the result into the actual multivariate comparison. `actual_R8_dependence_cost` therefore closes **R8** with arbitrary distinct deadlines and p-only constants, not merely the early/late bridge.
 
 The final clean DAG has **454 records / 453 distinct declarations**, all using only `propext`, `Classical.choice`, and `Quot.sound`; the forbidden scan passes. R10/Theorem B and the main A/C assemblies remain open.
+
+
+## Phase 4: uniform R10 independent-product half
+
+Accepted and integrated `smxq2qz95/m1/R10Submission.lean` after reviewing the finite-root/floor estimates, sharp-D substitution, finite-product logarithmic bounds and common finite cutoff. The 14 central audits are standard-only. `exists_uniform_prod_Phi_observationTime_error` constructs the continuous root for fixed `p,R,M` and the finite root for every `m≥2`, and proves the exact independent-product exponential with explicit `a^{-c}+log(a)/m` errors.
+
+This does not yet identify the actual dependent trajectory expectation; completed R8 is the intended replacement input. Phase 4 ended with eight accepted component submissions, not a proof of A/B/C. Final clean root audit: **468 records / 467 distinct names**.

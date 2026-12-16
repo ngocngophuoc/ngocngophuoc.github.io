@@ -2,7 +2,7 @@
 
 ## Completed source result IDs
 
-The clean root DAG has **454 axiom records over 453 distinct declarations**, all standard-only. R5, R7, **R8**, R9, R13–R15, R21–R23 and R25–R27 are complete. In particular:
+The clean root DAG has **468 axiom records over 467 distinct declarations**, all standard-only. R10 now has its uniform observation-time/sharp-D/independent-product half; the dependent expectation replacement remains open. R5, R7, **R8**, R9, R13–R15, R21–R23 and R25–R27 are complete. In particular:
 
 - Full multivariate R5 on actual distinct-time observations.
 - Full sharp R7/Dsharp and R27 finite-root decay estimates.
@@ -19,7 +19,7 @@ The clean root DAG has **454 axiom records over 453 distinct declarations**, all
 
 ## Next exact targets
 
-1. Use completed R8 and Dsharp for R10: prove `eq:rtime`/`eq:product` with uniform rounding and parameter ranges, then deterministic Theorem B.
+1. Combine the proved uniform independent-product R10 estimate with completed actual R8 to finish R10, then deterministic Theorem B.
 2. Feed R10 into actual selected-threshold averaging, then prove Theorem C stochastic count tightness, continuous/staircase approximation, vague PPP convergence and highest-point/last-label law.
 3. Construct the common full-history/switched-window model, finish R18 and derive R17's normalized activity probability limit.
 4. Prove R16's conditional Cox/joint law and assemble Theorem A from R11/R17/R18/R19/R23, with all actual-process premises discharged.

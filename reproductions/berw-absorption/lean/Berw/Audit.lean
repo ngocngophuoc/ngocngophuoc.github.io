@@ -25,6 +25,7 @@ import Berw.ActualActivity
 import Berw.PhiDenominator
 import Berw.GlobalAbsorption
 import Berw.Dsharp
+import Berw.R10Submission
 import Berw.R27
 import Berw.MultivariateObservation
 import Berw.TheoremACumulants
@@ -519,3 +520,18 @@ import Berw.External
 
 #print axioms Berw.actual_R8_activity_sum
 #print axioms Berw.actual_R8_dependence_cost
+
+#print axioms Berw.R10.observationTime_pow_eq
+#print axioms Berw.R10.exponentError_le_root_bound
+#print axioms Berw.R10.two_mul_le_observationTime
+#print axioms Berw.R10.exists_observationTime_relative_error_log
+#print axioms Berw.R10.Dsharp_exp_at_observationTime_le
+#print axioms Berw.R10.one_sub_Phi_observationTime_Dsharp
+#print axioms Berw.R10.one_sub_Phi_observationTime_error
+#print axioms Berw.R10.abs_prod_one_sub_exp_neg_sum_le
+#print axioms Berw.R10.abs_prod_one_sub_relative_exp_neg_sum_le
+#print axioms Berw.R10.observationMainDefect_le_const_div
+#print axioms Berw.R10.sum_observationMainDefect_le
+#print axioms Berw.R10.prod_Phi_observationTime_error
+#print axioms Berw.R10.exists_uniform_observation_cutoffs
+#print axioms Berw.R10.exists_uniform_prod_Phi_observationTime_error

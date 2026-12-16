@@ -2,7 +2,7 @@
 
 **Nguồn:** tệp TeX người dùng cung cấp, SHA-256 `67795ce69f1f764b5e47f6ccbee19747ab291d4bbdc9c216bf0ca35efd5ba0ef`, nhận ngày 2026-12-16. Tác giả để trống trong tệp; không có số phiên bản.
 
-> **Trạng thái:** ít nhất **27** kết quả trọng yếu được lập danh mục (inventory một phần); **20** được hình thức hóa toàn bộ hoặc một phần; **13** được chứng minh đúng như khẳng định đã chọn trong bản thảo (**0** từ giả định ngoài, **12** theo chứng minh của bản thảo); **0** bị bác bỏ; **7** chỉ được chứng minh ở dạng thu hẹp/tiền đề; **0** được hình thức hóa nhưng bỏ dở bằng `sorry`. Issues: **0 fatal, 0 major, 0 minor confirmed, 0 suspected**. Reproduction: **3/3** nhóm kiểm tra đạt. **Các định lý chính A, B, C chưa được chứng minh trong Lean.**
+> **Trạng thái:** ít nhất **27** kết quả trọng yếu được lập danh mục (inventory một phần); **21** được hình thức hóa toàn bộ hoặc một phần; **13** được chứng minh đúng như khẳng định đã chọn trong bản thảo (**0** từ giả định ngoài, **12** theo chứng minh của bản thảo); **0** bị bác bỏ; **8** chỉ được chứng minh ở dạng thu hẹp/tiền đề; **0** được hình thức hóa nhưng bỏ dở bằng `sorry`. Issues: **0 fatal, 0 major, 0 minor confirmed, 0 suspected**. Reproduction: **3/3** nhóm kiểm tra đạt. **Các định lý chính A, B, C chưa được chứng minh trong Lean.**
 
 ## 1. Bản thảo và phạm vi
 
@@ -56,7 +56,7 @@ Giá trị `C_p` trên là kết quả tính lại độc lập, không phải m
 | R7 | Lemma 4.1 | `D_sub_sharp_main_abs_le`, `one_sub_Phi_Dsharp`, `exists_one_sub_Phi_Dsharp`, `one_sub_Phi_limit_sharp_factor_error`; `Dupper_explicit`; residual Step 2 và `eq:approx` | **Exact:** sharp relative `D_n(j)` và `eq:Dsharp` với p-only constants, literal `1+e`, `(1-z)^2` retained; roots được xây trong packaged theorem | **Proved**; phase-3/m7, coordinator review + clean DAG 10 audits | Follows Steps 1–3; rate `p²/8` từ `n-ℓ≥n/2`, zero main term xử lý riêng |
 | R8 | Proposition 4.2 | `R8Complete.lean`: `actual_R8_activity_sum`, `actual_R8_dependence_cost`; `EarlyActivity.lean`: `actual_early_sum_observationActivity_sq`; `R8ActualLateMain.lean`: `actual_late_sum_observationActivity_sq` | **Exact:** actual distinct-time independent-product comparison với full early+late quadratic activity bound và p-only constants, arbitrary deadlines/arguments | **Proved**; phase-4/m3/m6 và coordinator assembly, clean DAG 2 central + supporting audits | Follows Prop 4.2; `δ=-log p` từ root bound, exact trajectory/canonical moment transfers |
 | R9 | `eq:global` | `R9_absorption_bound`, `R9_survival_bound`, `Dlower_of_lifetime_le_time`, `Phi_zero_le_exp_R9`, `remainingMean_le_R9` | **Exact:** actual trajectory, `P_η(T≤n)≤e^{-R9LowerConst p·Vr^n}` và `P_η(T>n)≤DupperUpperConst p·Vr^n`, đúng điều kiện thời gian | **Proved**; phase-3/m4, coordinator fresh-build 10 audits | Follows the actual comparison/early-lifetime proof |
-| R10 | Proposition 4.3 | — | Not formalized | Not proved | n/a |
+| R10 | Proposition 4.3 | `R10Submission.lean`: `observationTime_pow_eq`, `exists_observationTime_relative_error_log`, `one_sub_Phi_observationTime_error`, `prod_Phi_observationTime_error`, `exists_uniform_prod_Phi_observationTime_error` | **Partial:** observation-time/rounding, sharp-D substitution và uniform independent-product exponential với `a^{-c}+log(a)/m` đã chứng minh; actual dependent trajectory expectation replacement bằng R8 và final Proposition 4.3 assembly còn OPEN | **Proved independent-family half**; phase-4/m1, 14 audits | Follows `eq:rtime` và deterministic finite-product part; chưa full R10/Theorem B |
 | R11 | Theorem C | `berwPathMeasure_selectedThreshold_laplace`, `selectedObservationProduct_eq_indicator`, `berwPathMeasure_selectedObservationProduct_comparison` (`TheoremCStep1`); canonical paths/unique last label (`TheoremCProcess`); `TheoremCStep2` count/approximation bounds | **Partial:** actual selected-threshold Laplace identity, `+∞`/no-selection, joint extinction, deterministic Step-2 geometry/counts và unique-last-label đã chứng minh; chưa R10 approximation/averaging, staircase assembly, stochastic tightness, PPP/vague/highest-point joint law | **Proved actual finite-time and deterministic components**; phase-3/m2 + phase-4/m7/m8 | Follows Step 1 và deterministic parts of Steps 2–3; stochastic limits vẫn OPEN |
 | R12 | Corollary 2.1 | `RandomWindow.lean`: exact conditional thinning/exponent mean/variance; `RandomWindowMixing.lean`: cutoff error, weak convergence→tail bounds, `tendsto_randomWindow_gumbel_cdf_tests`, conditional-expectation pullout | **Partial:** actual finite thinning và bounded-test/CDF mixing đã xong; vẫn cần actual absorption CDF/hcdf và law-topology packaging | **Proved mixing components**; `smxpyr32y/m8`, coordinator rebuild 22 audits | Follows random-V argument; full Corollary chưa xong |
 | R13 | Gamma recurrence | `initialH_succ`, `initialH_zero_order`, `initialH_one_order` | **Exact**, với `k≥1`, `t>−1` | **Proved** | Follows the paper |
@@ -75,7 +75,7 @@ Giá trị `C_p` trên là kết quả tính lại độc lập, không phải m
 | R26 | `eq:approx` | `finite_tilt_gap`, `finite_tilt_gap_const`, `discreteTiltMean_eq_approx`, `cumulativeTilt_relative_eq_approx`, `cumulativeTilt_relative_ratio_eq_approx`, `exists_discrete_root_all_eq_approx` | **Exact** dưới dạng uniform explicit inequalities cho `m≥2`, nghiệm thật của `tiltSum(p/m)` | **Proved**; Ultramath `smxpyr32y/m7`, coordinator clean-build 8 main audits và recompute 153 cases | Follows the integral/convexity argument of the paper |
 | R27 | Câu sau `eq:approx` về `λ_m≥log(1/p)` và `1−r` | `one_sub_exp_neg_tiltRoot_div_bounds`, `exists_R27_tiltDecay_bounds`, `R27LowerConst_pos`, `R27UpperConst_pos` | **Exact:** `−log p≤λ_m` và `(-log p)e^{-2/p}/m ≤1−r≤(2/p)/m` cho actual root, với explicit p-only constants | **Proved**; coordinator, focused compile + clean DAG 4 audits | Follows the paper; chỉ dùng `1+x≤e^x` và root bounds |
 
-Tổng cộng **454 axiom records** (453 tên riêng biệt) được liệt kê trong audit; con số này gồm các helper lemmas và không tương ứng với số kết quả của bản thảo. Các gói accepted từ ba swarm đã được tích hợp và clean-rebuild trong cùng DAG. Đây là các kết quả và tiền đề có kiểm chứng, không phải lời giải của toàn bộ A/B/C.
+Tổng cộng **468 axiom records** (467 tên riêng biệt) được liệt kê trong audit; con số này gồm các helper lemmas và không tương ứng với số kết quả của bản thảo. Các gói accepted từ các swarm đã được tích hợp và clean-rebuild trong cùng DAG. Đây là các kết quả và tiền đề có kiểm chứng, không phải lời giải của toàn bộ A/B/C.
 
 ## 6. External assumptions
 
@@ -83,7 +83,7 @@ Tổng cộng **454 axiom records** (453 tên riêng biệt) được liệt kê
 
 | External axioms in Lean | Dùng bởi | Kết quả `#print axioms` |
 |---|---|---|
-| 0 | Không có | Chỉ `propext`, `Classical.choice`, `Quot.sound` cho cả 454 axiom records được audit |
+| 0 | Không có | Chỉ `propext`, `Classical.choice`, `Quot.sound` cho cả 468 axiom records được audit |
 
 ## 7. Commands và versions
 
@@ -98,7 +98,7 @@ Script xóa và tạo lại chỉ `lean/.build`, compile từng module theo th�
 
 ## 8. Chưa làm
 
-- Chưa formal hóa đủ R1–R3, R6 (global budget/product), R10, R12, R16–R20, R24. **Không có A/B/C nào được tuyên bố đã chứng minh toàn phần**. R5 và R7 đã đóng; còn global activity/product estimates, actual R18, full-history R23, Cox/PPP/vague convergence và moment assembly.
+- Chưa formal hóa đủ R1–R3, R6 (global budget/product), R10 (dependent completion), R12, R16–R20, R24. **Không có A/B/C nào được tuyên bố đã chứng minh toàn phần**. R5 và R7 đã đóng; còn global activity/product estimates, actual R18, full-history R23, Cox/PPP/vague convergence và moment assembly.
 - Chưa xác nhận E1–E6 với ấn bản gốc vì các kết quả Lean hiện tại không dùng chúng; không có phát biểu nào về tính đúng đắn của các citation này.
 - Chưa chạy bất kỳ code nào của tác giả; chỉ chạy code mới viết trong `repro/`.
 - Các submissions được viết bởi thành viên Ultramath (`moonshotai/kimi-k3.1-pro`); coordinator đọc source, đối chiếu bản thảo, clean-rebuild riêng và kiểm tra axiom outputs trước khi chấp nhận. Bảy gói phase-3 đã accepted gồm actual global absorption, filtered activity, full R7, full R5, Gamma cumulants, actual canonical paths và analytic R19. Không có reviewer người độc lập.

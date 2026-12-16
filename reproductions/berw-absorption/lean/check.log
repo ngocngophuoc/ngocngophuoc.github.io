@@ -372,6 +372,7 @@ Hint: The binding can be removed (if unused) or named `_` (if used implicitly). 
   [apply] _hp1
 
 Note: This linter can be disabled with `set_option linter.unusedVariables false`
+BUILD Berw/R10Submission
 BUILD Berw/R27
 Berw/R27.lean:32:18: warning: Variable name `hp1` is not explicitly referenced.
 
@@ -1309,6 +1310,20 @@ BUILD Berw/Audit
 'Berw.actual_early_sum_observationActivity_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Berw.actual_R8_activity_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Berw.actual_R8_dependence_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.R10.observationTime_pow_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.R10.exponentError_le_root_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.R10.two_mul_le_observationTime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.R10.exists_observationTime_relative_error_log' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.R10.Dsharp_exp_at_observationTime_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.R10.one_sub_Phi_observationTime_Dsharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.R10.one_sub_Phi_observationTime_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.R10.abs_prod_one_sub_exp_neg_sum_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.R10.abs_prod_one_sub_relative_exp_neg_sum_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.R10.observationMainDefect_le_const_div' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.R10.sum_observationMainDefect_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.R10.prod_Phi_observationTime_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.R10.exists_uniform_observation_cutoffs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.R10.exists_uniform_prod_Phi_observationTime_error' depends on axioms: [propext, Classical.choice, Quot.sound]
 BUILD Berw
 AUDIT Berw/Audit.lean
 'Berw.B_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
@@ -1779,6 +1794,20 @@ AUDIT Berw/Audit.lean
 'Berw.actual_early_sum_observationActivity_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Berw.actual_R8_activity_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Berw.actual_R8_dependence_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.R10.observationTime_pow_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.R10.exponentError_le_root_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.R10.two_mul_le_observationTime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.R10.exists_observationTime_relative_error_log' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.R10.Dsharp_exp_at_observationTime_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.R10.one_sub_Phi_observationTime_Dsharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.R10.one_sub_Phi_observationTime_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.R10.abs_prod_one_sub_exp_neg_sum_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.R10.abs_prod_one_sub_relative_exp_neg_sum_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.R10.observationMainDefect_le_const_div' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.R10.sum_observationMainDefect_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.R10.prod_Phi_observationTime_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.R10.exists_uniform_observation_cutoffs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.R10.exists_uniform_prod_Phi_observationTime_error' depends on axioms: [propext, Classical.choice, Quot.sound]
 FORBIDDEN-TOKEN SCAN
 PASS: no sorry/admit/native_decide/axiom tokens in Lean sources
 PASS: clean build and axiom audit completed
