@@ -1,29 +1,27 @@
-# Phase 3 — assembly targets after both complete swarms
+# BERW main-theorem campaign — current verified state
 
-## Verified foundation in the current root DAG
+## Completed source result IDs
 
-- Full multivariate R5 on the actual joint distinct-time trajectory (`MultivariateObservation`), plus canonical-path identification and joint extinction (`TheoremCProcess`, `TheoremCObservations`).
-- Full residual Step 2 and sharp R7: `D_sub_sharp_main_abs_le`, `one_sub_Phi_Dsharp`, with explicit p-only constants and retained `(1-z)^2` (`Dsharp`).
-- Full `eq:approx`, `eq:Dupper`, B tail and denominator substitution; actual global R9.
-- Actual filtered BERW activity moments (`ActualActivity`) and Gamma-cumulant computation (`TheoremACumulants`).
-- Theorem C Taylor/profile block, random-window CDF/tightness mixing, actual marked Dirac configuration and deterministic unique-last-label identity.
-- Analytic R19 tail-to-MGF/UI implication from precisely the eventual R18 tail (`R19TailMoments`).
-- Weighted activity budget plus early/late `sum E U_s²` mechanics.
+The clean root DAG has **454 axiom records over 453 distinct declarations**, all standard-only. R5, R7, **R8**, R9, R13–R15, R21–R23 and R25–R27 are complete. In particular:
 
-The clean combined build has 404 axiom records over 403 distinct declarations, all standard-only. The actual full-history MGF series and genuine all-real exponential integrability are now proved. Deterministic Theorem C Step-2 compactness, marked-count and approximation bounds are now proved; stochastic convergence is still open. R27 is complete, and the actual full-history normalized limit, positivity, real-order UI/moments and interval profile masses are now proved. This does not close A/B/C.
+- Full multivariate R5 on actual distinct-time observations.
+- Full sharp R7/Dsharp and R27 finite-root decay estimates.
+- Full R8: `actual_R8_activity_sum` and `actual_R8_dependence_cost`, with actual early/late activity and p-only constants (`EarlyActivity`, `R8ActualLate*`, `R8Complete`).
+- Full R23: actual full-memory process, positive normalized ML limit, real-order UI/moments, all-real MGF series and genuine `FiniteMeasure` empirical weak convergence (`FullHistory`–`FullEmpirical`, `FullMGF`).
+- Actual global R9 absorption/survival bounds and deterministic filtered activity moments.
 
-## Must not be relabelled as complete
+## Proved components that must not be overstated
 
-- `eq:cost`/R8 and `eq:product`/R10 on the actual joint trajectory, then deterministic Theorem B.
-- Theorem C selected-threshold-to-product assembly and limiting Steps 2–3: actual PPP/vague convergence, tightness and last-label joint law.
-- R17's final normalized activity/profile probability limit, despite its completed deterministic moment block.
-- R23 empirical finite-measure weak topology, R16, actual R18, unconditional R19, R20 and Theorem A assembly. The actual stochastic normalized limit, real moments and all-real MGF series are proved.
+- Theorem C: actual selected-threshold Laplace/death identities, direct `+∞` handling, canonical paths, deterministic unique last label and Step-2 compactness/count/approximation estimates. There is no R10 approximation/averaging, stochastic count tightness, vague/PPP convergence or limiting highest-point law yet.
+- R18: actual full-history conditional increment transform and uniform negative-moment bound. The common switched-window coupling, `V` lower comparison, R9 event identification and final two-sided `L_m` tail remain open.
+- R19: Gamma cumulants and analytic eventual-tail-to-MGF/UI implication. Actual R18 and final probabilistic assembly remain open.
+- R17: deterministic-window actual moment block; normalized full-history probability limit is separate.
 
 ## Next exact targets
 
-1. Specialize R8 into its actual `U_s` on window histories, instantiate late moments and Proposition 4.2; then prove R10 and deterministic Theorem B with uniform parameter ranges.
-3. Connect the independent-threshold Laplace block to the actual canonical-path extinction events, then prove R10-driven Step 1, vague tightness/PPP convergence and the limiting highest-point law.
-4. Finish R23 empirical weak topology from the proved actual full-history process and profile masses; derive R17's normalized probability limit.
-5. Prove actual R18 from R9/R23, instantiate the analytic R19 package, construct the Cox/conditional limits and assemble Theorem A only after every premise is discharged.
+1. Use completed R8 and Dsharp for R10: prove `eq:rtime`/`eq:product` with uniform rounding and parameter ranges, then deterministic Theorem B.
+2. Feed R10 into actual selected-threshold averaging, then prove Theorem C stochastic count tightness, continuous/staircase approximation, vague PPP convergence and highest-point/last-label law.
+3. Construct the common full-history/switched-window model, finish R18 and derive R17's normalized activity probability limit.
+4. Prove R16's conditional Cox/joint law and assemble Theorem A from R11/R17/R18/R19/R23, with all actual-process premises discharged.
 
-No step may use another step's unproved result as a new axiom. If cutting the scope is necessary for compilation, report exactly what was omitted. A theorem whose type still contains such missing-process hypotheses cannot close ledger goal #1.
+The Siege goal #1 remains OPEN. No completed component above should be relabelled as a completed main Theorem A, B or C.

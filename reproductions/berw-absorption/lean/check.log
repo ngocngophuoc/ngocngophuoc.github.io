@@ -240,6 +240,7 @@ The difference between `let` and `letI` is that `letI` inlines the value.
 But this is not relevant for proofs because of proof irrelevance.
 
 Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+BUILD Berw/TheoremCStep1
 BUILD Berw/RandomWindow
 BUILD Berw/RandomWindowMixing
 BUILD Berw/ResidualStep2Complete
@@ -477,6 +478,49 @@ Berw/R8Activity.lean:539:8: warning: Unused tactic linter: `ring` does nothing
 
 Note: This linter can be disabled with `set_option linter.unusedTactic false`
 BUILD Berw/ActualActivity
+BUILD Berw/R8ActualLate
+Berw/R8ActualLate.lean:20:22: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+Berw/R8ActualLate.lean:40:40: warning: Variable name `hp` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hp
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Berw/R8ActualLate.lean:104:8: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Berw/R8ActualLate.lean:135:10: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Berw/R8ActualLate.lean:104:8: warning: Unused tactic linter: `ring` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Berw/R8ActualLate.lean:135:10: warning: Unused tactic linter: `ring` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Berw/R8ActualLate.lean:216:10: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Berw/R8ActualLate.lean:216:10: warning: Unused tactic linter: `ring` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Berw/R8ActualLate.lean:302:12: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Berw/R8ActualLate.lean:302:12: warning: Unused tactic linter: `ring` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Berw/R8ActualLate.lean:357:10: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Berw/R8ActualLate.lean:357:10: warning: Unused tactic linter: `ring` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+BUILD Berw/EarlyActivity
+BUILD Berw/R8ActualLateMain
+BUILD Berw/R8Complete
 BUILD Berw/Initial
 BUILD Berw/MittagLeffler
 BUILD Berw/GammaRatio
@@ -599,6 +643,54 @@ Hint: The binding can be removed (if unused) or named `_` (if used implicitly). 
   [apply] _hp₁
 
 Note: This linter can be disabled with `set_option linter.unusedVariables false`
+BUILD Berw/FullEmpirical
+Berw/FullEmpirical.lean:32:17: warning: Variable name `hs` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hs
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Berw/FullEmpirical.lean:45:10: warning: This simp argument is unused:
+  Measure.real
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Measure.dirac_apply, h, empiricalWeight, NNReal.coe_mul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Berw/FullEmpirical.lean:45:65: warning: This simp argument is unused:
+  NNReal.coe_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Measure.real, Measure.dirac_apply, h, empiricalWeight]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Berw/FullEmpirical.lean:45:81: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+Berw/FullEmpirical.lean:188:13: warning: This simp argument is unused:
+  Real.one_rpow
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Real.zero_rpow (ne_of_gt hp), sub_zero]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Berw/FullEmpirical.lean:257:4: warning: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+Berw/FullEmpirical.lean:245:44: warning: This simp argument is unused:
+  if_pos rfl
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Set.mem_singleton_iff, hj]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Berw/FullEmpirical.lean:280:43: warning: `Set.mem_diff` has been deprecated: Use `Set.mem_sdiff` instead
+Berw/FullEmpirical.lean:293:15: warning: `Set.mem_diff` has been deprecated: Use `Set.mem_sdiff` instead
+BUILD Berw/R18FullHistory
 BUILD Berw/FullMGF
 Berw/FullMGF.lean:24:2: warning: Try this: 
   letI̵
@@ -1165,6 +1257,58 @@ BUILD Berw/Audit
 'Berw.integrable_exp_fullLimit' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Berw.integral_exp_fullLimit' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Berw.hasSum_fullLimit_mgf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.condExp_exp_neg_stepBit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.condExp_expFuture_succ_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.condExp_expFuture_le_pow_aux' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.condExp_expFuture_le_pow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.condExp_expFuture_le_exp_neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.condExp_fullCount_increment_le_exp_neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.integrable_fullCount_rpow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.integral_exp_fullCount_increment_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.exists_uniform_R18_increment_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.one_sub_Phi_le_D' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.one_sub_Phi_le_shifted_exp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.observationActivity_le_shifted_exp_of_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.observationActivity_le_shifted_exp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.late_sum_integral_sq_le_on' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.actual_late_sum_observationActivity_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.rescaledDeathTime_nat_le_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.rescaledDeathTime_le_coe_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.rescaledDeathTime_le_coe_iff_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.firstSelectedThreshold_survival_withTop_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.jointSelectionSurvival_withTop_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.firstSelectedThreshold_eq_top_or_coe' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.selectedObservationProduct_eq_indicator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.integral_selectedObservationProduct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.integral_markedTailTest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.berwPathMeasure_integral_selectedObservationProduct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.berwPathMeasure_selectedThreshold_laplace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.jointSelectedExtinction_coe' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.berwPathMeasure_jointSelectedExtinction_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.berwPathMeasure_selectedObservationProduct_comparison' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.empiricalMeasure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.empiricalMeasure_real_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.empiricalMeasure_real_Iic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.empiricalMeasure_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.profileLimitMeasure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.profileBaseMeasure_real_Iic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.profileLimitMeasure_real_Iic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.empiricalMeasure_real_singleton_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.tendsto_empiricalMeasure_of_profileMass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.tendsto_empiricalMeasure_of_tendsto_prefixCount' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.ae_tendsto_empiricalMeasure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.newbornWeight_le_mul_D' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.newbornWeight_le_early_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.observationActivity_le_early' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.early_sum_integral_sq_le_restricted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.early_sum_integral_sq_le_of_D_restricted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.trajectory_early_observationActivity_sq_sum_of_birthParam' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Berw.trajectory_early_observationActivity_sq_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.actual_early_sum_observationActivity_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.actual_R8_activity_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.actual_R8_dependence_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
 BUILD Berw
 AUDIT Berw/Audit.lean
 'Berw.B_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
@@ -1583,6 +1727,58 @@ AUDIT Berw/Audit.lean
 'Berw.integrable_exp_fullLimit' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Berw.integral_exp_fullLimit' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Berw.hasSum_fullLimit_mgf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.condExp_exp_neg_stepBit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.condExp_expFuture_succ_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.condExp_expFuture_le_pow_aux' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.condExp_expFuture_le_pow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.condExp_expFuture_le_exp_neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.condExp_fullCount_increment_le_exp_neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.integrable_fullCount_rpow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.integral_exp_fullCount_increment_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.exists_uniform_R18_increment_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.one_sub_Phi_le_D' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.one_sub_Phi_le_shifted_exp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.observationActivity_le_shifted_exp_of_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.observationActivity_le_shifted_exp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.late_sum_integral_sq_le_on' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.actual_late_sum_observationActivity_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.rescaledDeathTime_nat_le_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.rescaledDeathTime_le_coe_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.rescaledDeathTime_le_coe_iff_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.firstSelectedThreshold_survival_withTop_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.jointSelectionSurvival_withTop_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.firstSelectedThreshold_eq_top_or_coe' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.selectedObservationProduct_eq_indicator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.integral_selectedObservationProduct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.integral_markedTailTest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.berwPathMeasure_integral_selectedObservationProduct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.berwPathMeasure_selectedThreshold_laplace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.jointSelectedExtinction_coe' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.berwPathMeasure_jointSelectedExtinction_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.berwPathMeasure_selectedObservationProduct_comparison' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.empiricalMeasure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.empiricalMeasure_real_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.empiricalMeasure_real_Iic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.empiricalMeasure_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.profileLimitMeasure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.profileBaseMeasure_real_Iic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.profileLimitMeasure_real_Iic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.empiricalMeasure_real_singleton_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.tendsto_empiricalMeasure_of_profileMass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.tendsto_empiricalMeasure_of_tendsto_prefixCount' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.ae_tendsto_empiricalMeasure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.newbornWeight_le_mul_D' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.newbornWeight_le_early_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.observationActivity_le_early' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.early_sum_integral_sq_le_restricted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.early_sum_integral_sq_le_of_D_restricted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.trajectory_early_observationActivity_sq_sum_of_birthParam' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Berw.trajectory_early_observationActivity_sq_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.actual_early_sum_observationActivity_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.actual_R8_activity_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.actual_R8_dependence_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
 FORBIDDEN-TOKEN SCAN
 PASS: no sorry/admit/native_decide/axiom tokens in Lean sources
 PASS: clean build and axiom audit completed

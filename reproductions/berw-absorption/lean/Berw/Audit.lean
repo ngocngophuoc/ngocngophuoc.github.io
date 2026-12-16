@@ -30,7 +30,13 @@ import Berw.MultivariateObservation
 import Berw.TheoremACumulants
 import Berw.FullProfile
 import Berw.FullMGF
+import Berw.FullEmpirical
+import Berw.R18FullHistory
+import Berw.R8ActualLateMain
+import Berw.EarlyActivity
+import Berw.R8Complete
 import Berw.TheoremCObservations
+import Berw.TheoremCStep1
 import Berw.TheoremCStep2
 import Berw.R19TailMoments
 import Berw.External
@@ -457,3 +463,59 @@ import Berw.External
 #print axioms Berw.integrable_exp_fullLimit
 #print axioms Berw.integral_exp_fullLimit
 #print axioms Berw.hasSum_fullLimit_mgf
+
+#print axioms Berw.condExp_exp_neg_stepBit
+#print axioms Berw.condExp_expFuture_succ_le
+#print axioms Berw.condExp_expFuture_le_pow_aux
+#print axioms Berw.condExp_expFuture_le_pow
+#print axioms Berw.condExp_expFuture_le_exp_neg
+#print axioms Berw.condExp_fullCount_increment_le_exp_neg
+#print axioms Berw.integrable_fullCount_rpow
+#print axioms Berw.integral_exp_fullCount_increment_le
+#print axioms Berw.exists_uniform_R18_increment_bound
+
+#print axioms Berw.one_sub_Phi_le_D
+#print axioms Berw.one_sub_Phi_le_shifted_exp
+#print axioms Berw.observationActivity_le_shifted_exp_of_lt
+#print axioms Berw.observationActivity_le_shifted_exp
+#print axioms Berw.late_sum_integral_sq_le_on
+#print axioms Berw.actual_late_sum_observationActivity_sq
+
+#print axioms Berw.rescaledDeathTime_nat_le_iff
+#print axioms Berw.rescaledDeathTime_le_coe_iff
+#print axioms Berw.rescaledDeathTime_le_coe_iff_count
+#print axioms Berw.firstSelectedThreshold_survival_withTop_real
+#print axioms Berw.jointSelectionSurvival_withTop_real
+#print axioms Berw.firstSelectedThreshold_eq_top_or_coe
+#print axioms Berw.selectedObservationProduct_eq_indicator
+#print axioms Berw.integral_selectedObservationProduct
+#print axioms Berw.integral_markedTailTest
+#print axioms Berw.berwPathMeasure_integral_selectedObservationProduct
+#print axioms Berw.berwPathMeasure_selectedThreshold_laplace
+#print axioms Berw.jointSelectedExtinction_coe
+#print axioms Berw.berwPathMeasure_jointSelectedExtinction_real
+#print axioms Berw.berwPathMeasure_selectedObservationProduct_comparison
+
+#print axioms Berw.empiricalMeasure
+#print axioms Berw.empiricalMeasure_real_apply
+#print axioms Berw.empiricalMeasure_real_Iic
+#print axioms Berw.empiricalMeasure_mass
+#print axioms Berw.profileLimitMeasure
+#print axioms Berw.profileBaseMeasure_real_Iic
+#print axioms Berw.profileLimitMeasure_real_Iic
+#print axioms Berw.empiricalMeasure_real_singleton_le
+#print axioms Berw.tendsto_empiricalMeasure_of_profileMass
+#print axioms Berw.tendsto_empiricalMeasure_of_tendsto_prefixCount
+#print axioms Berw.ae_tendsto_empiricalMeasure
+
+#print axioms Berw.newbornWeight_le_mul_D
+#print axioms Berw.newbornWeight_le_early_factor
+#print axioms Berw.observationActivity_le_early
+#print axioms Berw.early_sum_integral_sq_le_restricted
+#print axioms Berw.early_sum_integral_sq_le_of_D_restricted
+#print axioms Berw.trajectory_early_observationActivity_sq_sum_of_birthParam
+#print axioms Berw.trajectory_early_observationActivity_sq_sum
+#print axioms Berw.actual_early_sum_observationActivity_sq
+
+#print axioms Berw.actual_R8_activity_sum
+#print axioms Berw.actual_R8_dependence_cost

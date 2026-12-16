@@ -93,3 +93,22 @@
 82. CHECK #81 [model]: PASS block/factorial/Gamma-monotonicity, UI extraction, exact integrated norms và separate ENorm integrability checked; all-real domain và coefficients đúng source — notes.md#32
 83. CHECK #81 [lean]: PASS independent source rebuild 13 standard-only records; integrated clean DAG 404/403 including apostrophe-name audit, forbidden scan pass — notes.md#32
 - checkpoint after #83: progress
+84. PROVED: Actual full-history R18 conditional increment transform và uniform negative-moment bound; final switched L_m tail OPEN — ultramath:smxq2qz95/m5
+85. CHECK #84 [model]: PASS Bernoulli transform, guaranteed rate, filtration tower, L=N/indexing và actual negative moments đều được soát — notes.md#33
+86. CHECK #84 [lean]: PASS independent nine standard-only audits và integrated clean DAG 413/412 — notes.md#33
+87. PROVED: Actual late R8 activity: shifted PGF tail, all-times pointwise estimate và late quadratic sum; early/final product OPEN — ultramath:smxq2qz95/m3
+88. CHECK #87 [model]: PASS offset arithmetic, s≥h case, exact moment transports và geometric late sum được soát — notes.md#34
+89. CHECK #87 [lean]: PASS independent two-module rebuild, six standard-only audits và combined root 433/432 — notes.md#34
+90. PROVED: Actual Theorem C Step 1 selected-threshold/death/Laplace identities including +∞, fixed-selection R5; R10/PPP OPEN — ultramath:smxq2qz95/m7
+91. CHECK #90 [model]: PASS floor deadline, no-selection-at-top, selected indicator và marked Laplace identity được đối chiếu source — notes.md#34
+92. CHECK #90 [lean]: PASS independent build và 14 standard-only axiom records — notes.md#34
+93. PROVED: R23 complete: actual weighted empirical measures converge weakly in FiniteMeasure to fullLimit·p s^(p-1)ds, cùng #75; main theorems OPEN — ultramath:smxq2qz95/m2
+94. CHECK #93 [model]: PASS actual atoms/CDF, density/singleton decay, interval π-system, eventual positive mass normalization đều kiểm tra; không chỉ profileMass — notes.md#35
+95. CHECK #93 [lean]: PASS empirical source rebuild và 11 audits; integrated source chung với early R8 đạt 452/451 standard-only — notes.md#35
+96. PROVED: Actual early R8 quadratic activity sum and canonical wrapper từ physical slots; late/combined assembly riêng — ultramath:smxq2qz95/m6
+97. CHECK #96 [model]: PASS shifted Dupper, time-varying marginals và occupied-slot lifetime budget; duplicate one_sub_Phi_le_D được reuse không duplicate — notes.md#35
+98. CHECK #96 [lean]: PASS independent nine audits và integrated clean DAG 452/451 standard-only — notes.md#35
+99. PROVED: R8 complete: actual distinct-time independent-product comparison với full early+late quadratic cost và p-only constants, dùng #60 #87 #96 — reproductions/berw-absorption/lean/Berw/R8Complete.lean
+100. CHECK #99 [self]: PASS sum split, exact moment transfer, final R5 comparison và replacement δ=-log p; source three terms/quantifiers giữ nguyên — notes.md#36
+101. CHECK #99 [lean]: PASS focused compile sau correction rồi full clean DAG 454/453 standard-only, forbidden scan pass — notes.md#36
+- checkpoint after #101: progress

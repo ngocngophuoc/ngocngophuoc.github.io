@@ -47,6 +47,7 @@ modules=(
   Berw/TiltRoot
   Berw/RenewalKernel
   Berw/TheoremCLaplace
+  Berw/TheoremCStep1
   Berw/RandomWindow
   Berw/RandomWindowMixing
   Berw/ResidualStep2Complete
@@ -61,6 +62,10 @@ modules=(
   Berw/R27
   Berw/R8Activity
   Berw/ActualActivity
+  Berw/R8ActualLate
+  Berw/EarlyActivity
+  Berw/R8ActualLateMain
+  Berw/R8Complete
   Berw/Initial
   Berw/MittagLeffler
   Berw/GammaRatio
@@ -71,6 +76,8 @@ modules=(
   Berw/FullMomentLimits
   Berw/FullUI
   Berw/FullProfile
+  Berw/FullEmpirical
+  Berw/R18FullHistory
   Berw/FullMGF
   Berw/TheoremACumulants
   Berw/R19TailMoments

@@ -91,3 +91,17 @@ These are deterministic ingredients only. Staircase approximation, stochastic co
 Accepted and integrated `smxq2qz95/m4/FullMGF.lean` after checking absolute convergence, real-power integrability, exact integrated norms and the separate ENorm integrability argument. The 13 new central audits include `integrable_exp_fullLimit`, `integral_exp_fullLimit` and `hasSum_fullLimit_mgf`: for every real `t`, the actual full-history limit is exponentially integrable and its MGF is `∑ t^k / Gamma (1+p*k)`.
 
 This completes the MGF-series component of R23, not the separate empirical weak-measure statement. The full clean DAG passed with **404 records / 403 distinct names**, all standard-only. The count uses an apostrophe-aware parser because one helper declaration itself ends in `'`.
+
+
+## Phase 4: R18 increments, R8 activity, canonical Step 1 and full R23/R8
+
+The following accepted packages were independently reviewed and rebuilt before integration:
+
+- `smxq2qz95/m5/R18FullHistory.lean`: actual conditional increment transforms and uniform negative-moment estimates, 9 audits. Full switched-window `L_m` tails remain open. Intermediate root audit: 413/412.
+- `m3/R8ActualLate.lean` and `R8ActualLateMain.lean`: actual late quadratic activity sum, 6 audits; and `m7/TheoremCStep1.lean`: exact floor deadlines, extended selections, actual marked Laplace identity and fixed-selection R5, 14 audits. Intermediate root audit: 433/432.
+- `m2/FullEmpirical.lean`: genuine `FiniteMeasure` weak convergence of the actual weighted empirical profile, 11 audits. Together with the full-history core and MGF series, **R23 is complete**.
+- `m6/EarlyActivity.lean`: actual early quadratic activity sum and canonical wrapper, 9 audits. Integration imports the identical `one_sub_Phi_le_D` from `R8ActualLate` instead of redeclaring it. The shared early/late/empirical build measured 452 records / 451 distinct names.
+
+Finally, the coordinator's `R8Complete.lean` splits the total activity sum into early and late blocks, applies both proved estimates with `δ=-log p`, and inserts the result into the actual multivariate comparison. `actual_R8_dependence_cost` therefore closes **R8** with arbitrary distinct deadlines and p-only constants, not merely the early/late bridge.
+
+The final clean DAG has **454 records / 453 distinct declarations**, all using only `propext`, `Classical.choice`, and `Quot.sound`; the forbidden scan passes. R10/Theorem B and the main A/C assemblies remain open.
