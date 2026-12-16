@@ -35,9 +35,12 @@ import Berw.FullMGF
 import Berw.R20FirstStep
 import Berw.R20MomentsComplete
 import Berw.R16Cox
+import Berw.R16CoxCount
+import Berw.R16SampledPosition
 import Berw.R2Explicit
 import Berw.R2Law
 import Berw.R24OppositeEnds
+import Berw.R24TimeRate
 import Berw.FullEmpirical
 import Berw.R18FullHistory
 import Berw.R8ActualLateMain
@@ -49,6 +52,7 @@ import Berw.TheoremCStep1
 import Berw.TheoremCStep2
 import Berw.TheoremCStep2Approx
 import Berw.TheoremCHighest
+import Berw.TheoremCHighestTopology
 import Berw.R19TailMoments
 import Berw.External
 
@@ -682,3 +686,45 @@ import Berw.External
 #print axioms Berw.actual_R2_half_map_eq_gaussian_abs
 #print axioms Berw.actual_R2_half_cdf_eq_gaussian_abs
 #print axioms Berw.actual_R2_half_memLp_iff
+#print axioms Berw.selectedHighestLabel_eventually_eq
+#print axioms Berw.selectedHighestPoint_eventually_eq
+#print axioms Berw.tendsto_highestPointOfNonempty_of_unique
+#print axioms Berw.continuousAt_highestPointOfNonempty_of_unique
+#print axioms Berw.tendsto_selectedHighestDisappearance_of_unique
+#print axioms Berw.selectedHighestDisappearance_univ_of_absorption
+#print axioms Berw.selectedHighestDisappearance_empty
+#print axioms Berw.selectedHighestDisappearance_singleton
+#print axioms Berw.coxCountRate
+#print axioms Berw.measurable_coxCountRate
+#print axioms Berw.coxCountKernel
+#print axioms Berw.isMarkovKernel_coxCountKernel
+#print axioms Berw.coxCountLaw
+#print axioms Berw.isProbabilityMeasure_coxCountLaw
+#print axioms Berw.coxCountLaw_singleton
+#print axioms Berw.ae_coe_coxCountRate
+#print axioms Berw.coxCountLaw_real_zero
+#print axioms Berw.coxCountLaw_real_zero_mittagLeffler
+#print axioms Berw.coxHistoryCountMeasure
+#print axioms Berw.isProbabilityMeasure_coxHistoryCountMeasure
+#print axioms Berw.fst_coxHistoryCountMeasure
+#print axioms Berw.snd_coxHistoryCountMeasure
+#print axioms Berw.coxHistoryVacancyTest
+#print axioms Berw.integrable_coxHistoryVacancyTest
+#print axioms Berw.integral_coxHistoryVacancyTest_kernel
+#print axioms Berw.integral_coxHistoryVacancyTest
+#print axioms Berw.integral_coxHistoryVacancyTest_mittagLeffler
+#print axioms Berw.tendsto_integral_sections_of_tendsto_probability
+#print axioms Berw.tendstoInDistribution_pair_of_tendsto_probability
+#print axioms Berw.tendstoInDistribution_id_of_tendsto_probability
+#print axioms Berw.tendstoInDistribution_sampledPositionLaw_of_tendsto
+#print axioms Berw.ae_tendstoInDistribution_sampledPositionLaw
+#print axioms Berw.tendstoInDistribution_real_sampledPositionLaw_of_tendsto
+#print axioms Berw.ae_tendsto_fullCountAt_div_rpow
+#print axioms Berw.tendstoInDistribution_fullCountAt_sampledPositionLaw_of_tendsto
+#print axioms Berw.ae_tendstoInDistribution_fullCountAt_sampledPositionLaw
+#print axioms Berw.tendstoInMeasure_div_const_mul_log_of_tendstoInDistribution
+#print axioms Berw.tendstoInMeasure_add_deterministic
+#print axioms Berw.tendsto_log_mul_div_const_mul_log
+#print axioms Berw.tendstoInMeasure_time_div_of_universal
+#print axioms Berw.tendstoInMeasure_newestEndTime_div
+#print axioms Berw.tendstoInMeasure_oldestEndTime_div

@@ -150,3 +150,16 @@
 135. CHECK #134 [model]: PASS integrableExpSet=univ, analytic complex-MGF extension và measure uniqueness đều được soát; switched limit không đổi trạng thái — notes.md#46
 136. CHECK #134 [lean]: PASS corrected independent 5 standard-only audits; clean full DAG 601/600 — notes.md#46
 - checkpoint after #136: progress
+137. PROVED: Deterministic unique-highest stability/continuity và identification với actual last BERW family; common-coupling PPP transfer OPEN — ultramath:smxq5qnzz/m4
+138. CHECK #137 [model]: PASS open strict separation, eventual maximizer stabilization, product continuity top/empty/singleton sửa check — notes.md#47
+139. CHECK #137 [lean]: PASS independent eight standard-only audits; integrated source 3-package — notes.md#47
+140. PROVED: Finite-dimensional actual R16 Cox counting law, bind/composition marginals và vacancy/ML/joint transforms; spatial PPP/triple OPEN — ultramath:smxq5qnzz/m5
+141. CHECK #140 [model]: PASS actual random Poisson rate, measurable Markov law và exact history/vacancy integrability formulas — notes.md#48
+142. CHECK #140 [lean]: PASS independent 18 standard-only reports — notes.md#48
+143. PROVED: Actual normalized weighted sampled-position law plus compact-space Slutsky và almost-sure joint count/profile pair; last-label/Cox convergence OPEN — ultramath:smxq5qnzz/m8
+144. CHECK #143 [model]: PASS canonical identity weak-law, total-mass-one integral error, exact fullCountAt normalization và target coxPositionLaw — notes.md#48
+145. CHECK #143 [lean]: PASS independent nine standard-only records; integrated build after three packages 637/636 — notes.md#48
+146. PROVED: R24 universal time-rate transfer và newest/oldest posterior rates từ actual universal weak limit; that universal Gumbel input remains OPEN — ultramath:smxq5qnzz/m7
+147. CHECK #146 [model]: PASS tightness bad-event bound, log-kappa centring, source rho range và both endpoint corollaries — notes.md#49
+148. CHECK #146 [lean]: PASS independent six standard-only audits; full clean DAG 643/642 — notes.md#49
+- checkpoint after #148: progress

@@ -319,6 +319,49 @@ The difference between `let` and `letI` is that `letI` inlines the value.
 But this is not relevant for proofs because of proof irrelevance.
 
 Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+BUILD Berw/TheoremCHighestTopology
+Berw/TheoremCHighestTopology.lean:45:8: warning: automatically included section variable(s) unused in theorem `Berw.selectedHighestLabel_empty`:
+  [DecidableEq ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq ι] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+Berw/TheoremCHighestTopology.lean:53:0: warning: automatically included section variable(s) unused in theorem `Berw.selectedHighestLabel_eq_some_of_unique`:
+  [DecidableEq ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq ι] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+Berw/TheoremCHighestTopology.lean:95:0: warning: automatically included section variable(s) unused in theorem `Berw.selectedHighestPoint_of_nonempty`:
+  [DecidableEq ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq ι] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+Berw/TheoremCHighestTopology.lean:216:8: warning: automatically included section variable(s) unused in theorem `Berw.selectedHighestDisappearance_empty`:
+  [MeasurableSpace β]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [MeasurableSpace β] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+Berw/TheoremCHighestTopology.lean:221:8: warning: automatically included section variable(s) unused in theorem `Berw.selectedHighestDisappearance_singleton`:
+  [MeasurableSpace β]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [MeasurableSpace β] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+Berw/TheoremCHighestTopology.lean:231:0: warning: automatically included section variable(s) unused in theorem `Berw.tendsto_selectedHighestDisappearance_of_unique`:
+  [MeasurableSpace β]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [MeasurableSpace β] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+Berw/TheoremCHighestTopology.lean:266:0: warning: automatically included section variable(s) unused in theorem `Berw.selectedHighestDisappearance_univ_of_absorption`:
+  [MeasurableSpace β]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [MeasurableSpace β] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
 BUILD Berw/Renewal
 Berw/Renewal.lean:69:6: warning: try 'simp' instead of 'simpa'
 
@@ -909,6 +952,42 @@ BUILD Berw/R16Cox
 'Berw.coxJointCdfLaplace_eq_integral_mixedGumbelCDF' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Berw.coxJointCdfLaplace_eq_mittagLeffler' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Berw.hasSum_coxJointCdfLaplace' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD Berw/R16CoxCount
+'Berw.coxCountRate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.measurable_coxCountRate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.coxCountKernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.isMarkovKernel_coxCountKernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.coxCountLaw' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.isProbabilityMeasure_coxCountLaw' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.coxCountLaw_singleton' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.ae_coe_coxCountRate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.coxCountLaw_real_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.coxCountLaw_real_zero_mittagLeffler' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.coxHistoryCountMeasure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.isProbabilityMeasure_coxHistoryCountMeasure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.fst_coxHistoryCountMeasure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.snd_coxHistoryCountMeasure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.coxHistoryVacancyTest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.integrable_coxHistoryVacancyTest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.integral_coxHistoryVacancyTest_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.integral_coxHistoryVacancyTest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.integral_coxHistoryVacancyTest_mittagLeffler' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD Berw/R16SampledPosition
+'Berw.tendsto_integral_sections_of_tendsto_probability' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.tendstoInDistribution_pair_of_tendsto_probability' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.tendstoInDistribution_id_of_tendsto_probability' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.tendstoInDistribution_sampledPositionLaw_of_tendsto' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.ae_tendstoInDistribution_sampledPositionLaw' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.tendstoInDistribution_real_sampledPositionLaw_of_tendsto' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Berw.ae_tendsto_fullCountAt_div_rpow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.tendstoInDistribution_fullCountAt_sampledPositionLaw_of_tendsto' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Berw.ae_tendstoInDistribution_fullCountAt_sampledPositionLaw' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
 BUILD Berw/R2Explicit
 BUILD Berw/R2Law
 'Berw.actual_R2_half_complexMGF_eq_gaussian_abs' depends on axioms: [propext, Classical.choice, Quot.sound]
@@ -916,6 +995,15 @@ BUILD Berw/R2Law
 'Berw.actual_R2_half_map_eq_gaussian_abs' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Berw.actual_R2_half_cdf_eq_gaussian_abs' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Berw.actual_R2_half_memLp_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD Berw/R24TimeRate
+'Berw.tendstoInMeasure_div_const_mul_log_of_tendstoInDistribution' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Berw.tendstoInMeasure_add_deterministic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.tendsto_log_mul_div_const_mul_log' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.tendstoInMeasure_time_div_of_universal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.tendstoInMeasure_newestEndTime_div' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.tendstoInMeasure_oldestEndTime_div' depends on axioms: [propext, Classical.choice, Quot.sound]
 BUILD Berw/TheoremACumulants
 Berw/TheoremACumulants.lean:66:12: warning: This simp argument is unused:
   one_div
@@ -1676,6 +1764,56 @@ BUILD Berw/Audit
 'Berw.actual_R2_half_map_eq_gaussian_abs' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Berw.actual_R2_half_cdf_eq_gaussian_abs' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Berw.actual_R2_half_memLp_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.selectedHighestLabel_eventually_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.selectedHighestPoint_eventually_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.tendsto_highestPointOfNonempty_of_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.continuousAt_highestPointOfNonempty_of_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.tendsto_selectedHighestDisappearance_of_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.selectedHighestDisappearance_univ_of_absorption' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.selectedHighestDisappearance_empty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.selectedHighestDisappearance_singleton' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.coxCountRate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.measurable_coxCountRate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.coxCountKernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.isMarkovKernel_coxCountKernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.coxCountLaw' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.isProbabilityMeasure_coxCountLaw' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.coxCountLaw_singleton' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.ae_coe_coxCountRate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.coxCountLaw_real_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.coxCountLaw_real_zero_mittagLeffler' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.coxHistoryCountMeasure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.isProbabilityMeasure_coxHistoryCountMeasure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.fst_coxHistoryCountMeasure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.snd_coxHistoryCountMeasure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.coxHistoryVacancyTest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.integrable_coxHistoryVacancyTest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.integral_coxHistoryVacancyTest_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.integral_coxHistoryVacancyTest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.integral_coxHistoryVacancyTest_mittagLeffler' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.tendsto_integral_sections_of_tendsto_probability' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.tendstoInDistribution_pair_of_tendsto_probability' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.tendstoInDistribution_id_of_tendsto_probability' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.tendstoInDistribution_sampledPositionLaw_of_tendsto' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.ae_tendstoInDistribution_sampledPositionLaw' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.tendstoInDistribution_real_sampledPositionLaw_of_tendsto' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Berw.ae_tendsto_fullCountAt_div_rpow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.tendstoInDistribution_fullCountAt_sampledPositionLaw_of_tendsto' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Berw.ae_tendstoInDistribution_fullCountAt_sampledPositionLaw' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Berw.tendstoInMeasure_div_const_mul_log_of_tendstoInDistribution' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Berw.tendstoInMeasure_add_deterministic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.tendsto_log_mul_div_const_mul_log' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.tendstoInMeasure_time_div_of_universal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.tendstoInMeasure_newestEndTime_div' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.tendstoInMeasure_oldestEndTime_div' depends on axioms: [propext, Classical.choice, Quot.sound]
 BUILD Berw
 AUDIT Berw/Audit.lean
 'Berw.B_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
@@ -2297,6 +2435,56 @@ AUDIT Berw/Audit.lean
 'Berw.actual_R2_half_map_eq_gaussian_abs' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Berw.actual_R2_half_cdf_eq_gaussian_abs' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Berw.actual_R2_half_memLp_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.selectedHighestLabel_eventually_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.selectedHighestPoint_eventually_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.tendsto_highestPointOfNonempty_of_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.continuousAt_highestPointOfNonempty_of_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.tendsto_selectedHighestDisappearance_of_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.selectedHighestDisappearance_univ_of_absorption' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.selectedHighestDisappearance_empty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.selectedHighestDisappearance_singleton' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.coxCountRate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.measurable_coxCountRate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.coxCountKernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.isMarkovKernel_coxCountKernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.coxCountLaw' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.isProbabilityMeasure_coxCountLaw' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.coxCountLaw_singleton' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.ae_coe_coxCountRate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.coxCountLaw_real_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.coxCountLaw_real_zero_mittagLeffler' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.coxHistoryCountMeasure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.isProbabilityMeasure_coxHistoryCountMeasure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.fst_coxHistoryCountMeasure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.snd_coxHistoryCountMeasure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.coxHistoryVacancyTest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.integrable_coxHistoryVacancyTest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.integral_coxHistoryVacancyTest_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.integral_coxHistoryVacancyTest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.integral_coxHistoryVacancyTest_mittagLeffler' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.tendsto_integral_sections_of_tendsto_probability' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.tendstoInDistribution_pair_of_tendsto_probability' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.tendstoInDistribution_id_of_tendsto_probability' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.tendstoInDistribution_sampledPositionLaw_of_tendsto' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.ae_tendstoInDistribution_sampledPositionLaw' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.tendstoInDistribution_real_sampledPositionLaw_of_tendsto' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Berw.ae_tendsto_fullCountAt_div_rpow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.tendstoInDistribution_fullCountAt_sampledPositionLaw_of_tendsto' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Berw.ae_tendstoInDistribution_fullCountAt_sampledPositionLaw' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Berw.tendstoInMeasure_div_const_mul_log_of_tendstoInDistribution' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Berw.tendstoInMeasure_add_deterministic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.tendsto_log_mul_div_const_mul_log' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.tendstoInMeasure_time_div_of_universal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.tendstoInMeasure_newestEndTime_div' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.tendstoInMeasure_oldestEndTime_div' depends on axioms: [propext, Classical.choice, Quot.sound]
 FORBIDDEN-TOKEN SCAN
 PASS: no sorry/admit/native_decide/axiom tokens in Lean sources
 PASS: clean build and axiom audit completed

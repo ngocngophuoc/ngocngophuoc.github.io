@@ -39,6 +39,7 @@ modules=(
   Berw/TheoremCStep2
   Berw/TheoremCStep2Approx
   Berw/TheoremCHighest
+  Berw/TheoremCHighestTopology
   Berw/Renewal
   Berw/RenewalMass
   Berw/RenewalBounds
@@ -88,8 +89,11 @@ modules=(
   Berw/R20FirstStep
   Berw/R20MomentsComplete
   Berw/R16Cox
+  Berw/R16CoxCount
+  Berw/R16SampledPosition
   Berw/R2Explicit
   Berw/R2Law
+  Berw/R24TimeRate
   Berw/TheoremACumulants
   Berw/R19TailMoments
   Berw/External

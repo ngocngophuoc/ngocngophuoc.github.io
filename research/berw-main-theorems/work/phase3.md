@@ -2,7 +2,7 @@
 
 ## Completed source result IDs
 
-The clean root DAG has **601 axiom records over 600 distinct declarations**, all standard-only. R10 is complete with arbitrary observed J⊆I. Deterministic tail staircases, exact R2 Gaussian law, exact R20 preparation variances and R24 deterministic rates are proved. R12 now has its exact mixed-Gumbel joint law, R16 has Cox transforms/normalized position law, and R20 has the actual mixture and total variance. Full weak/triple/switched assemblies remain open. R10 now has its uniform observation-time/sharp-D/independent-product half; the dependent expectation replacement remains open. R5, R7, **R8**, R9, R13–R15, R21–R23 and R25–R27 are complete. In particular:
+The clean root DAG has **643 records over 642 distinct declarations**, all standard-only. R24 now also has its conditional universal rate transfer; R16 has a real finite-dimensional Cox count law and conditional pair convergence, R11 has unique-highest continuity. R10 is complete with arbitrary observed J⊆I. Deterministic tail staircases, exact R2 Gaussian law, exact R20 preparation variances and R24 deterministic rates are proved. R12 now has its exact mixed-Gumbel joint law, R16 has Cox transforms/normalized position law, and R20 has the actual mixture and total variance. Full weak/triple/switched assemblies remain open. R10 now has its uniform observation-time/sharp-D/independent-product half; the dependent expectation replacement remains open. R5, R7, **R8**, R9, R13–R15, R21–R23 and R25–R27 are complete. In particular:
 
 - Full multivariate R5 on actual distinct-time observations.
 - Full sharp R7/Dsharp and R27 finite-root decay estimates.

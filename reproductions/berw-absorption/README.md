@@ -24,7 +24,7 @@ cd ../repro
 ./check.sh
 ```
 
-Exit code `0` của `check.sh` đồng nghĩa: clean rebuild thành công, audit `#print axioms` chạy được cho **601 axiom records (600 tên riêng biệt)**, và không có `sorry`/`admit`/`native_decide`/tiên đề riêng trong Lean source. Mọi record chỉ dùng `propext`, `Classical.choice`, `Quot.sound`. Trong giai đoạn campaign, lệnh này xếp hàng qua `flock` dùng chung để tránh quá tải 4 CPU.
+Exit code `0` của `check.sh` đồng nghĩa: clean rebuild thành công, audit `#print axioms` chạy được cho **643 axiom records (642 tên riêng biệt)**, và không có `sorry`/`admit`/`native_decide`/tiên đề riêng trong Lean source. Mọi record chỉ dùng `propext`, `Classical.choice`, `Quot.sound`. Trong giai đoạn campaign, lệnh này xếp hàng qua `flock` dùng chung để tránh quá tải 4 CPU.
 
 ## Các module Lean
 
@@ -49,10 +49,10 @@ Exit code `0` của `check.sh` đồng nghĩa: clean rebuild thành công, audit
 | `Berw/R18FullHistory.lean` | Actual full-history conditional increment transforms và uniform negative-moment bounds |
 | `Berw/EarlyActivity.lean`; `Berw/R8ActualLate*.lean`; `Berw/R8Complete.lean`; `Berw/R10Dependent.lean` | Full actual dependent R8/R10 early/late activity và joint observation products |
 | `Berw/TheoremCStep1.lean` | Actual selected thresholds, floor deadlines, `+∞` handling và marked Laplace identity |
-| `Berw/TheoremCHighest.lean` | Unique highest mark và exact normalized-position/Gumbel highest-point law |
+| `Berw/TheoremCHighest.lean`; `Berw/TheoremCHighestTopology.lean` | Unique highest mark, stability/continuity và exact highest-point law |
 | `Berw/R20FirstStep.lean`; `Berw/R20MomentsComplete.lean` | Actual Bernoulli-first-step path law và exact preparation variances |
-| `Berw/R24OppositeEnds.lean` | Deterministic opposite-end weight/log asymptotics |
-| `Berw/R16Cox.lean` | Cox void/joint transforms và normalized w-weighted positional law |
+| `Berw/R24OppositeEnds.lean`; `Berw/R24TimeRate.lean` | Deterministic weights/log rates và conditional universal time-rate transfer |
+| `Berw/R16Cox.lean`; `Berw/R16CoxCount.lean`; `Berw/R16SampledPosition.lean` | Actual random-rate Cox count and conditional count/profile joint laws |
 | `Berw/FamilyMoments.lean`; `Berw/PolynomialComparison.lean`; `Berw/ConditionalComparison.lean` | R5/R6: mean recurrence, product-PGF moments và condExp comparison |
 | `Berw/Renewal*.lean`; `Berw/Residual*.lean`; `Berw/TiltRoot.lean` | R7: tilt, renewal bounds và residual stationary law |
 | `Berw/Activity.lean`; `Berw/Variance.lean`; `Berw/Tails.lean` | R17/R18: finite activity, martingale variance, scalar tail tools; stopping và uniform tail chưa xong |

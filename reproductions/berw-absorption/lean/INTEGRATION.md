@@ -138,3 +138,15 @@ Also integrated:
 - `smxq5qnzz/m1/R20MomentsComplete.lean`: strong measurability/L² plus exact preparation variances on both path laws, 10 audits.
 
 The clean final DAG passes with **601 records / 600 distinct declarations**, all standard-only and no placeholders/custom axioms. R2/R20/R24 remain partial only where their separate stochastic absorption limit has not been assembled; Theorem B and the stochastic A/C assemblies remain open.
+
+
+## Phase 6: highest topology, Cox law, conditional pairs and R24 transfer
+
+Accepted and integrated after independent rebuild:
+
+- `smxq5qnzz/m4/TheoremCHighestTopology.lean`: unique-highest stability and `ContinuousAt`, empty/singleton/top handling, and exact identification with the actual last family, 8 audits.
+- `smxq5qnzz/m5/R16CoxCount.lean`: actual measurable Poisson Markov kernel with R23 rate, binding/composition, marginals and vacancy/joint ML evaluations, 18 audits. Spatial PPP/vague/disappearance convergence remains open.
+- `smxq5qnzz/m8/R16SampledPosition.lean`: canonical sampled-position weak law, compact-space Slutsky and almost-sure joint fullCount/profile pair, 9 audits. The position sample is not identified with the last label or a full unconditional triple limit.
+- `smxq5qnzz/m7/R24TimeRate.lean`: actual tightness/logarithmic rescaling and both endpoint time rates conditional on the explicit universal Gumbel premise, 6 audits. That premise remains open.
+
+The final clean DAG has **643 records / 642 distinct declarations**, all standard-only and no placeholders/custom axioms. Theorem B, stochastic Theorem C/PPP, switched R18 and R17 remain open, with two phase-6 agents continuing on the last two directions.
