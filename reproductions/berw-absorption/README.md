@@ -24,7 +24,7 @@ cd ../repro
 ./check.sh
 ```
 
-Exit code `0` của `check.sh` đồng nghĩa: clean rebuild thành công, audit `#print axioms` chạy được cho **468 axiom records (467 tên riêng biệt)**, và không có `sorry`/`admit`/`native_decide`/tiên đề riêng trong Lean source. Mọi record chỉ dùng `propext`, `Classical.choice`, `Quot.sound`. Trong giai đoạn campaign, lệnh này xếp hàng qua `flock` dùng chung để tránh quá tải 4 CPU.
+Exit code `0` của `check.sh` đồng nghĩa: clean rebuild thành công, audit `#print axioms` chạy được cho **526 axiom records (525 tên riêng biệt)**, và không có `sorry`/`admit`/`native_decide`/tiên đề riêng trong Lean source. Mọi record chỉ dùng `propext`, `Classical.choice`, `Quot.sound`. Trong giai đoạn campaign, lệnh này xếp hàng qua `flock` dùng chung để tránh quá tải 4 CPU.
 
 ## Các module Lean
 
@@ -48,6 +48,9 @@ Exit code `0` của `check.sh` đồng nghĩa: clean rebuild thành công, audit
 | `Berw/R18FullHistory.lean` | Actual full-history conditional increment transforms và uniform negative-moment bounds |
 | `Berw/EarlyActivity.lean`; `Berw/R8ActualLate*.lean`; `Berw/R8Complete.lean` | Full R8 early/late activity estimates và actual distinct-time product comparison |
 | `Berw/TheoremCStep1.lean` | Actual selected thresholds, floor deadlines, `+∞` handling và marked Laplace identity |
+| `Berw/TheoremCHighest.lean` | Unique highest mark và exact normalized-position/Gumbel highest-point law |
+| `Berw/R20FirstStep.lean` | Actual Bernoulli-first-step path law, moments/MGF và total variance |
+| `Berw/R16Cox.lean` | Cox void/joint transforms và normalized w-weighted positional law |
 | `Berw/FamilyMoments.lean`; `Berw/PolynomialComparison.lean`; `Berw/ConditionalComparison.lean` | R5/R6: mean recurrence, product-PGF moments và condExp comparison |
 | `Berw/Renewal*.lean`; `Berw/Residual*.lean`; `Berw/TiltRoot.lean` | R7: tilt, renewal bounds và residual stationary law |
 | `Berw/Activity.lean`; `Berw/Variance.lean`; `Berw/Tails.lean` | R17/R18: finite activity, martingale variance, scalar tail tools; stopping và uniform tail chưa xong |
@@ -57,7 +60,7 @@ Exit code `0` của `check.sh` đồng nghĩa: clean rebuild thành công, audit
 | `Berw/ResidualStep2Complete.lean` | Full residual renewal mixing Step 2, m-step minorization và TV contraction |
 | `Berw/Dupper.lean`; `Berw/RenewalTail.lean`; `Berw/PhiDenominator.lean` | Full `eq:Dupper`, `B` tail và denominator substitution |
 | `Berw/TheoremCLaplace.lean` | Taylor `1/2`, selected thresholds và initial-profile convergence |
-| `Berw/RandomWindow.lean`; `Berw/RandomWindowMixing.lean` | Conditional thinning, exponent mean/variance, CDF mixing và tight tails |
+| `Berw/RandomWindow.lean`; `Berw/RandomWindowMixing.lean`; `Berw/RandomWindowGumbel.lean` | Conditional thinning, random-index CDF mixing, actual Gumbel law và joint mixed rectangles |
 | `Berw/R8Activity.lean` | Weighted mean budget và early/late activity-second-moment bridge |
 | `Berw/GlobalAbsorption.lean` | R9 trên trajectory thật: absorption và survival bounds theo `V r^n` |
 | `Berw/ActualActivity.lean` | Ionescu–Tulcea filtered BERW process, conditional birth means và actual moment block |

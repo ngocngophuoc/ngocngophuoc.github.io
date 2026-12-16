@@ -112,3 +112,16 @@ The final clean DAG has **454 records / 453 distinct declarations**, all using o
 Accepted and integrated `smxq2qz95/m1/R10Submission.lean` after reviewing the finite-root/floor estimates, sharp-D substitution, finite-product logarithmic bounds and common finite cutoff. The 14 central audits are standard-only. `exists_uniform_prod_Phi_observationTime_error` constructs the continuous root for fixed `p,R,M` and the finite root for every `m≥2`, and proves the exact independent-product exponential with explicit `a^{-c}+log(a)/m` errors.
 
 This does not yet identify the actual dependent trajectory expectation; completed R8 is the intended replacement input. Phase 4 ended with eight accepted component submissions, not a proof of A/B/C. Final clean root audit: **468 records / 467 distinct names**.
+
+
+## Phase 5: Gumbel targets, highest-point law, R20 and R16
+
+Integrated four independently reviewed packages:
+
+- `smxq4hjji/m1/RandomWindowGumbel.lean`: actual Stieltjes Gumbel measure, log shifts and exact mixed joint rectangles, 14 audits. Intermediate total: 482/481. The final bridge retains `hcdf`; actual R12 weak convergence remains open.
+- `m4/TheoremCHighest.lean`: unique highest actual extinction mark, exponential-to-Gumbel CDF and exact normalized-position independent highest-point law; and `m5/R20FirstStep.lean`: actual Bernoulli-first-step mixture, moments/MGF and total variance. Their 18+13 audits are standard-only; intermediate total: 513/512. Actual PPP convergence transfer and switched R20 remain open.
+- `m7/R16Cox.lean`: exact Cox void/joint MGF transforms and actual normalized weighted positional limit, 13 audits. Conditional Cox process and full triple limit remain open.
+
+The combined clean DAG passed with **526 records / 525 distinct names**, all standard-only.
+
+A later dependent-R10 candidate was reviewed separately but not integrated: its uniform wrapper made the initial active set equal to the observed set. Full Proposition 4.3 needs separate initial `I` and observed `J⊆I`, including infinite-threshold labels with argument one. That gap is explicitly open, not a source issue and not a completed result.

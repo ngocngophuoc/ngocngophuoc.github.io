@@ -37,6 +37,7 @@ modules=(
   Berw/TheoremCProcess
   Berw/TheoremCObservations
   Berw/TheoremCStep2
+  Berw/TheoremCHighest
   Berw/Renewal
   Berw/RenewalMass
   Berw/RenewalBounds
@@ -50,6 +51,7 @@ modules=(
   Berw/TheoremCStep1
   Berw/RandomWindow
   Berw/RandomWindowMixing
+  Berw/RandomWindowGumbel
   Berw/ResidualStep2Complete
   Berw/Weights
   Berw/Lambda
@@ -80,6 +82,8 @@ modules=(
   Berw/FullEmpirical
   Berw/R18FullHistory
   Berw/FullMGF
+  Berw/R20FirstStep
+  Berw/R16Cox
   Berw/TheoremACumulants
   Berw/R19TailMoments
   Berw/External

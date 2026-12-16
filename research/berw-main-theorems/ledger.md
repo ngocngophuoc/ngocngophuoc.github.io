@@ -116,3 +116,18 @@
 103. CHECK #102 [model]: PASS root sign/floor identities, time power decay, product log/quadratic estimates, V-bounded defect sum và uniform cutoff được soát — notes.md#37
 104. CHECK #102 [lean]: PASS independent aggregate build và 14 standard-only audits; integrated root 468/467, forbidden scan pass — notes.md#37
 - checkpoint after #104: progress
+105. PROVED: R12 limiting mixed-Gumbel law: actual Gumbel measure/shift và exact independent joint rectangles; hcdf và weak-limit packaging OPEN — ultramath:smxq4hjji/m1
+106. CHECK #105 [model]: PASS Stieltjes endpoints, log-shift change of variables, Fubini identity và hcdf giữ nguyên được soát — notes.md#38
+107. CHECK #105 [lean]: PASS independent 14 standard-only audits; integrated root 482/481 — notes.md#38
+108. PROVED: Actual unique highest extinction mark và explicit normalized-position/Gumbel joint limiting law; PPP convergence transfer OPEN — ultramath:smxq4hjji/m4
+109. CHECK #108 [model]: PASS order/injectivity, unique maximizer, exponential-to-Gumbel CDF và product rectangles được soát; không nhầm convergence — notes.md#39
+110. CHECK #108 [lean]: PASS independent 18 standard-only audits trong shared review phase5-m4-m5 — notes.md#39
+111. PROVED: Actual R20 first-step mixture, preparation moments/MGF và total variance; switched CDF/final R20 OPEN — ultramath:smxq4hjji/m5
+112. CHECK #111 [model]: PASS first-coordinate Bernoulli, zero branch atoms, moments/MGF và exact variance/coherent normalized limit inputs — notes.md#39
+113. CHECK #111 [lean]: PASS independent 13 standard-only audits; joint root với highest đạt 513/512 — notes.md#39
+114. PROVED: R16 actual mixed-Gumbel/joint MGF transforms và normalized w-weighted positional law; conditional Cox/triple convergence OPEN — ultramath:smxq4hjji/m7
+115. CHECK #114 [model]: PASS actual MGF substitution, positivity beta, positive-Z normalization cancellation và actual weighted weak-limit topology — notes.md#40
+116. CHECK #114 [lean]: PASS independent 13 standard-only audits; clean full DAG 526/525 — notes.md#40
+117. OPEN: Full dependent R10 với initial active set I và observed subset J⊆I riêng, giữ initial weight và argument 1 ngoài J — work/phase3.md
+118. TRIED #117: Restricted dependent R10 wrapper used selectedInitialWindow s with I=J, nên không cover arbitrary observed subset hay infinite-threshold initial labels — ultramath:smxq4hjji/m3
+- checkpoint after #118: progress

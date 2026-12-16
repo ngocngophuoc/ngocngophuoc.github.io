@@ -184,6 +184,140 @@ consider restructuring your `variable` declarations so that the variables are no
   omit [MeasurableSpace β] in theorem ...
 
 Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+BUILD Berw/TheoremCHighest
+Berw/TheoremCHighest.lean:119:0: warning: automatically included section variable(s) unused in theorem `Berw.highest_rescaledDeathValue`:
+  [Fintype ι]
+  [DecidableEq ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype ι] [DecidableEq ι] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+Berw/TheoremCHighest.lean:120:5: warning: Variable name `hξ` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hξ
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Berw/TheoremCHighest.lean:138:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+Berw/TheoremCHighest.lean:144:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+Berw/TheoremCHighest.lean:158:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+Berw/TheoremCHighest.lean:160:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+Berw/TheoremCHighest.lean:176:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+Berw/TheoremCHighest.lean:178:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+Berw/TheoremCHighest.lean:199:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+Berw/TheoremCHighest.lean:207:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+Berw/TheoremCHighest.lean:209:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+Berw/TheoremCHighest.lean:211:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+Berw/TheoremCHighest.lean:265:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+Berw/TheoremCHighest.lean:267:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+Berw/TheoremCHighest.lean:290:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+Berw/TheoremCHighest.lean:300:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+Berw/TheoremCHighest.lean:301:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
 BUILD Berw/Renewal
 Berw/Renewal.lean:69:6: warning: try 'simp' instead of 'simpa'
 
@@ -243,6 +377,7 @@ Note: This linter can be disabled with `set_option linter.style.haveILetI false`
 BUILD Berw/TheoremCStep1
 BUILD Berw/RandomWindow
 BUILD Berw/RandomWindowMixing
+BUILD Berw/RandomWindowGumbel
 BUILD Berw/ResidualStep2Complete
 Berw/ResidualStep2Complete.lean:153:18: warning: Variable name `hc` is not explicitly referenced.
 
@@ -701,6 +836,21 @@ The difference between `let` and `letI` is that `letI` inlines the value.
 But this is not relevant for proofs because of proof irrelevance.
 
 Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+BUILD Berw/R20FirstStep
+BUILD Berw/R16Cox
+'Berw.coxVoidProbability_eq_integral_mixedGumbelCDF' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.coxVoidProbability_eq_mittagLeffler' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.hasSum_coxVoidProbability' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.integral_weightedProfile' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.tendsto_weightedProfile' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.weightedProfile_smul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.normalize_nnreal_smul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.profileBeta_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.weightedProfile_fullLimit_normalize' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.ae_tendsto_normalizedWeightedEmpiricalMeasure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.coxJointCdfLaplace_eq_integral_mixedGumbelCDF' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.coxJointCdfLaplace_eq_mittagLeffler' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.hasSum_coxJointCdfLaplace' depends on axioms: [propext, Classical.choice, Quot.sound]
 BUILD Berw/TheoremACumulants
 Berw/TheoremACumulants.lean:66:12: warning: This simp argument is unused:
   one_div
@@ -1324,6 +1474,64 @@ BUILD Berw/Audit
 'Berw.R10.prod_Phi_observationTime_error' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Berw.R10.exists_uniform_observation_cutoffs' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Berw.R10.exists_uniform_prod_Phi_observationTime_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.standardGumbelCDF' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.tendsto_standardGumbelCDF_atBot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.tendsto_standardGumbelCDF_atTop' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.standardGumbelMeasure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.cdf_standardGumbelMeasure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.standardGumbelMeasure_real_Iic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.standardGumbelMeasure_add_log_real_Iic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.standardGumbelMeasure_randomWindowShift_real_Iic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.measurableSet_randomWindowAbsorptionEvent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.integral_randomWindowAbsorptionEvent_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.measurable_randomWindowLimitPair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.randomWindowLimitPair_real_prod_Iic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.randomWindowLimitPair_real_univ_prod_Iic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.tendsto_randomWindowLimitPair_cdf_tests' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.rescaledDeathTime_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.rescaledDeathTime_monotone' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.existsUnique_rescaledDeath_eq_absorption' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.existsUnique_highestRescaledDeath' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.highest_rescaledDeathValue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.isProbabilityMeasure_gumbelHeightMeasure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.expMeasure_Iic_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.ae_pos_expMeasure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.expMeasure_real_Ici_exp_neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.cdf_gumbelHeightMeasure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.gumbelHeightMeasure_real_Iic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.gumbelHeightMeasure_eq_standard_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.highestPointLaw_eq_standard_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.isProbabilityMeasure_highestPointLaw' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.normalize_measureReal_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.highestPointLaw_real_rectangle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.highestPointLaw_height_marginal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.highestPointLaw_height_cdf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.R20.map_initialStep_bernoulliFirstStepMeasure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.R20.probReal_initialStep_false' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.R20.map_bernoulliFirstStepMeasure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.R20.map_extendedLineStatistic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.R20.integral_bernoulliFirstStepMeasure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.R20.ae_tendsto_mixedNormalizedCount' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.R20.integral_mixedFullLimit_pow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.R20.integral_exp_mixedFullLimit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.R20.memLp_two_bernoulliFirstStepMeasure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.R20.variance_bernoulliFirstStepMeasure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.R20.variance_absorption_bernoulliFirstStep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.R20.r20_between_branch_coefficient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.R20.tendsto_normalized_variance_bernoulliFirstStep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.coxVoidProbability_eq_integral_mixedGumbelCDF' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.coxVoidProbability_eq_mittagLeffler' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.hasSum_coxVoidProbability' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.integral_weightedProfile' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.tendsto_weightedProfile' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.weightedProfile_smul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.normalize_nnreal_smul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.profileBeta_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.weightedProfile_fullLimit_normalize' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.ae_tendsto_normalizedWeightedEmpiricalMeasure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.coxJointCdfLaplace_eq_integral_mixedGumbelCDF' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.coxJointCdfLaplace_eq_mittagLeffler' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.hasSum_coxJointCdfLaplace' depends on axioms: [propext, Classical.choice, Quot.sound]
 BUILD Berw
 AUDIT Berw/Audit.lean
 'Berw.B_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
@@ -1808,6 +2016,64 @@ AUDIT Berw/Audit.lean
 'Berw.R10.prod_Phi_observationTime_error' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Berw.R10.exists_uniform_observation_cutoffs' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Berw.R10.exists_uniform_prod_Phi_observationTime_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.standardGumbelCDF' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.tendsto_standardGumbelCDF_atBot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.tendsto_standardGumbelCDF_atTop' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.standardGumbelMeasure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.cdf_standardGumbelMeasure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.standardGumbelMeasure_real_Iic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.standardGumbelMeasure_add_log_real_Iic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.standardGumbelMeasure_randomWindowShift_real_Iic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.measurableSet_randomWindowAbsorptionEvent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.integral_randomWindowAbsorptionEvent_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.measurable_randomWindowLimitPair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.randomWindowLimitPair_real_prod_Iic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.randomWindowLimitPair_real_univ_prod_Iic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.tendsto_randomWindowLimitPair_cdf_tests' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.rescaledDeathTime_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.rescaledDeathTime_monotone' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.existsUnique_rescaledDeath_eq_absorption' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.existsUnique_highestRescaledDeath' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.highest_rescaledDeathValue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.isProbabilityMeasure_gumbelHeightMeasure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.expMeasure_Iic_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.ae_pos_expMeasure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.expMeasure_real_Ici_exp_neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.cdf_gumbelHeightMeasure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.gumbelHeightMeasure_real_Iic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.gumbelHeightMeasure_eq_standard_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.highestPointLaw_eq_standard_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.isProbabilityMeasure_highestPointLaw' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.normalize_measureReal_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.highestPointLaw_real_rectangle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.highestPointLaw_height_marginal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.highestPointLaw_height_cdf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.R20.map_initialStep_bernoulliFirstStepMeasure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.R20.probReal_initialStep_false' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.R20.map_bernoulliFirstStepMeasure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.R20.map_extendedLineStatistic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.R20.integral_bernoulliFirstStepMeasure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.R20.ae_tendsto_mixedNormalizedCount' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.R20.integral_mixedFullLimit_pow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.R20.integral_exp_mixedFullLimit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.R20.memLp_two_bernoulliFirstStepMeasure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.R20.variance_bernoulliFirstStepMeasure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.R20.variance_absorption_bernoulliFirstStep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.R20.r20_between_branch_coefficient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.R20.tendsto_normalized_variance_bernoulliFirstStep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.coxVoidProbability_eq_integral_mixedGumbelCDF' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.coxVoidProbability_eq_mittagLeffler' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.hasSum_coxVoidProbability' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.integral_weightedProfile' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.tendsto_weightedProfile' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.weightedProfile_smul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.normalize_nnreal_smul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.profileBeta_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.weightedProfile_fullLimit_normalize' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.ae_tendsto_normalizedWeightedEmpiricalMeasure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.coxJointCdfLaplace_eq_integral_mixedGumbelCDF' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.coxJointCdfLaplace_eq_mittagLeffler' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.hasSum_coxJointCdfLaplace' depends on axioms: [propext, Classical.choice, Quot.sound]
 FORBIDDEN-TOKEN SCAN
 PASS: no sorry/admit/native_decide/axiom tokens in Lean sources
 PASS: clean build and axiom audit completed

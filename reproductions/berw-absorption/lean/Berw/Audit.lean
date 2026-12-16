@@ -20,6 +20,7 @@ import Berw.RenewalKernel
 import Berw.ResidualStep2Complete
 import Berw.TheoremCLaplace
 import Berw.RandomWindowMixing
+import Berw.RandomWindowGumbel
 import Berw.R8Activity
 import Berw.ActualActivity
 import Berw.PhiDenominator
@@ -31,6 +32,8 @@ import Berw.MultivariateObservation
 import Berw.TheoremACumulants
 import Berw.FullProfile
 import Berw.FullMGF
+import Berw.R20FirstStep
+import Berw.R16Cox
 import Berw.FullEmpirical
 import Berw.R18FullHistory
 import Berw.R8ActualLateMain
@@ -39,6 +42,7 @@ import Berw.R8Complete
 import Berw.TheoremCObservations
 import Berw.TheoremCStep1
 import Berw.TheoremCStep2
+import Berw.TheoremCHighest
 import Berw.R19TailMoments
 import Berw.External
 
@@ -535,3 +539,65 @@ import Berw.External
 #print axioms Berw.R10.prod_Phi_observationTime_error
 #print axioms Berw.R10.exists_uniform_observation_cutoffs
 #print axioms Berw.R10.exists_uniform_prod_Phi_observationTime_error
+
+#print axioms Berw.standardGumbelCDF
+#print axioms Berw.tendsto_standardGumbelCDF_atBot
+#print axioms Berw.tendsto_standardGumbelCDF_atTop
+#print axioms Berw.standardGumbelMeasure
+#print axioms Berw.cdf_standardGumbelMeasure
+#print axioms Berw.standardGumbelMeasure_real_Iic
+#print axioms Berw.standardGumbelMeasure_add_log_real_Iic
+#print axioms Berw.standardGumbelMeasure_randomWindowShift_real_Iic
+#print axioms Berw.measurableSet_randomWindowAbsorptionEvent
+#print axioms Berw.integral_randomWindowAbsorptionEvent_test
+#print axioms Berw.measurable_randomWindowLimitPair
+#print axioms Berw.randomWindowLimitPair_real_prod_Iic
+#print axioms Berw.randomWindowLimitPair_real_univ_prod_Iic
+#print axioms Berw.tendsto_randomWindowLimitPair_cdf_tests
+
+#print axioms Berw.rescaledDeathTime_injective
+#print axioms Berw.rescaledDeathTime_monotone
+#print axioms Berw.existsUnique_rescaledDeath_eq_absorption
+#print axioms Berw.existsUnique_highestRescaledDeath
+#print axioms Berw.highest_rescaledDeathValue
+#print axioms Berw.isProbabilityMeasure_gumbelHeightMeasure
+#print axioms Berw.expMeasure_Iic_zero
+#print axioms Berw.ae_pos_expMeasure
+#print axioms Berw.expMeasure_real_Ici_exp_neg
+#print axioms Berw.cdf_gumbelHeightMeasure
+#print axioms Berw.gumbelHeightMeasure_real_Iic
+#print axioms Berw.gumbelHeightMeasure_eq_standard_shift
+#print axioms Berw.highestPointLaw_eq_standard_shift
+#print axioms Berw.isProbabilityMeasure_highestPointLaw
+#print axioms Berw.normalize_measureReal_apply
+#print axioms Berw.highestPointLaw_real_rectangle
+#print axioms Berw.highestPointLaw_height_marginal
+#print axioms Berw.highestPointLaw_height_cdf
+
+#print axioms Berw.R20.map_initialStep_bernoulliFirstStepMeasure
+#print axioms Berw.R20.probReal_initialStep_false
+#print axioms Berw.R20.map_bernoulliFirstStepMeasure
+#print axioms Berw.R20.map_extendedLineStatistic
+#print axioms Berw.R20.integral_bernoulliFirstStepMeasure
+#print axioms Berw.R20.ae_tendsto_mixedNormalizedCount
+#print axioms Berw.R20.integral_mixedFullLimit_pow
+#print axioms Berw.R20.integral_exp_mixedFullLimit
+#print axioms Berw.R20.memLp_two_bernoulliFirstStepMeasure
+#print axioms Berw.R20.variance_bernoulliFirstStepMeasure
+#print axioms Berw.R20.variance_absorption_bernoulliFirstStep
+#print axioms Berw.R20.r20_between_branch_coefficient
+#print axioms Berw.R20.tendsto_normalized_variance_bernoulliFirstStep
+
+#print axioms Berw.coxVoidProbability_eq_integral_mixedGumbelCDF
+#print axioms Berw.coxVoidProbability_eq_mittagLeffler
+#print axioms Berw.hasSum_coxVoidProbability
+#print axioms Berw.integral_weightedProfile
+#print axioms Berw.tendsto_weightedProfile
+#print axioms Berw.weightedProfile_smul
+#print axioms Berw.normalize_nnreal_smul
+#print axioms Berw.profileBeta_pos
+#print axioms Berw.weightedProfile_fullLimit_normalize
+#print axioms Berw.ae_tendsto_normalizedWeightedEmpiricalMeasure
+#print axioms Berw.coxJointCdfLaplace_eq_integral_mixedGumbelCDF
+#print axioms Berw.coxJointCdfLaplace_eq_mittagLeffler
+#print axioms Berw.hasSum_coxJointCdfLaplace
