@@ -24,7 +24,7 @@ cd ../repro
 ./check.sh
 ```
 
-Exit code `0` của `check.sh` đồng nghĩa: clean rebuild thành công, audit `#print axioms` chạy được cho **938 axiom records (937 tên riêng biệt)**, và không có `sorry`/`admit`/`native_decide`/tiên đề riêng trong Lean source. Mọi record chỉ dùng `propext`, `Classical.choice`, `Quot.sound`. Trong giai đoạn campaign, lệnh này xếp hàng qua `flock` dùng chung để tránh quá tải 4 CPU.
+Exit code `0` của `check.sh` đồng nghĩa: clean rebuild thành công của **120 modules**, audit `#print axioms` chạy được cho **996 axiom records (995 tên riêng biệt)**, và không có `sorry`/`admit`/`native_decide`/tiên đề riêng trong Lean source. Mọi record chỉ dùng `propext`, `Classical.choice`, `Quot.sound`. Trong giai đoạn campaign, lệnh này xếp hàng qua `flock` dùng chung để tránh quá tải 4 CPU.
 
 ## Các module Lean
 
@@ -57,7 +57,10 @@ Exit code `0` của `check.sh` đồng nghĩa: clean rebuild thành công, audit
 | `Berw/MarkedPPP.lean`; `Berw/R16SpatialPPP.lean` | Per-height marked PPP targets, finite-intensity spatial PPP/Cox laws và exact void formulas |
 | `Berw/GlobalMarkedPPP.lean`; `Berw/R16GlobalCox.lean` | Global sigma-finite marked PPP/shared-history Cox laws |
 | `Berw/TheoremCVagueTightness.lean`; `Berw/TheoremCFiniteStaircase.lean`; `Berw/CompactMoments.lean` | Projective-vague tightness, signed staircases và joint Laplace convergence |
-| `Berw/TheoremCCompactLimit.lean`; `Berw/TheoremCVagueAssembly.lean` | Finite-tail/joint transforms và tight separating-Laplace weak assembly |
+| `Berw/TheoremCCompactLimit.lean`; `Berw/TheoremCVagueAssembly.lean`; `Berw/TheoremCLaplaceTopology.lean` | Finite-tail/joint transforms và tight separating-Laplace weak assembly, kể cả criterion không giả định Polish state |
+| `Berw/TheoremCHeightIntegral.lean`; `Berw/TheoremCPeriodicTails.lean`; `Berw/TheoremCSequenceApprox.lean` | Exact height-intensity/tail identities, periodic mesh bounds, actual finite-tail tightness/TID và count-tail diagonal approximation |
+| `Berw/TheoremCCompactTailPPP.lean`; `Berw/TheoremCActualGlobalLimit.lean`; `Berw/TheoremCGlobalVague.lean` | Actual joint finite-tail transforms tới global PPP và target vague-coordinate law với exact compact-support transform |
+| `Berw/R16ActualTailVectorLimit.lean`; `Berw/HighestSingleAtom.lean` | Actual R16 finite-tail vector distributional limits và degenerate one-atom highest-point stability |
 | `Berw/R16DisappearanceTransport.lean`; `Berw/R16SwitchedProfile.lean`; `R16ConditionalPackage.lean` | Actual switched disappearance, exact profiles/mass cutoffs và conditional Cox packages |
 | `Berw/R16ActualCoxTransport.lean`; `Berw/R16IntensityAlignment.lean`; `R16HighestTransfer.lean` | Conditional Cox/intensity và conditional highest/triple transfer |
 | `Berw/EarlyActivity.lean`; `Berw/R8ActualLate*.lean`; `Berw/R8Complete.lean`; `Berw/R10Dependent.lean` | Full actual dependent R8/R10 early/late activity và joint observation products |
@@ -91,6 +94,6 @@ Exit code `0` của `check.sh` đồng nghĩa: clean rebuild thành công, audit
 
 ## Giới hạn quan trọng
 
-Ba định lý chính A/B/C **chưa** được chứng minh toàn phần. R5, R7–R10, R13–R15, R17–R18 và R21–R23, R25–R27 đã đóng theo phạm vi nguồn. Global sigma-finite PPP/Cox, projective-vague tightness, joint Laplace infrastructure và conditional R16 transport đã được thêm vào clean audit. Theorem C vẫn thiếu arbitrary compact-support vague limit/highest transfer; R16 thiếu `hC` full conditional/unconditional limit và triple identification. B/R12/remaining moment packages vẫn `OPEN`.
+Ba định lý chính A/B/C **chưa** được chứng minh toàn phần. R5, R7–R10, R13–R15, R17–R18 và R21–R23, R25–R27 đã đóng theo phạm vi nguồn. Global sigma-finite PPP/Cox, projective-vague tightness, exact intensity/tail identities, actual finite-tail vector limits, global target coordinates và conditional R16 transport đã được thêm vào clean audit. Theorem C vẫn thiếu arbitrary compact-support sequence assembly, actual source-to-target vague limit và nondegenerate highest transfer; R16 thiếu `hC` full conditional/unconditional limit và triple identification. B/R12/remaining moment packages vẫn `OPEN`.
 
 Các checkpoint đã được push lên `ngocngophuoc/ngocngophuoc.github.io`, nhánh `main`, giữ nguyên website và lịch sử có sẵn. Chỉ các bản qua integration và audit mới được push.

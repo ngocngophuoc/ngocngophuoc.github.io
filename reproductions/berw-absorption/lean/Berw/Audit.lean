@@ -79,6 +79,15 @@ import Berw.R16VagueTightness
 import Berw.R16ConditionalPackage
 import Berw.R16IntensityAlignment
 import Berw.R16HighestTransfer
+import Berw.TheoremCHeightIntegral
+import Berw.TheoremCPeriodicTails
+import Berw.TheoremCCompactTailPPP
+import Berw.TheoremCActualGlobalLimit
+import Berw.TheoremCSequenceApprox
+import Berw.TheoremCLaplaceTopology
+import Berw.TheoremCGlobalVague
+import Berw.R16ActualTailVectorLimit
+import Berw.HighestSingleAtom
 import Berw.External
 
 #print axioms Berw.B_zero
@@ -1060,3 +1069,63 @@ import Berw.External
 #print axioms Berw.ae_sigmaFinitePPPLaw_ne_top
 #print axioms Berw.ae_theoremCGlobalPointProcess_ne_top_of_subset_Ioi
 #print axioms Berw.measurable_rescaledDeathTime_compactLimit
+
+-- Phase 8.1: tail approximations, global coordinates and highest-point stability.
+#print axioms Berw.measurable_markedTailTest_of_measurable
+#print axioms Berw.integral_theoremCUpperHeightMeasure_markedTailTest
+#print axioms Berw.integral_theoremCIntensityAbove_markedTailTest
+#print axioms Berw.integral_theoremCIntensity_markedTailTest
+#print axioms Berw.abs_exp_neg_sub_exp_neg_le_of_nonneg
+#print axioms Berw.integral_disappearancePointMeasure_weightedStrictTailIndicator
+#print axioms Berw.integral_disappearancePointMeasure_strictTailIndicator
+#print axioms Berw.integral_disappearancePointMeasure_tailStaircase_eq_tailSums
+#print axioms Berw.step2Threshold_mono
+#print axioms Berw.marksAbove_step2Threshold_subset
+#print axioms Berw.card_marksAbove_step2Threshold_le_zero
+#print axioms Berw.integral_disappearancePointMeasure_nonneg_of_nonneg
+#print axioms Berw.abs_exp_neg_integral_sub_exp_neg_integral_le_card
+#print axioms Berw.exists_tendsto_joint_selectedThreshold_markedLaplace_to_global
+#print axioms Berw.integral_map_restrict_theoremCGlobalPointProcess_integer_joint_tail_full
+#print axioms Berw.integral_map_restrict_theoremCGlobalPointProcess_integer_joint_tail
+#print axioms Berw.integral_sigmaFinitePPPInitialLaw_exp_markedTailLintegralPPP_sum
+#print axioms Berw.integral_theoremCGlobalPointProcess_markedTailTest_for_ppp
+#print axioms Berw.integral_map_restrict_theoremCGlobalPointProcess_integer_joint_tail_actual
+#print axioms Berw.exists_tendsto_joint_selectedThreshold_markedLaplace_global
+#print axioms Berw.isTightMeasureSet_actualTailVector_sequence
+#print axioms Berw.lambda_unique_of_roots_sequence
+#print axioms Berw.tendstoInDistribution_actualTailVector_sequence
+#print axioms Berw.abs_integral_exp_neg_sub_le_count_tail
+#print axioms Berw.integrable_exp_neg_of_measurable_nonneg
+#print axioms Berw.dist_exp_neg_le_dist_of_nonneg
+#print axioms Berw.tendsto_integral_exp_neg_of_count_tail_approx
+#print axioms Berw.ProbabilityMeasure.tendsto_of_tight_of_separatesPoints_of_unique
+#print axioms Berw.integral_laplaceAlgebra_eq_of_generators
+#print axioms Berw.ProbabilityMeasure.tendsto_of_tight_of_laplace_of_unique
+#print axioms Berw.dist_integral_mulExpNegMulSq_comp_le_of_tight
+#print axioms Berw.ext_of_forall_mem_subalgebra_integral_eq_of_tight
+#print axioms Berw.laplaceSubalgebra_separatesPoints
+#print axioms Berw.ProbabilityMeasure.isTightMeasureSet_singleton_of_tendsto_of_tight
+#print axioms Berw.ProbabilityMeasure.tendsto_of_tight_of_laplace_of_tight
+#print axioms Berw.finiteMeasureRestrict
+#print axioms Berw.measurable_finiteMeasureRestrict
+#print axioms Berw.measurable_vagueIntegral
+#print axioms Berw.measurable_exp_neg_vagueIntegral
+#print axioms Berw.integral_map_exp_neg_vagueIntegral
+#print axioms Berw.globalVagueCoordinates
+#print axioms Berw.measurable_globalVagueCoordinates
+#print axioms Berw.theoremCGlobalVagueLaw
+#print axioms Berw.vagueIntegral_vagueOfFiniteMeasure_comp_openOnePoint
+#print axioms Berw.map_eval_theoremCGlobalVagueLaw_integer
+#print axioms Berw.integral_eval_theoremCGlobalVagueLaw_integer_exp_neg
+#print axioms Berw.integral_theoremCGlobalVagueLaw_exp_neg_eq_global
+#print axioms Berw.integral_theoremCGlobalVagueLaw_exp_neg
+#print axioms Berw.integral_r16PointProcessAbove_exp_tailLintegral_sum
+#print axioms Berw.integral_r16IntensityAbove_markedTailTest
+#print axioms Berw.integral_r16UpperHeight_markedTailTest
+#print axioms Berw.isTightMeasureSet_r16ActualTailVector_of_root
+#print axioms Berw.tendstoInDistribution_r16SelectedTailVector
+#print axioms Berw.exists_lambda_ae_tendstoInDistribution_switchedTailVector
+#print axioms Berw.exists_eventually_single_point_of_tendsto_restrict_dirac
+#print axioms Berw.exists_tendsto_selectedHighestPoint_of_tendsto_upper_dirac
+#print axioms Berw.exists_tendsto_selectedHighestDisappearance_of_tendsto_upper_dirac
+#print axioms Berw.exists_tendsto_realHighestDisappearancePair_of_tendsto_upper_dirac

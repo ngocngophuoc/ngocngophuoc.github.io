@@ -199,3 +199,18 @@ Seven directions of `smxqbfyb1` were accepted after independent source proof rev
 Integration renamed only cross-module identifiers: `measurable_familyDeath_compactLimit`, `measurable_rescaledDeathTime_compactLimit`, `measurable_familyDeath_giry`, and `r16TransportWindowMeasurableSpace`; standalone imports received `Berw.` prefixes. All statement content is retained. A combined build and the complete clean 111-module rebuild passed with **938 records over 937 distinct declarations**, all standard-only, and the forbidden-token scan passes.
 
 The abandoned m5 latest file is deliberately excluded as a completed compact-support theorem: height-intensity evaluation and unknown-constant errors remain in its log. Arbitrary discontinuous compact-test convergence, full vague weak convergence, R16 `hC` and its actual spatial/triple limit remain open. No main A/B/C package is complete.
+
+
+## Phase 8.1: finite-tail limits, target coordinates and stability components
+
+Six accepted modules were integrated from `smxqdtfsz`: `TheoremCHeightIntegral`, `TheoremCPeriodicTails`, `TheoremCCompactTailPPP`, `TheoremCActualGlobalLimit`, `R16ActualTailVectorLimit` and `HighestSingleAtom`. Their scope is respectively exact height/intensity evaluation; deterministic periodic-tail perturbations; actual joint finite-tail transforms to the global PPP; genuine actual selected/switched finite-tail vector distributional limits; and one-atom highest-point stability. None is promoted to the full arbitrary compact-support, vague, unconditional Cox or nondegenerate highest theorem.
+
+The coordinator then independently compiled and source-audited the three previously unverified candidate files before integrating them:
+
+- `TheoremCSequenceApprox` (m3): all-index actual finite-tail tightness, actual vector convergence in distribution from the explicit target Laplace/profile premises, and general count-tail diagonal Laplace approximation. It does **not** prove an arbitrary compact-support limit.
+- `TheoremCLaplaceTopology` (m8): genuine tight Laplace-to-weak convergence under `T2Space`, `BorelSpace`, `HasOuterApproxClosed`, source/limit tightness and separating additive continuous tests. No `PolishSpace` premise is hidden in the final criterion. Supplying the source-state structure and test representation remains open.
+- `TheoremCGlobalVague` (m4): measurable finite restrictions, the constructed global target law in projective vague coordinates, exact integer marginals and compact-support target Laplace identities. It does **not** assert source-to-target vague convergence.
+
+Only the two standalone imports in `TheoremCActualGlobalLimit` required `Berw.` prefixes; the other accepted/candidate files were integrated byte-identically. The combined dependency-order check covers 120 modules with no internal ordering errors. The central audit now lists 996 records over 995 distinct declarations (the sole duplicate remains `Berw.B_le_inv_one_sub`). All records use only `propext`, `Classical.choice`, `Quot.sound`, and the clean build/forbidden-token scan passes.
+
+The arbitrary nonnegative compact-support sequence limit, actual source-to-target vague convergence, full R16 `hC` and its spatial/triple law, and nondegenerate highest-point transfer remain explicitly open. No manuscript error was confirmed in these reviews, and no main A/B/C package is complete.

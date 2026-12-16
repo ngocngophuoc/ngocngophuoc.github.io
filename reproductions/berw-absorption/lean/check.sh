@@ -123,6 +123,15 @@ modules=(
   Berw/R16ConditionalPackage
   Berw/R16IntensityAlignment
   Berw/R16HighestTransfer
+  Berw/TheoremCHeightIntegral
+  Berw/TheoremCPeriodicTails
+  Berw/TheoremCCompactTailPPP
+  Berw/TheoremCActualGlobalLimit
+  Berw/TheoremCSequenceApprox
+  Berw/TheoremCLaplaceTopology
+  Berw/TheoremCGlobalVague
+  Berw/R16ActualTailVectorLimit
+  Berw/HighestSingleAtom
   Berw/External
   Berw/Audit
   Berw

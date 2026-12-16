@@ -1012,3 +1012,97 @@
 'Berw.ae_sigmaFinitePPPLaw_ne_top' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Berw.ae_theoremCGlobalPointProcess_ne_top_of_subset_Ioi' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Berw.measurable_rescaledDeathTime_compactLimit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.measurable_markedTailTest_of_measurable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.integral_theoremCUpperHeightMeasure_markedTailTest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.integral_theoremCIntensityAbove_markedTailTest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.integral_theoremCIntensity_markedTailTest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.abs_exp_neg_sub_exp_neg_le_of_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.integral_disappearancePointMeasure_weightedStrictTailIndicator' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Berw.integral_disappearancePointMeasure_strictTailIndicator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.integral_disappearancePointMeasure_tailStaircase_eq_tailSums' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Berw.step2Threshold_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.marksAbove_step2Threshold_subset' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.card_marksAbove_step2Threshold_le_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.integral_disappearancePointMeasure_nonneg_of_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.abs_exp_neg_integral_sub_exp_neg_integral_le_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.exists_tendsto_joint_selectedThreshold_markedLaplace_to_global' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Berw.integral_map_restrict_theoremCGlobalPointProcess_integer_joint_tail_full' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Berw.integral_map_restrict_theoremCGlobalPointProcess_integer_joint_tail' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Berw.integral_sigmaFinitePPPInitialLaw_exp_markedTailLintegralPPP_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Berw.integral_theoremCGlobalPointProcess_markedTailTest_for_ppp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Berw.integral_map_restrict_theoremCGlobalPointProcess_integer_joint_tail_actual' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Berw.exists_tendsto_joint_selectedThreshold_markedLaplace_global' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Berw.isTightMeasureSet_actualTailVector_sequence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.lambda_unique_of_roots_sequence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.tendstoInDistribution_actualTailVector_sequence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.abs_integral_exp_neg_sub_le_count_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.integrable_exp_neg_of_measurable_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.dist_exp_neg_le_dist_of_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.tendsto_integral_exp_neg_of_count_tail_approx' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.ProbabilityMeasure.tendsto_of_tight_of_separatesPoints_of_unique' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Berw.integral_laplaceAlgebra_eq_of_generators' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.ProbabilityMeasure.tendsto_of_tight_of_laplace_of_unique' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Berw.dist_integral_mulExpNegMulSq_comp_le_of_tight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.ext_of_forall_mem_subalgebra_integral_eq_of_tight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.laplaceSubalgebra_separatesPoints' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.ProbabilityMeasure.isTightMeasureSet_singleton_of_tendsto_of_tight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Berw.ProbabilityMeasure.tendsto_of_tight_of_laplace_of_tight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Berw.finiteMeasureRestrict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.measurable_finiteMeasureRestrict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.measurable_vagueIntegral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.measurable_exp_neg_vagueIntegral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.integral_map_exp_neg_vagueIntegral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.globalVagueCoordinates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.measurable_globalVagueCoordinates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.theoremCGlobalVagueLaw' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.vagueIntegral_vagueOfFiniteMeasure_comp_openOnePoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.map_eval_theoremCGlobalVagueLaw_integer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.integral_eval_theoremCGlobalVagueLaw_integer_exp_neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.integral_theoremCGlobalVagueLaw_exp_neg_eq_global' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.integral_theoremCGlobalVagueLaw_exp_neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.integral_r16PointProcessAbove_exp_tailLintegral_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.integral_r16IntensityAbove_markedTailTest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.integral_r16UpperHeight_markedTailTest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.isTightMeasureSet_r16ActualTailVector_of_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.tendstoInDistribution_r16SelectedTailVector' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.exists_lambda_ae_tendstoInDistribution_switchedTailVector' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Berw.exists_eventually_single_point_of_tendsto_restrict_dirac' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Berw.exists_tendsto_selectedHighestPoint_of_tendsto_upper_dirac' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Berw.exists_tendsto_selectedHighestDisappearance_of_tendsto_upper_dirac' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Berw.exists_tendsto_realHighestDisappearancePair_of_tendsto_upper_dirac' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -226,3 +226,26 @@
 192. CHECK #184 [lean]: PASS complete clean 111-module DAG: 938 records/937 standard-only declarations and forbidden scan, including global marked PPP and compatible transport — notes.md#72
 193. CHECK #189 [lean]: PASS conditional R16 transport and compatibility within same clean DAG; no duplicate familyDeath/rescaledDeathTime/module prefix errors — notes.md#72
 - checkpoint after #193: stalled 1
+194. PROVED: Exact upper-height and full-intensity marked-tail Laplace identities with discontinuous strict indicators and Fubini; downstream compact-support/vague/R16 remains open, by #172 — notes.md#73
+195. CHECK #194 [lean]: PASS independent rebuild and four standard-only axiom records for TheoremCHeightIntegral; checked withDensity/strict-tail/cutoff calculations — notes.md#73
+- checkpoint after #195: progress
+196. PROVED: Deterministic periodic-tail inputs: exact separate tail sums, monotone mesh counts and actual Laplace ε·card perturbation bound; arbitrary sequence/vague/R16 remains open — notes.md#75
+197. CHECK #196 [lean]: PASS independent rebuild and nine standard-only axiom records for periodic tails; checked strict sets, count domination and approximation — notes.md#75
+- checkpoint after #197: progress
+198. PROVED: Actual R16 finite-tail vector distributional convergence to the correct upper PPP, jointly tight with exact target transforms and AE switched-history version; full compact-support/hC/global/triple remains open, by #122 #189 — notes.md#76
+199. CHECK #198 [lean]: PASS independent build and six principal standard-only audits; checked actual vector tightness, target joint transform and both TID statements — notes.md#76
+- checkpoint after #199: progress
+200. PROVED: Actual joint finite-tail transform to genuine global PPP with exact combined-tail integer/projective identity using accepted height evaluation; arbitrary discontinuous compact/vague/R16 remains open, by #194 — notes.md#77
+201. CHECK #200 [lean]: PASS independent build on height input plus both member modules; all public audits standard-only and no placeholders — notes.md#77
+202. PROVED: One-atom upper-cutoff/highest-pair stability with exact labelled singleton identification and actual finite-height pair; nondegenerate vague/highest/R16 premise remains open, by #176 — notes.md#78
+203. CHECK #202 [lean]: PASS independent build and four standard-only axiom records for HighestSingleAtom; checked mass-one uniqueness and strict highest selection — notes.md#78
+- checkpoint after #203: progress
+204. PROVED: Actual finite-tail vector tightness and distributional convergence from explicit target Laplace/profile premises, plus count-tail diagonal Laplace approximation; arbitrary compact-support assembly remains open — notes.md#79
+205. CHECK #204 [lean]: PASS: coordinator independently compiled and source-read TheoremCSequenceApprox; seven standard-only records, all-index tightness, hZlap/hprofile premises and diagonal error bounds checked — notes.md#79
+206. PROVED: Tight separating Laplace weak convergence without a Polish premise using T2, Borel, HasOuterApproxClosed and source/target tightness; vague-state instantiation remains open — notes.md#80
+207. CHECK #206 [lean]: PASS: eight independent standard-only audits and source review of cluster tightness, tight-pair extensionality and final T2/Borel/HasOuterApproxClosed statement — notes.md#80
+208. PROVED: Measurable global target vague coordinates, exact integer marginals and compact-support target Laplace identities; no source-to-target convergence is asserted — notes.md#81
+209. CHECK #208 [lean]: PASS: thirteen independent standard-only audits; finite-restriction fallback, AE local finiteness, target maps and exact transform formulas checked — notes.md#81
+210. PROVED: Integrated Phase-8.1 finite-tail, target-coordinate, topology and one-atom stability package at its stated scope from #194 #196 #198 #200 #202 #204 #206 #208; arbitrary compact-support, actual vague, full hC and nondegenerate highest remain open — notes.md#82
+211. CHECK #210 [lean]: PASS: clean 120-module common DAG and central audit exactly matched 996 records over 995 names, all standard-only, all 58 new records present, dependency ordering and forbidden-token scan passed — notes.md#82
+- checkpoint after #211: progress

@@ -2,7 +2,7 @@
 
 ## Completed source result IDs and audit
 
-The clean 111-module DAG has **938 axiom records over 937 distinct declarations**, all depending only on `propext`, `Classical.choice`, and `Quot.sound`. The full `check.sh` run passed with no forbidden placeholders or project axioms; `External.lean` remains empty.
+The clean 120-module DAG has **996 axiom records over 995 distinct declarations**, all depending only on `propext`, `Classical.choice`, and `Quot.sound`. The full `check.sh` run passed with no forbidden placeholders or project axioms; `External.lean` remains empty.
 
 Complete IDs:
 
@@ -27,12 +27,16 @@ R1 alone remains wholly unformalized. No main Theorem A/B/C package is complete,
 - **Global R16 Cox construction:** `r16GlobalCoxKernel` uses one shared full-history `coxCountRate` in every finite component and mixes by `fullMeasure`. Exact finite/compact-region voids, positive-rate whole vacancy zero, top-null and the normalized/unnormalized profile identity are proved. Compact Laplace/projective uniqueness/local-finiteness and transport convergence remain separate.
 - **R16 transport layer:** exact selected-window/profile identities, AE profile/mass cutoffs, AE vague-coordinate tightness, joint finite-tail transforms, common-root packaging, conditional disappearance-to-Cox transport and conditional highest/triple transfer are proved. Their `hC` input—the arbitrary compact-test/full-vague limit—is still explicit and open.
 - **Compatibility:** all standalone transport imports have proper `Berw.` prefixes. `measurable_familyDeath_compactLimit`, `measurable_rescaledDeathTime_compactLimit`, `measurable_familyDeath_giry` and `r16TransportWindowMeasurableSpace` resolve cross-module name collisions without changing proof statements. No siblings or existing accepted APIs are conflated.
+- **Exact Phase-8.1 tail identities and transforms:** `TheoremCHeightIntegral` discharges the former upper-height/full-intensity evaluation gap; `TheoremCPeriodicTails` proves strict-tail decompositions and count perturbations; `TheoremCCompactTailPPP`/`TheoremCActualGlobalLimit` prove actual joint finite-tail transforms to the genuine global PPP. These do not assemble an arbitrary compact-support sequence limit.
+- **Actual finite-tail laws:** `TheoremCSequenceApprox` proves all-index actual tail-vector tightness, actual vector convergence in distribution from its explicit target-Laplace/profile premises, and a count-tail diagonal approximation. `R16ActualTailVectorLimit` proves selected finite-tail vector convergence and an AE switched-history version to the upper PPP target. These are genuine distributional finite-tail results, not full vague or Cox convergence.
+- **Topology and target coordinates:** `TheoremCLaplaceTopology` proves tight Laplace-to-weak convergence without a Polish premise, retaining `T2Space`, `BorelSpace`, `HasOuterApproxClosed`, both tightness assumptions and separating additive tests. `TheoremCGlobalVague` constructs the target coordinate law and exact integer/compact-support transforms only; it never asserts actual source-to-target convergence.
+- **One-atom stability:** `HighestSingleAtom` proves label-preserving eventual singleton stabilization under Dirac restriction limits and the induced finite-height highest-pair statement. It is not a general nondegenerate vague-to-highest proof.
 
-## d4 remains explicitly open
+## Arbitrary compact-support assembly remains explicitly open
 
-The Phase-8 direction for arbitrary compact-support nonnegative tests ended without a solution. The abandoned `TheoremCCompactLimit.lean` still has errors in height-intensity evaluation (including `Measure.restrict_withDensity` and two unsolved integral goals). It is not imported as a completed convergence theorem. The separate `CompactMoments.lean` is valid. The older finite-tail/joint-limit compatibility module used by R16 transport is included at its proved scope.
+The abandoned closing `TheoremCCompactLimit.lean` is still excluded. Its height-intensity prerequisite has now been proved independently in `TheoremCHeightIntegral`, and the accepted finite-tail/global modules use that proof. No arbitrary nonnegative compact-support theorem was recovered from the abandoned file.
 
-The remaining work is to repair exact upper-height/intensity identities, finish arbitrary discontinuous-staircase/complement/tight-count assembly, identify the final vague state and global target, and only then claim Theorem C vague convergence and R16 spatial convergence.
+The remaining work is to finish arbitrary discontinuous-staircase/complement/tight-count and weak-positional-profile assembly, identify or instantiate the final vague-state structure, prove convergence of the actual disappearance sequence to the constructed target, and only then claim Theorem C vague convergence and R16 spatial convergence.
 
 ## Next exact targets
 
