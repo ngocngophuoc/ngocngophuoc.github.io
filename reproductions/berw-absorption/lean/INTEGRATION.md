@@ -49,3 +49,19 @@ Current measured audit: **279 records / 278 distinct declarations**. The eight p
 ## Phase 3: ionescu–Tulcea trajectory and activity moments
 
 `ActualActivity.lean` lifts finite PMF updates into a genuinely filtered parent-choice process (`Kernel.traj`), proves exact conditional slot laws and arbitrary-test marginals, then derives summable expected activity from the deterministic lifetime budget. Its final R17 statement includes only the deterministic initial window and `0<p<1`; `hAsum` and conditional update hypotheses are discharged. The proposal also records the valuation that the normalized empirical profile limit remains open. The root DAG now has 302 axiom records over 301 distinct names.
+
+
+## Phase 3: full R7, full multivariate R5 and Gamma cumulants
+
+Integrated byte-identical accepted sources `smxq0kvjc/m7/Dsharp.lean`, `m5/MultivariateObservation.lean` and `m1/TheoremACumulants.lean`; their imports already used the proper root form. All 26 principal declarations were added to `Berw/Audit.lean`. Clean job `jmxq20szc` rebuilt the whole DAG and passed the forbidden scan: **328 records / 327 distinct names**, with only standard axioms.
+
+R7 is now complete: the sharp relative `D_n(j)` and literal `1+e` version of `eq:Dsharp` preserve `(1-z)^2`, use the `p²/8` rate and discharge both roots. R5 is also complete for arbitrary distinct deadlines on the actual joint observation trajectory. The Gamma calculation supplies two logarithmic derivatives for R19 but does not prove probabilistic convergence. Theorems A/B/C remain open.
+
+
+## Phase 3: actual canonical paths and analytic R19
+
+Accepted `smxq0kvjc/m2` and `m8` after independent source review and rebuild job `jmxq229mn`. Integrated `TheoremCProcess.lean`, `TheoremCObservations.lean` and `R19TailMoments.lean`; the two standalone observation imports received `Berw.` prefixes, with no statement changes. Nineteen path/extinction declarations and nine tail/moment declarations were added to the central audit.
+
+`berwPathMeasure` is the actual `Window.step` Ionescu–Tulcea law. The new results identify exact observation and joint-extinction laws and prove the deterministic unique last label at positive absorption. They do not prove R10, PPP/vague convergence or the limiting highest-point law. The R19 results derive uniform MGF/moment bounds, UI and MGF convergence from exactly the eventual R18 tail; actual BERW R18 remains open.
+
+The final clean combined build exited 0 and passed the forbidden scan. Measured audit: **356 records / 355 distinct declarations**, all using only `propext`, `Classical.choice`, and `Quot.sound`. No external axioms were introduced.

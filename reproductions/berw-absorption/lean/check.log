@@ -27,7 +27,7 @@ Berw/FamilyMoments.lean:198:41: warning: Used `tac1 <;> tac2` where `(tac1; tac2
 
 Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
 BUILD Berw/PolynomialComparison
-Berw/PolynomialComparison.lean:25:4: warning: Try this:
+Berw/PolynomialComparison.lean:25:4: warning: Try this: 
   haveI̵
 
 The goal is a proposition, so `have` is preferred over `haveI`.
@@ -106,6 +106,71 @@ Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus fa
 Berw/TrajectorySecondMoment.lean:356:20: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
 
 Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+BUILD Berw/MultivariateObservation
+Berw/MultivariateObservation.lean:163:4: warning: `Fin.coe_castSucc` has been deprecated: Use `Fin.val_castSucc` instead
+Berw/MultivariateObservation.lean:282:13: warning: This simp argument is unused:
+  labelRemaining
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [h]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Berw/MultivariateObservation.lean:301:13: warning: This simp argument is unused:
+  labelRemaining
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [h]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Berw/MultivariateObservation.lean:320:13: warning: This simp argument is unused:
+  labelReduced
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [h]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Berw/MultivariateObservation.lean:532:10: warning: `MeasureTheory.integral_finset_sum` has been deprecated: Use `MeasureTheory.integral_finsetSum` instead
+Berw/MultivariateObservation.lean:623:5: warning: Variable name `hz₀` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hz₀
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Berw/MultivariateObservation.lean:623:26: warning: Variable name `hz₁` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hz₁
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+BUILD Berw/TheoremCProcess
+BUILD Berw/TheoremCObservations
+Berw/TheoremCObservations.lean:47:0: warning: automatically included section variable(s) unused in theorem `Berw.pathObservationState_zero`:
+  [Fintype ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype ι] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+Berw/TheoremCObservations.lean:56:0: warning: automatically included section variable(s) unused in theorem `Berw.pathObservationState_succ`:
+  [Fintype ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype ι] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+Berw/TheoremCObservations.lean:192:61: warning: This simp argument is unused:
+  hnlt
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [pathObservationState, prefixObservationState, heq]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Berw/TheoremCObservations.lean:257:13: warning: `Set.setOf_forall` has been deprecated: Use `Set.ofPred_forall` instead
+Berw/TheoremCObservations.lean:284:4: warning: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
 BUILD Berw/Renewal
 Berw/Renewal.lean:69:6: warning: try 'simp' instead of 'simpa'
 
@@ -136,9 +201,9 @@ BUILD Berw/RenewalKernel
 BUILD Berw/TheoremCLaplace
 Try this:
   [apply] ring_nf
-
+  
   The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
-
+    
   Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
 Berw/TheoremCLaplace.lean:29:37: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
 
@@ -146,7 +211,7 @@ Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus fa
 Berw/TheoremCLaplace.lean:45:37: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
 
 Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
-Berw/TheoremCLaplace.lean:359:4: warning: Try this:
+Berw/TheoremCLaplace.lean:359:4: warning: Try this: 
   letI̵
 
 The goal is a proposition, so `let` is preferred over `letI`.
@@ -154,7 +219,7 @@ The difference between `let` and `letI` is that `letI` inlines the value.
 But this is not relevant for proofs because of proof irrelevance.
 
 Note: This linter can be disabled with `set_option linter.style.haveILetI false`
-Berw/TheoremCLaplace.lean:380:2: warning: Try this:
+Berw/TheoremCLaplace.lean:380:2: warning: Try this: 
   letI̵
 
 The goal is a proposition, so `let` is preferred over `letI`.
@@ -249,15 +314,15 @@ BUILD Berw/Lambda
 BUILD Berw/Approximations
 Try this:
   [apply] ring_nf
-
+  
   The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
-
+    
   Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
 Try this:
   [apply] ring_nf
-
+  
   The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
-
+    
   Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
 BUILD Berw/Dupper
 BUILD Berw/GlobalAbsorption
@@ -269,6 +334,30 @@ Berw/GlobalAbsorption.lean:267:6: warning: try 'simp' instead of 'simpa'
 Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
 BUILD Berw/RenewalTail
 BUILD Berw/PhiDenominator
+BUILD Berw/Dsharp
+Berw/Dsharp.lean:31:37: warning: Variable name `hp` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hp
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Berw/Dsharp.lean:297:4: warning: Unused tactic linter: `change
+  r ^ n * (∑ l ∈ Finset.range j, (r ^ l)⁻¹ * tiltedRenewal (p / (m : ℝ)) m r ((n : ℤ) - l)) - r ^ n * (a * S) =
+    _` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Berw/Dsharp.lean:386:31: warning: Variable name `hS` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hS
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Berw/Dsharp.lean:439:18: warning: Variable name `hp1` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hp1
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
 BUILD Berw/R8Activity
 Berw/R8Activity.lean:23:13: warning: Variable name `hs` is not explicitly referenced.
 
@@ -371,6 +460,145 @@ BUILD Berw/ActualActivity
 BUILD Berw/Initial
 BUILD Berw/MittagLeffler
 BUILD Berw/GammaRatio
+BUILD Berw/TheoremACumulants
+Berw/TheoremACumulants.lean:66:12: warning: This simp argument is unused:
+  one_div
+
+Hint: Omit it from the simp argument list.
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+Berw/TheoremACumulants.lean:332:43: warning: This simp argument is unused:
+  logGammaCorrection
+
+Hint: Omit it from the simp argument list.
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Berw/TheoremACumulants.lean:322:14: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+Berw/TheoremACumulants.lean:327:37: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+Berw/TheoremACumulants.lean:332:33: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+Berw/TheoremACumulants.lean:343:4: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Berw/TheoremACumulants.lean:341:14: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+Berw/TheoremACumulants.lean:343:4: warning: Unused tactic linter: `simp [logGammaSeries]` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Berw/TheoremACumulants.lean:373:50: warning: This simp argument is unused:
+  Nat.cast_add
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [logGammaSeriesCurvature, add_zero, Nat.cast_one]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Berw/TheoremACumulants.lean:373:64: warning: This simp argument is unused:
+  Nat.cast_one
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [logGammaSeriesCurvature, add_zero, Nat.cast_add]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Berw/TheoremACumulants.lean:391:64: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Berw/TheoremACumulants.lean:391:47: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+Berw/TheoremACumulants.lean:391:64: warning: Unused tactic linter: `ring` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+Berw/TheoremACumulants.lean:466:31: warning: This simp argument is unused:
+  Function.comp_def
+
+Hint: Omit it from the simp argument list.
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Berw/TheoremACumulants.lean:466:54: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Berw/TheoremACumulants.lean:466:21: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+Berw/TheoremACumulants.lean:466:54: warning: Unused tactic linter: `ring` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Berw/TheoremACumulants.lean:475:31: warning: This simp argument is unused:
+  Function.comp_def
+
+Hint: Omit it from the simp argument list.
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Berw/TheoremACumulants.lean:475:21: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+Berw/TheoremACumulants.lean:475:50: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+Berw/TheoremACumulants.lean:491:4: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Berw/TheoremACumulants.lean:491:51: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Berw/TheoremACumulants.lean:491:4: warning: Unused tactic linter: `simp [theoremALogMGF, theoremALogMGFDeriv]` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Berw/TheoremACumulants.lean:491:51: warning: Unused tactic linter: `ring` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Berw/TheoremACumulants.lean:514:33: warning: This simp argument is unused:
+  Function.comp_def
+
+Hint: Omit it from the simp argument list.
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Berw/TheoremACumulants.lean:518:33: warning: This simp argument is unused:
+  Function.comp_def
+
+Hint: Omit it from the simp argument list.
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Berw/TheoremACumulants.lean:514:23: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+Berw/TheoremACumulants.lean:514:52: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+Berw/TheoremACumulants.lean:518:23: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+Berw/TheoremACumulants.lean:518:52: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+Berw/TheoremACumulants.lean:527:26: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+BUILD Berw/R19TailMoments
 BUILD Berw/External
 BUILD Berw/Audit
 'Berw.B_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
@@ -685,6 +913,60 @@ BUILD Berw/Audit
 'Berw.binaryWindow_advance' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Berw.condExp_pathBirth' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Berw.actual_activity_mean_variance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.residualMu_tiltedInterarrival' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.stationary_tilted_sum_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.neg_log_p_le_tiltRoot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.D_sub_discrete_main_abs_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.discrete_main_sub_continuous_main_abs_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.D_sub_sharp_main_abs_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.one_sub_Phi_limit_sharp_factor_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.exists_relative_error_of_abs_sub_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.one_sub_Phi_Dsharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.exists_one_sub_Phi_Dsharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.familyCount_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.pastObservationProduct_recordCounts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.independentRemaining_advance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.integral_newbornProduct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.observationFunctional_conditional_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.observationTrajectoryProduct_step_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.observationFunctional_at_horizon' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.observationTrajectory_pgf_comparison' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.observationTrajectory_map_fst' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.integral_observationActivity_sq_original' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.trajectory_multivariate_pgf_comparison' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.logGammaSeriesPartial_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.logGammaCorrection_eq_series' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.hasDerivAt_deriv_logGammaCorrection_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.theoremA_cumulants' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.theoremA_limitingMGF_cumulants' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.familyCount_eq_zero_of_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.familyDeath_le_nat_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.absorptionTime_le_nat_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.absorptionTime_eq_maxFamilyDeath' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.occupancy_eq_one_of_absorptionTime_eq_succ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.existsUnique_familyDeath_eq_absorptionTime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.ae_isBERWPath_berwPathMeasure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.berwPathMeasure_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.berwPathMeasure_succ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.berwPathMeasure_marginal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.integral_disappearancePointMeasure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.berwPathMeasure_observation_succ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.trajectory_toMeasure_bind_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.berwPathMeasure_observation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.observedProduct_on_path' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.berwPathMeasure_integral_jointProduct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.berwPathMeasure_multivariate_pgf_comparison' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.berwPathMeasure_jointExtinction_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.berwPathMeasure_jointExtinction_comparison' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.integrable_and_integral_exp_abs_le_of_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.integrable_exp_mul_and_mgf_le_of_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.uniform_mgf_le_of_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.uniform_rpow_abs_moment_of_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.uniformIntegrable_rpow_abs_of_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.exp_tail_limit_of_tendstoInDistribution' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.mgf_sub_integral_expClamp_le_of_exp_abs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.tendsto_mgf_of_tendstoInDistribution_of_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.tendsto_mgf_of_tendstoInDistribution_of_real_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
 BUILD Berw
 AUDIT Berw/Audit.lean
 'Berw.B_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
@@ -999,6 +1281,60 @@ AUDIT Berw/Audit.lean
 'Berw.binaryWindow_advance' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Berw.condExp_pathBirth' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Berw.actual_activity_mean_variance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.residualMu_tiltedInterarrival' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.stationary_tilted_sum_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.neg_log_p_le_tiltRoot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.D_sub_discrete_main_abs_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.discrete_main_sub_continuous_main_abs_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.D_sub_sharp_main_abs_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.one_sub_Phi_limit_sharp_factor_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.exists_relative_error_of_abs_sub_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.one_sub_Phi_Dsharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.exists_one_sub_Phi_Dsharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.familyCount_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.pastObservationProduct_recordCounts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.independentRemaining_advance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.integral_newbornProduct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.observationFunctional_conditional_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.observationTrajectoryProduct_step_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.observationFunctional_at_horizon' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.observationTrajectory_pgf_comparison' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.observationTrajectory_map_fst' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.integral_observationActivity_sq_original' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.trajectory_multivariate_pgf_comparison' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.logGammaSeriesPartial_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.logGammaCorrection_eq_series' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.hasDerivAt_deriv_logGammaCorrection_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.theoremA_cumulants' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.theoremA_limitingMGF_cumulants' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.familyCount_eq_zero_of_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.familyDeath_le_nat_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.absorptionTime_le_nat_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.absorptionTime_eq_maxFamilyDeath' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.occupancy_eq_one_of_absorptionTime_eq_succ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.existsUnique_familyDeath_eq_absorptionTime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.ae_isBERWPath_berwPathMeasure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.berwPathMeasure_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.berwPathMeasure_succ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.berwPathMeasure_marginal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.integral_disappearancePointMeasure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.berwPathMeasure_observation_succ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.trajectory_toMeasure_bind_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.berwPathMeasure_observation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.observedProduct_on_path' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.berwPathMeasure_integral_jointProduct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.berwPathMeasure_multivariate_pgf_comparison' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.berwPathMeasure_jointExtinction_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.berwPathMeasure_jointExtinction_comparison' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.integrable_and_integral_exp_abs_le_of_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.integrable_exp_mul_and_mgf_le_of_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.uniform_mgf_le_of_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.uniform_rpow_abs_moment_of_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.uniformIntegrable_rpow_abs_of_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.exp_tail_limit_of_tendstoInDistribution' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.mgf_sub_integral_expClamp_le_of_exp_abs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.tendsto_mgf_of_tendstoInDistribution_of_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.tendsto_mgf_of_tendstoInDistribution_of_real_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
 FORBIDDEN-TOKEN SCAN
 PASS: no sorry/admit/native_decide/axiom tokens in Lean sources
 PASS: clean build and axiom audit completed

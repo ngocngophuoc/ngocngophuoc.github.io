@@ -61,3 +61,19 @@
 55. CHECK #54 [model]: PASS đọc dummy time zero, correct conditional kernel via traj, arbitrary-test marginals, countOnes/update and summable remaining means — notes.md#23
 56. CHECK #54 [lean]: PASS fresh ActualActivity build và 13 axiom records chỉ standard axioms, root audit 302/301 — notes.md#23
 - checkpoint after #56: progress
+57. PROVED: R7 complete: sharp relative D_n(j) and eq:Dsharp on actual family PGF with p-only constants; không bao gồm R8–R10 — ultramath:smxq0kvjc/m7
+58. CHECK #57 [model]: PASS đã đọc stationary amplitude cancellation, p²/8 time range, retained (1-z)^2, zero main term và root packaging — notes.md#24
+59. CHECK #57 [lean]: PASS full clean root build jmxq20szc exit 0; 10 Dsharp records chỉ standard axioms; combined audit 328/327 — notes.md#24
+60. PROVED: R5 complete: distinct-time joint observations and quadratic comparison on actual BERW trajectory; chưa eq:cost/R10/Theorem B — ultramath:smxq0kvjc/m5
+61. CHECK #60 [model]: PASS physical selection/update preserved, exact deadline recording, full joint product và original-trajectory marginal/error transfer được soát — notes.md#25
+62. CHECK #60 [lean]: PASS full clean root build; 11 multivariate records chỉ standard axioms; no placeholders/custom axioms — notes.md#25
+63. PROVED: Phần Gamma-cumulant của R19: hai logarithmic derivatives của limiting MGF đúng source; không giả định probabilistic convergence — ultramath:smxq0kvjc/m1
+64. CHECK #63 [model]: PASS Euler-product range, hai termwise derivatives và shifted Basel evaluation được đối chiếu; không nhầm với full R19 — notes.md#26
+65. CHECK #63 [lean]: PASS clean integrated Gamma build và five principal axiom audits; combined 328/327 all standard — notes.md#26
+66. PROVED: Actual canonical BERW paths, joint extinction observations và deterministic unique-last-label/mashed point configuration for R11; chưa R10/PPP/vague limit — ultramath:smxq0kvjc/m2
+67. CHECK #66 [model]: PASS actual Window.step traj construction, exact observation joint law, positive-absorption occupancy one và unique last label được soát; không claim limiting law — notes.md#27
+68. CHECK #66 [lean]: PASS independent rebuilt 19 Theorem C audits in jmxq229mn rồi clean combined root; chỉ standard axioms — notes.md#27
+69. PROVED: Analytic R19: eventual R18 tail kéo theo uniform MGF/moments/UI và MGF convergence cùng weak limit; actual R18 vẫn OPEN — ultramath:smxq0kvjc/m8
+70. CHECK #69 [model]: PASS layer cake, doubled moments, Portmanteau lower bound và clamp error đối chiếu source 591–625; limit tail được suy ra không giả định thêm — notes.md#28
+71. CHECK #69 [lean]: PASS independent 9 R19 audits jmxq229mn; clean combined root 356/355 no nonstandard axioms/no placeholders — notes.md#28
+- checkpoint after #71: progress

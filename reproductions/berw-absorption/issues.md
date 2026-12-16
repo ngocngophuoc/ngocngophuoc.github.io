@@ -56,3 +56,9 @@ m4 (`smxq0kvjc`) chứng minh R9 trên actual trajectory: early time được t�
 ## Phase 3: actual filtered BERW và activity
 
 m6 (`smxq0kvjc`) chứng minh Ionescu–Tulcea kernel, exact path marginals, conditional Bernoulli mean và summable expected occupancy. Coordinator độc lập fresh-build 13 declarations của actual moment block, đều chỉ standard axioms. `hAsum` không còn là giả thiết mở ở deterministic-window R17. Phần normalized full-history/probability limit vẫn chưa được giải; Theorem A/B/C không bị kết luận nhầm từ khối này. Root audit đạt 302 records/301 distinct names.
+
+## Phase 3: năm gói bổ sung
+
+- m7 đóng full R7/`Dsharp`, m5 đóng multivariate R5 trên actual distinct-time trajectory, m1 chứng minh Gamma cumulants. Coordinator kiểm tra giữ `(1-z)^2`, rate `p²/8`, deadline recording/marginal và hai termwise differentiations. Clean root build `jmxq20szc` đạt 328 records/327 distinct names.
+- m2 xây actual canonical paths, exact joint extinction và deterministic unique-last-label; m8 chứng minh analytic tail-to-MGF/UI implication từ eventual R18. Cả hai được đọc, rebuild riêng (`jmxq229mn`) và chấp nhận với phạm vi hữu hạn/conditional rõ ràng. Chúng không đóng R10/PPP hay actual R18.
+- Root build cuối exit 0 với **356 records/355 distinct names**, toàn bộ chỉ standard axioms và forbidden scan pass. Không phát hiện lỗi toán mới được xác nhận; các bước chưa chứng minh tiếp tục được ghi là OPEN, không tính là issue của bản thảo.

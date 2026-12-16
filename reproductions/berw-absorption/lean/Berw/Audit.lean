@@ -24,6 +24,11 @@ import Berw.R8Activity
 import Berw.ActualActivity
 import Berw.PhiDenominator
 import Berw.GlobalAbsorption
+import Berw.Dsharp
+import Berw.MultivariateObservation
+import Berw.TheoremACumulants
+import Berw.TheoremCObservations
+import Berw.R19TailMoments
 import Berw.External
 
 #print axioms Berw.B_zero
@@ -337,3 +342,62 @@ import Berw.External
 #print axioms Berw.binaryWindow_advance
 #print axioms Berw.condExp_pathBirth
 #print axioms Berw.actual_activity_mean_variance
+
+#print axioms Berw.residualMu_tiltedInterarrival
+#print axioms Berw.stationary_tilted_sum_eq
+#print axioms Berw.neg_log_p_le_tiltRoot
+#print axioms Berw.D_sub_discrete_main_abs_le
+#print axioms Berw.discrete_main_sub_continuous_main_abs_le
+#print axioms Berw.D_sub_sharp_main_abs_le
+#print axioms Berw.one_sub_Phi_limit_sharp_factor_error
+#print axioms Berw.exists_relative_error_of_abs_sub_le
+#print axioms Berw.one_sub_Phi_Dsharp
+#print axioms Berw.exists_one_sub_Phi_Dsharp
+
+#print axioms Berw.familyCount_le
+#print axioms Berw.pastObservationProduct_recordCounts
+#print axioms Berw.independentRemaining_advance
+#print axioms Berw.integral_newbornProduct
+#print axioms Berw.observationFunctional_conditional_bounds
+#print axioms Berw.observationTrajectoryProduct_step_bounds
+#print axioms Berw.observationFunctional_at_horizon
+#print axioms Berw.observationTrajectory_pgf_comparison
+#print axioms Berw.observationTrajectory_map_fst
+#print axioms Berw.integral_observationActivity_sq_original
+#print axioms Berw.trajectory_multivariate_pgf_comparison
+
+#print axioms Berw.logGammaSeriesPartial_eq
+#print axioms Berw.logGammaCorrection_eq_series
+#print axioms Berw.hasDerivAt_deriv_logGammaCorrection_zero
+#print axioms Berw.theoremA_cumulants
+#print axioms Berw.theoremA_limitingMGF_cumulants
+
+#print axioms Berw.familyCount_eq_zero_of_le
+#print axioms Berw.familyDeath_le_nat_iff
+#print axioms Berw.absorptionTime_le_nat_iff
+#print axioms Berw.absorptionTime_eq_maxFamilyDeath
+#print axioms Berw.occupancy_eq_one_of_absorptionTime_eq_succ
+#print axioms Berw.existsUnique_familyDeath_eq_absorptionTime
+#print axioms Berw.ae_isBERWPath_berwPathMeasure
+#print axioms Berw.berwPathMeasure_zero
+#print axioms Berw.berwPathMeasure_succ
+#print axioms Berw.berwPathMeasure_marginal
+#print axioms Berw.integral_disappearancePointMeasure
+#print axioms Berw.berwPathMeasure_observation_succ
+#print axioms Berw.trajectory_toMeasure_bind_step
+#print axioms Berw.berwPathMeasure_observation
+#print axioms Berw.observedProduct_on_path
+#print axioms Berw.berwPathMeasure_integral_jointProduct
+#print axioms Berw.berwPathMeasure_multivariate_pgf_comparison
+#print axioms Berw.berwPathMeasure_jointExtinction_real
+#print axioms Berw.berwPathMeasure_jointExtinction_comparison
+
+#print axioms Berw.integrable_and_integral_exp_abs_le_of_tail
+#print axioms Berw.integrable_exp_mul_and_mgf_le_of_tail
+#print axioms Berw.uniform_mgf_le_of_tail
+#print axioms Berw.uniform_rpow_abs_moment_of_tail
+#print axioms Berw.uniformIntegrable_rpow_abs_of_tail
+#print axioms Berw.exp_tail_limit_of_tendstoInDistribution
+#print axioms Berw.mgf_sub_integral_expClamp_le_of_exp_abs
+#print axioms Berw.tendsto_mgf_of_tendstoInDistribution_of_tail
+#print axioms Berw.tendsto_mgf_of_tendstoInDistribution_of_real_tail

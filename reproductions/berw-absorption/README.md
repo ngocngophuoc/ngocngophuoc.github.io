@@ -24,7 +24,7 @@ cd ../repro
 ./check.sh
 ```
 
-Exit code `0` của `check.sh` đồng nghĩa: clean rebuild thành công, audit `#print axioms` chạy được cho 302 axiom records (301 tên riêng biệt), và không có `sorry`/`admit`/`native_decide`/tiên đề riêng trong Lean source. Trong giai đoạn campaign, lệnh này xếp hàng qua `flock` dùng chung để tránh quá tải 4 CPU.
+Exit code `0` của `check.sh` đồng nghĩa: clean rebuild thành công, audit `#print axioms` chạy được cho **356 axiom records (355 tên riêng biệt)**, và không có `sorry`/`admit`/`native_decide`/tiên đề riêng trong Lean source. Mọi record chỉ dùng `propext`, `Classical.choice`, `Quot.sound`. Trong giai đoạn campaign, lệnh này xếp hàng qua `flock` dùng chung để tránh quá tải 4 CPU.
 
 ## Các module Lean
 
@@ -42,11 +42,11 @@ Exit code `0` của `check.sh` đồng nghĩa: clean rebuild thành công, audit
 | `Berw/Initial.lean` | Gamma recurrence `h_t(k+1)=(1+t/k)h_t(k)` |
 | `Berw/MittagLeffler.lean` | (5.2), product form và uniqueness của normalized recurrence |
 | `Berw/GammaRatio.lean` | Gamma-ratio limit và hai-phía bounds toàn miền `t>−1` |
-| `Berw/FamilyMoments.lean`; `Berw/PolynomialComparison.lean`; `Berw/ConditionalComparison.lean` | R5/R6: mean recurrence, product-PGF moments, condExp comparison; history instantiation còn thiếu |
-| `Berw/Renewal*.lean`; `Berw/Residual*.lean`; `Berw/TiltRoot.lean` | R7: tilt, renewal bounds, residual stationary law; chưa mixing/contraction và full Dupper/Dsharp |
+| `Berw/FamilyMoments.lean`; `Berw/PolynomialComparison.lean`; `Berw/ConditionalComparison.lean` | R5/R6: mean recurrence, product-PGF moments và condExp comparison |
+| `Berw/Renewal*.lean`; `Berw/Residual*.lean`; `Berw/TiltRoot.lean` | R7: tilt, renewal bounds và residual stationary law |
 | `Berw/Activity.lean`; `Berw/Variance.lean`; `Berw/Tails.lean` | R17/R18: finite activity, martingale variance, scalar tail tools; stopping và uniform tail chưa xong |
 | `Berw/Approximations.lean` | R26: explicit quantitative `eq:approx` cho actual discrete root |
-| `Berw/InfiniteActivity.lean`; `Berw/ActivityLimit.lean` | Infinite-horizon martingale và moment activity; cần filtered trajectory và `hAsum` thực tế |
+| `Berw/InfiniteActivity.lean`; `Berw/ActivityLimit.lean` | Infinite-horizon martingale và moment activity dưới summability premise |
 | `Berw/ObservationPGF.lean`; `Berw/PGFMoments.lean`; `Berw/TrajectoryMean.lean`; `Berw/TrajectorySecondMoment.lean` | Actual-trajectory common-time R5 và subcritical second-moment bound |
 | `Berw/ResidualStep2Complete.lean` | Full residual renewal mixing Step 2, m-step minorization và TV contraction |
 | `Berw/Dupper.lean`; `Berw/RenewalTail.lean`; `Berw/PhiDenominator.lean` | Full `eq:Dupper`, `B` tail và denominator substitution |
@@ -55,10 +55,15 @@ Exit code `0` của `check.sh` đồng nghĩa: clean rebuild thành công, audit
 | `Berw/R8Activity.lean` | Weighted mean budget và early/late activity-second-moment bridge |
 | `Berw/GlobalAbsorption.lean` | R9 trên trajectory thật: absorption và survival bounds theo `V r^n` |
 | `Berw/ActualActivity.lean` | Ionescu–Tulcea filtered BERW process, conditional birth means và actual moment block |
+| `Berw/Dsharp.lean` | Full R7: sharp relative `D_n(j)` và literal `1+e` của `eq:Dsharp` |
+| `Berw/MultivariateObservation.lean` | Full distinct-time R5 với actual joint observations và original-trajectory error |
+| `Berw/TheoremCProcess.lean`; `Berw/TheoremCObservations.lean` | Actual canonical paths, extinction timelines, unique last label, marked configuration và joint extinction law |
+| `Berw/TheoremACumulants.lean` | Hai logarithmic derivatives của limiting Gamma MGF |
+| `Berw/R19TailMoments.lean` | Eventual R18 tail ⇒ uniform MGF/moments/UI và MGF convergence |
 | `Berw/Audit.lean` | `#print axioms` cho mọi kết quả được report |
 
 ## Giới hạn quan trọng
 
-Ba định lý chính A/B/C và phần lớn lập luận xác suất **chưa** được formal hóa. Lemma 3.1–3.2 mới được chứng minh ở phần nội dung đại số nêu chi tiết trong báo cáo; R22 và R25 là hai tiền đề đã hoàn tất; R23 mới có các tiền đề giải tích, cửa sổ mới có một-step probability kernel, Theorem C mới có Step 1 (random thresholds). Các gói của hai swarm `smxpx7b5w` và `smxpyr32y` đã được tích hợp; còn thiếu mixing/renewal asymptotics, concrete-history instantiation, PPP/vague convergence và stopped moment estimates. Một swarm Ultramath đang khảo sát các phần xác suất/renewal/point-process còn lại. Không được diễn giải build thành công là xác minh toàn bộ bản thảo.
+Ba định lý chính A/B/C **chưa** được chứng minh toàn phần. Lemma 3.2 (R5), Lemma 4.1 (R7), R9 và bảy tiền đề tổ hợp/giải tích khác đã đóng; R4, R6, R8, R11–R12, R17–R19 và R23 mới có các thành phần. Canonical BERW paths, joint extinction và deterministic last label đã có, nhưng PPP/vague/highest-point limit chưa có. R18 thực tế và full-history stochastic R23 cũng còn mở. Các gói accepted của ba swarm đã được tích hợp; mục tiêu A/B/C trong research ledger vẫn `OPEN`. Không được diễn giải build thành công là xác minh toàn bộ bản thảo.
 
-Phiên bản cũ đã được push lên `ngocngophuoc/ngocngophuoc.github.io`, nhánh `main`, commit hợp nhất `a3da637ccabe657af440df671eac3251ecf7949e`. Các bổ sung sau phải chờ integration và audit mới được push.
+Các checkpoint đã được push lên `ngocngophuoc/ngocngophuoc.github.io`, nhánh `main`, giữ nguyên website và lịch sử có sẵn. Chỉ các bản qua integration và audit mới được push.

@@ -33,6 +33,9 @@ modules=(
   Berw/PGFMoments
   Berw/TrajectoryMean
   Berw/TrajectorySecondMoment
+  Berw/MultivariateObservation
+  Berw/TheoremCProcess
+  Berw/TheoremCObservations
   Berw/Renewal
   Berw/RenewalMass
   Berw/RenewalBounds
@@ -53,11 +56,14 @@ modules=(
   Berw/GlobalAbsorption
   Berw/RenewalTail
   Berw/PhiDenominator
+  Berw/Dsharp
   Berw/R8Activity
   Berw/ActualActivity
   Berw/Initial
   Berw/MittagLeffler
   Berw/GammaRatio
+  Berw/TheoremACumulants
+  Berw/R19TailMoments
   Berw/External
   Berw/Audit
   Berw

@@ -2,26 +2,30 @@
 
 ## Verified foundation in the current root DAG
 
-- Actual BERW `trajectory` common-time comparison and raw second-moment bound (`ObservationPGF` through `TrajectorySecondMoment`).
-- Full residual Step 2: last-renewal formulas, minorization, TV contraction and `C/m exp(-c*n/m)` amplitude (`ResidualStep2Complete`).
-- Full `eq:approx` and `eq:Dupper`, B tail and denominator substitution.
-- Theorem C Taylor/profile block and random-window CDF/tightness mixing.
+- Full multivariate R5 on the actual joint distinct-time trajectory (`MultivariateObservation`), plus canonical-path identification and joint extinction (`TheoremCProcess`, `TheoremCObservations`).
+- Full residual Step 2 and sharp R7: `D_sub_sharp_main_abs_le`, `one_sub_Phi_Dsharp`, with explicit p-only constants and retained `(1-z)^2` (`Dsharp`).
+- Full `eq:approx`, `eq:Dupper`, B tail and denominator substitution; actual global R9.
+- Actual filtered BERW activity moments (`ActualActivity`) and Gamma-cumulant computation (`TheoremACumulants`).
+- Theorem C Taylor/profile block, random-window CDF/tightness mixing, actual marked Dirac configuration and deterministic unique-last-label identity.
+- Analytic R19 tail-to-MGF/UI implication from precisely the eventual R18 tail (`R19TailMoments`).
 - Weighted activity budget plus early/late `sum E U_s²` mechanics.
+
+The clean combined build has 356 axiom records over 355 distinct declarations, all standard-only. This does not close A/B/C.
 
 ## Must not be relabelled as complete
 
-- `Dsharp`: relative D_n(j) approximation still missing.
-- multivariate R5, `eq:product`/R8–R10 and Theorem B: R10 is still not an actual-history theorem.
-- Theorem C Steps 2–3: actual PPP/vague convergence and last-label joint law.
-- R17 instantiation: actual filtered binary trajectory and summable expected activity.
-- Full R23 and profile convergence, R16–R20 and Theorem A assembly.
+- `eq:cost`/R8 and `eq:product`/R10 on the actual joint trajectory, then deterministic Theorem B.
+- Theorem C selected-threshold-to-product assembly and limiting Steps 2–3: actual PPP/vague convergence, tightness and last-label joint law.
+- R17's final normalized activity/profile probability limit, despite its completed deterministic moment block.
+- Full stochastic R23 and empirical profile convergence, R16, actual R18, unconditional R19, R20 and Theorem A assembly.
+- R27's final two-sided `1-r` packaging; its root lower bound is present but the full result is not yet integrated.
 
 ## Next exact targets
 
-1. Close sharp relative `D_n(j)` using residual mixing, `eq:approx`, `Dupper` and finite PGF denominator substitution. Prove complete R7 with explicit constants or an honest quantitative form sharper than Dupper alone.
-2. Extend actual common-time observation products to distinct observation deadlines and labelled subsets; discharge global R5 comparison without assuming independence or malformed polynomial PGFs.
-3. Specialize R8 into its actual `U_s` on window histories, instantiate late moments and Prop 4.2, then R9/R10 and deterministic Theorem B, preserving uniform parameter ranges.
-4. Package the actual absorption point processes from window trajectories and prove their Laplace/weak/vague/highest-point limits, not merely the selection-side bridges.
-5. Close actual trajectory/profile instantiation, full R23/Cox process, exponential tails and R19 moment convergence; assemble Theorem A only after those steps are proved.
+1. Specialize R8 into its actual `U_s` on window histories, instantiate late moments and Proposition 4.2; then prove R10 and deterministic Theorem B with uniform parameter ranges.
+2. Close R27 by combining the proved root bounds with explicit exponential estimates.
+3. Connect the independent-threshold Laplace block to the actual canonical-path extinction events, then prove R10-driven Step 1, vague tightness/PPP convergence and the limiting highest-point law.
+4. Close full-history R23, including its actual process, normalized martingale limit, real-order moments/UI and empirical profile; derive R17's normalized probability limit.
+5. Prove actual R18 from R9/R23, instantiate the analytic R19 package, construct the Cox/conditional limits and assemble Theorem A only after every premise is discharged.
 
 No step may use another step's unproved result as a new axiom. If cutting the scope is necessary for compilation, report exactly what was omitted. A theorem whose type still contains such missing-process hypotheses cannot close ledger goal #1.
