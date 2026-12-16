@@ -2,7 +2,7 @@
 
 **Nguồn:** tệp TeX người dùng cung cấp, SHA-256 `67795ce69f1f764b5e47f6ccbee19747ab291d4bbdc9c216bf0ca35efd5ba0ef`, nhận ngày 2026-12-16. Tác giả để trống trong tệp; không có số phiên bản.
 
-> **Trạng thái:** ít nhất **25** kết quả trọng yếu được lập danh mục (inventory một phần); **8** được hình thức hóa toàn bộ hoặc một phần; **6** được chứng minh đúng như khẳng định đã chọn trong bản thảo (**0** từ giả định ngoài, **6** theo chứng minh của bản thảo); **0** bị bác bỏ; **2** chỉ được chứng minh ở dạng đại số thu hẹp; **0** được hình thức hóa nhưng bỏ dở bằng `sorry`. Issues: **0 fatal, 0 major, 0 minor confirmed, 0 suspected**. Reproduction: **2/2** nhóm kiểm tra đạt. **Các định lý chính A, B, C chưa được chứng minh trong Lean.**
+> **Trạng thái:** ít nhất **25** kết quả trọng yếu được lập danh mục (inventory một phần); **9** được hình thức hóa toàn bộ hoặc một phần; **6** được chứng minh đúng như khẳng định đã chọn trong bản thảo (**0** từ giả định ngoài, **6** theo chứng minh của bản thảo); **0** bị bác bỏ; **3** chỉ được chứng minh ở dạng thu hẹp/tiền đề; **0** được hình thức hóa nhưng bỏ dở bằng `sorry`. Issues: **0 fatal, 0 major, 0 minor confirmed, 0 suspected**. Reproduction: **2/2** nhóm kiểm tra đạt. **Các định lý chính A, B, C chưa được chứng minh trong Lean.**
 
 ## 1. Bản thảo và phạm vi
 
@@ -65,11 +65,11 @@ Giá trị `C_p` trên là kết quả tính lại độc lập, không phải m
 | R20 | Bernoulli first step | — | Not formalized | Not proved | n/a |
 | R21 | `eq:B`, first difference | `B_zero`, `B_rec`, `B_step`; hỗ trợ bởi `one_le_B` | **Exact:** integer recurrence, negative indices và first difference | **Proved** | Follows the paper |
 | R22 | Monotone/bounded `B`, `B_∞` | `B_nat_mono`, `B_int_mono`, `B_le_inv_one_sub`, `B_le_inv_one_sub_int`, `tendsto_B_inv_one_sub`; các hệ quả `B_prob_*` | **Exact** với `0≤p<1`, `0<m`; dạng tổng quát `0≤b`, `0<m`, `mb<1` | **Proved**; Ultramath `smxpx7b5w/m6`, coordinator đọc và clean-rebuild lại | Follows the paper, chi tiết hóa phép hội tụ đơn điệu |
-| R23 | Lemma 5.1 | — (R13 chỉ là bước mở đầu) | Chưa formal hóa a.s. limit/moments/profile | Not proved | n/a |
+| R23 | Lemma 5.1 | `initialMean_succ`, `eq_initialMean_of_recurrence`, `tendsto_initialH_div_rpow`, `tendsto_initialMean_div_rpow`, `exists_initialMean_div_rpow_bounds`, hai recurrence bridges; chi tiết `GammaRatio.lean` | **Partial:** đúng (5.2), recurrence và Gamma-ratio asymptotic/bounds toàn miền `t>−1`; chưa có stochastic process/martingale/UI/profile | **Proved analytic prerequisites**; Ultramath `smxpx7b5w/m7`, coordinator đọc và rebuild 21 audits | Follows deterministic parts of the paper; full R23 remains open |
 | R24 | Hai vị trí đầu/cuối | — | Not formalized | Not proved | n/a |
 | R25 | Existence/uniqueness của `λ` | `continuous_weight_one`, `strictMono_weight_one`, `tendsto_weight_one_atTop`, `exists_weight_one`, `exists_unique_lambda_integral`, `exists_unique_lambda` | **Exact:** `0<p<1`; cả tồn tại/duy nhất và hai dạng phương trình | **Proved**; Ultramath `smxpx7b5w/m8`, coordinator đọc và clean-rebuild lại | Follows the paper, làm chặt IVT và tính đơn điệu |
 
-Tổng cộng **36 định lý Lean** được liệt kê trong audit; con số này gồm các helper lemmas và không tương ứng với 36 kết quả của bản thảo. R22/R25 là hai kết quả được chấp nhận rồi tích hợp từ swarm Ultramath; các phần còn đang chạy chưa được tính là completed.
+Tổng cộng **73 định lý Lean** được liệt kê trong audit; con số này gồm các helper lemmas và không tương ứng với 73 kết quả của bản thảo. R22/R25 là hai kết quả được chấp nhận rồi tích hợp từ swarm Ultramath; các phần còn đang chạy chưa được tính là completed.
 
 ## 6. External assumptions
 
@@ -77,7 +77,7 @@ Tổng cộng **36 định lý Lean** được liệt kê trong audit; con số 
 
 | External axioms in Lean | Dùng bởi | Kết quả `#print axioms` |
 |---|---|---|
-| 0 | Không có | Chỉ `propext`, `Classical.choice`, `Quot.sound` cho cả 36 tên được audit |
+| 0 | Không có | Chỉ `propext`, `Classical.choice`, `Quot.sound` cho cả 73 tên được audit |
 
 ## 7. Commands và versions
 

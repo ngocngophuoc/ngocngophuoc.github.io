@@ -3,7 +3,7 @@ set -euo pipefail
 cd "$(dirname "$0")"
 
 # Serialise heavy campaign builds without changing the shared Lean toolchain.
-lockdir=/workspace/nucleus/work/projects/default/repo/.scratch/berw-abc
+lockdir="$(cd ../../.. && pwd)/.scratch/berw-abc"
 mkdir -p "$lockdir"
 if [[ ${1:-} != --local ]]; then
   exec flock "$lockdir/lean.lock" "$0" --local "$@"
@@ -15,12 +15,15 @@ rm -rf .build
 mkdir -p .build/Berw
 modules=(
   Berw/Defs
+  Berw/Window
   Berw/Recurrence
   Berw/Geometric
   Berw/Comparison
   Berw/Weights
   Berw/Lambda
   Berw/Initial
+  Berw/MittagLeffler
+  Berw/GammaRatio
   Berw/Bounded
   Berw/External
   Berw/Audit

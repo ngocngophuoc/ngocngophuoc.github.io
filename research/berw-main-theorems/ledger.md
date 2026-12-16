@@ -5,3 +5,10 @@
 5. PROVED: R22: B_n tăng, bị chặn bởi (1-p)⁻¹ và hội tụ tới giá trị đó trong miền subcritical — ultramath:smxpx7b5w/m6
 6. CHECK #5 [model]: PASS coordinator đã soát induction, prefix monotonicity, bounded integer convergence và recurrence limit — notes.md#2
 7. CHECK #5 [lean]: PASS private clean rebuild exit 0, 9 axiom records chỉ ba tiên đề chuẩn; integrated audit 36 tên — notes.md#2
+8. PROVED: Phần giải tích của R23: (5.2), normalized recurrence và Gamma-ratio asymptotic/bounds, không bao hàm stochastic limit/UI/profile — ultramath:smxpx7b5w/m7
+9. CHECK #8 [model]: PASS coordinator đọc ba miền t, GammaSeq identity và global initial bounds; full stochastic R23 còn OPEN — notes.md#5
+10. CHECK #8 [lean]: PASS rebuild Initial từ source rồi cả hai module; 21 audits chỉ ba tiên đề chuẩn — notes.md#5
+11. PROVED: Mô hình finite-window PMF/Markov kernel sát Section 2 và one-step expectation; không phải giới hạn nhiều bước — ultramath:smxpx7b5w/m3
+12. CHECK #11 [model]: PASS kiểm tra chọn slot trước, xóa oldest sau, mass theo occupancy, no-resurrection và expectation balance — notes.md#6
+13. CHECK #11 [lean]: PASS fresh private Window build và 16 axiom audits; integrated 73 audits exit 0 — notes.md#6
+- checkpoint after #13: progress
