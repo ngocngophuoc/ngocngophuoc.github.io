@@ -150,3 +150,17 @@ Accepted and integrated after independent rebuild:
 - `smxq5qnzz/m7/R24TimeRate.lean`: actual tightness/logarithmic rescaling and both endpoint time rates conditional on the explicit universal Gumbel premise, 6 audits. That premise remains open.
 
 The final clean DAG has **643 records / 642 distinct declarations**, all standard-only and no placeholders/custom axioms. Theorem B, stochastic Theorem C/PPP, switched R18 and R17 remain open, with two phase-6 agents continuing on the last two directions.
+
+
+## Phase 6 completion and deterministic Theorem B
+
+Accepted after independent source review and private rebuilds:
+
+- `smxq5qnzz/m2/SwitchedWindow.lean`: genuine switched coupling, second-half weight domination, exact absorption-event identification and finite uniform R18 left-tail estimate, 17 central audits.
+- `smxq5qnzz/m3/R17Switched.lean`: genuine switched full-history activity convergence in probability including both initial and later counts, 16 central audits.
+
+The coordinator also completed `TheoremB.lean`. Its public statement is the actual `E[y^{K_n}z^{A_n}]` estimate from `eq:pgf`, not merely a thinning-package approximation. R10 supplies each selected-label estimate; non-reappearance removes inactive labels' arbitrary deadlines; a measurable finite-coordinate Fubini lemma avoids any false countability assumption on the infinite path space; and the exponent variance gives the Taylor correction. Ten declarations, including `exists_deterministic_TheoremB`, were added to the central audit.
+
+One initial integration-build attempt placed `R17Switched` before its `FullMGF` import and failed on the missing `.olean`; the build order was corrected. A mechanical check then found no out-of-order dependency among the 87 build modules. The subsequent complete clean rebuild and focused B audit both passed. Audit `jmxq8l4da` measured **686 records over 685 distinct declarations**, all standard-only, and the forbidden-token scan passed.
+
+R17 is complete and the uniform `eq:pgf` is proved. R3 remains partial pending its Poisson/geometric and Gumbel consequences; R18 remains partial pending the left-tail asymptotic substitution and right tail. Theorems A, B and C are not complete.

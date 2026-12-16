@@ -85,7 +85,9 @@ modules=(
   Berw/FullProfile
   Berw/FullEmpirical
   Berw/R18FullHistory
+  Berw/SwitchedWindow
   Berw/FullMGF
+  Berw/R17Switched
   Berw/R20FirstStep
   Berw/R20MomentsComplete
   Berw/R16Cox
@@ -96,6 +98,7 @@ modules=(
   Berw/R24TimeRate
   Berw/TheoremACumulants
   Berw/R19TailMoments
+  Berw/TheoremB
   Berw/External
   Berw/Audit
   Berw

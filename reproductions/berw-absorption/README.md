@@ -24,7 +24,7 @@ cd ../repro
 ./check.sh
 ```
 
-Exit code `0` của `check.sh` đồng nghĩa: clean rebuild thành công, audit `#print axioms` chạy được cho **643 axiom records (642 tên riêng biệt)**, và không có `sorry`/`admit`/`native_decide`/tiên đề riêng trong Lean source. Mọi record chỉ dùng `propext`, `Classical.choice`, `Quot.sound`. Trong giai đoạn campaign, lệnh này xếp hàng qua `flock` dùng chung để tránh quá tải 4 CPU.
+Exit code `0` của `check.sh` đồng nghĩa: clean rebuild thành công, audit `#print axioms` chạy được cho **686 axiom records (685 tên riêng biệt)**, và không có `sorry`/`admit`/`native_decide`/tiên đề riêng trong Lean source. Mọi record chỉ dùng `propext`, `Classical.choice`, `Quot.sound`. Trong giai đoạn campaign, lệnh này xếp hàng qua `flock` dùng chung để tránh quá tải 4 CPU.
 
 ## Các module Lean
 
@@ -47,6 +47,9 @@ Exit code `0` của `check.sh` đồng nghĩa: clean rebuild thành công, audit
 | `Berw/R2Explicit.lean`; `Berw/R2Law.lean` | Gaussian formulas và exact Gaussian `IdentDistrib` |
 | `Berw/FullEmpirical.lean` | Full R23: actual empirical finite measures và a.s. weak convergence |
 | `Berw/R18FullHistory.lean` | Actual full-history conditional increment transforms và uniform negative-moment bounds |
+| `Berw/SwitchedWindow.lean` | Genuine switched coupling, second-half weight domination, R9 event identification và finite R18 left-tail bound |
+| `Berw/R17Switched.lean` | Full R17: actual normalized total activity convergence in probability trên switched measures |
+| `Berw/TheoremB.lean` | Uniform deterministic `eq:pgf` cho actual `E[y^{K_n}z^{A_n}]` từ R10, Fubini và Taylor variance |
 | `Berw/EarlyActivity.lean`; `Berw/R8ActualLate*.lean`; `Berw/R8Complete.lean`; `Berw/R10Dependent.lean` | Full actual dependent R8/R10 early/late activity và joint observation products |
 | `Berw/TheoremCStep1.lean` | Actual selected thresholds, floor deadlines, `+∞` handling và marked Laplace identity |
 | `Berw/TheoremCHighest.lean`; `Berw/TheoremCHighestTopology.lean` | Unique highest mark, stability/continuity và exact highest-point law |
@@ -78,6 +81,6 @@ Exit code `0` của `check.sh` đồng nghĩa: clean rebuild thành công, audit
 
 ## Giới hạn quan trọng
 
-Ba định lý chính A/B/C **chưa** được chứng minh toàn phần. Lemma 3.2 (R5), Lemma 4.1 (R7), R9 và tám tiền đề tổ hợp/giải tích khác đã đóng; R4, R6, R11–R12 và R17–R19 mới có các thành phần; R8 và R23 đã hoàn tất. R10 đã hoàn tất với arbitrary observed subset, còn Theorem B chưa được ghép. Deterministic tail-staircases và explicit highest-point law đã có; stochastic PPP/vague/convergence transfer vẫn mở. R18 có actual increment transform nhưng final switched-window tail vẫn mở. Các gói accepted của ba swarm đã được tích hợp; mục tiêu A/B/C trong research ledger vẫn `OPEN`. Không được diễn giải build thành công là xác minh toàn bộ bản thảo.
+Ba định lý chính A/B/C **chưa** được chứng minh toàn phần. R5, R7–R10, R13–R15, R17 và R21–R23, R25–R27 đã đóng theo phạm vi nguồn. Deterministic `eq:pgf` của Theorem B đã chứng minh trên actual PGF, nhưng Poisson/geometric và universal Gumbel corollaries còn mở. R18 có actual full-history increment transform cùng finite switched left-tail block, nhưng final two-sided exponential tail vẫn mở. Deterministic tail-staircases và explicit highest-point law đã có; stochastic PPP/vague/convergence transfer vẫn mở. Các gói accepted của campaign đã được tích hợp; mục tiêu A/B/C trong research ledger vẫn `OPEN`. Không được diễn giải build thành công là xác minh toàn bộ bản thảo.
 
 Các checkpoint đã được push lên `ngocngophuoc/ngocngophuoc.github.io`, nhánh `main`, giữ nguyên website và lịch sử có sẵn. Chỉ các bản qua integration và audit mới được push.

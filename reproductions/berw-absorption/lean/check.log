@@ -927,6 +927,7 @@ Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
 Berw/FullEmpirical.lean:280:43: warning: `Set.mem_diff` has been deprecated: Use `Set.mem_sdiff` instead
 Berw/FullEmpirical.lean:293:15: warning: `Set.mem_diff` has been deprecated: Use `Set.mem_sdiff` instead
 BUILD Berw/R18FullHistory
+BUILD Berw/SwitchedWindow
 BUILD Berw/FullMGF
 Berw/FullMGF.lean:24:2: warning: Try this: 
   letI̵
@@ -936,6 +937,99 @@ The difference between `let` and `letI` is that `letI` inlines the value.
 But this is not relevant for proofs because of proof irrelevance.
 
 Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+BUILD Berw/R17Switched
+Berw/R17Switched.lean:59:59: warning: This simp argument is unused:
+  smul_eq_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [integral_smul_nnreal_measure, integral_dirac]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Berw/R17Switched.lean:70:13: warning: This simp argument is unused:
+  NNReal.coe_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [NNReal.coe_natCast, empiricalWeight, NNReal.coe_mk, Nat.cast_mul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Berw/R17Switched.lean:70:29: warning: This simp argument is unused:
+  NNReal.coe_natCast
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [NNReal.coe_mul, empiricalWeight, NNReal.coe_mk, Nat.cast_mul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Berw/R17Switched.lean:70:66: warning: This simp argument is unused:
+  NNReal.coe_mk
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [NNReal.coe_mul, NNReal.coe_natCast, empiricalWeight, Nat.cast_mul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Berw/R17Switched.lean:91:45: warning: This simp argument is unused:
+  BoundedContinuousFunction.coe_mk
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [profileDensity, positionTest, ContinuousMap.coe_mk, smul_eq_mul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Berw/R17Switched.lean:92:6: warning: This simp argument is unused:
+  ContinuousMap.coe_mk
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [profileDensity, positionTest, BoundedContinuousFunction.coe_mk, smul_eq_mul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Berw/R17Switched.lean:131:67: warning: This simp argument is unused:
+  mul_comm
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [NNReal.smul_def, Real.coe_toNNReal Z hZ, smul_eq_mul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Berw/R17Switched.lean:135:25: warning: Variable name `hp₁` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hp₁
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Berw/R17Switched.lean:185:31: warning: Variable name `p` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _p
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Berw/R17Switched.lean:366:57: warning: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+Berw/R17Switched.lean:488:56: warning: Variable name `hK` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hK
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Berw/R17Switched.lean:554:50: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+Berw/R17Switched.lean:554:64: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+Berw/R17Switched.lean:564:72: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+Berw/R17Switched.lean:564:86: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+Berw/R17Switched.lean:669:55: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+Berw/R17Switched.lean:669:69: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+Berw/R17Switched.lean:756:53: warning: Variable name `hε` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hε
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
 BUILD Berw/R20FirstStep
 BUILD Berw/R20MomentsComplete
 BUILD Berw/R16Cox
@@ -1143,6 +1237,70 @@ Berw/TheoremACumulants.lean:527:26: warning: Used `tac1 <;> tac2` where `(tac1; 
 
 Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
 BUILD Berw/R19TailMoments
+BUILD Berw/TheoremB
+Berw/TheoremB.lean:57:45: warning: This simp argument is unused:
+  and_false
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [selectedArgument, hmem, hb, ↓reduceIte]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Berw/TheoremB.lean:88:35: warning: This simp argument is unused:
+  hA
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hb]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Berw/TheoremB.lean:121:51: warning: Variable name `p` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _p
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Berw/TheoremB.lean:141:26: warning: This simp argument is unused:
+  reduceCtorEq
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [selectedArgument_thinningNatArg, hmem, true_and, ↓reduceIte, R10.selectedHeight]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Berw/TheoremB.lean:149:54: warning: This simp argument is unused:
+  and_false
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [selectedArgument_thinningNatArg, hmem, ↓reduceIte, R10.selectedHeight]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Berw/TheoremB.lean:227:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+Berw/TheoremB.lean:228:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+Berw/TheoremB.lean:274:21: warning: This simp argument is unused:
+  ↓reduceIte
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [hb]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Berw/TheoremB.lean:378:14: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Berw/TheoremB.lean:378:14: warning: Unused tactic linter: `ring` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
 BUILD Berw/External
 BUILD Berw/Audit
 'Berw.B_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
@@ -1814,6 +1972,51 @@ BUILD Berw/Audit
 'Berw.tendstoInMeasure_time_div_of_universal' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Berw.tendstoInMeasure_newestEndTime_div' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Berw.tendstoInMeasure_oldestEndTime_div' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.thinningNatArg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.thinningNatArg_self' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.selectedArgument_thinningNatArg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.integral_thinning_swap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.thinningProduct_mem_Icc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.integrable_bounded_countable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.integral_mem_Icc_zero_one_probability' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.thinning_integrand_eq_of_isBERWPath' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.ae_theoremB_start' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.exists_deterministic_TheoremB' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.measurable_switchedInitialBits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.measurable_switchedInitialWindow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.occupancy_switchedInitialWindow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.windowWeight_switchedInitialWindow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.fullCountAt_sub_eq_sum_Ico' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.weight_mono_of_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.weight_mul_fullCountAt_sub_le_windowWeight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.switched_weight_ge_half_increment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.measurableSet_absorptionTime_le_nat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.switchedRescaledAbsorption_le_neg_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.measurableSet_switchedRescaledAbsorption_le_neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.switchedWindowKernel_absorption_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.switchedWindowKernel_rescaledAbsorption_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.switchedWindowKernel_rescaledAbsorption_le_R9' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.switchedCouplingMeasure_rescaledAbsorption_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.switchedWindowKernel_rescaledAbsorption_le_exp_increment' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Berw.exists_uniform_switched_leftAbsorption_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.R17.integral_position_empiricalMeasure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.R17.integral_position_profileLimitMeasure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.R17.ae_tendsto_integral_position_empiricalMeasure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.R17.choiceOfWindow_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.R17.measureReal_windowDeviationSet_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.R17.switchedMeasure_real_deviationSet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.R17.integral_window_fiber' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.R17.switchedDeviation_le_of_prefixBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.R17.tendsto_switchedDeviation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.R17.map_fst_switchedMeasure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.R17.conditionalMeanTotal_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.R17.ae_tendsto_conditionalMeanTotal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.R17.switchedMeasure_real_meanDeviationSet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.R17.tendsto_meanDeviation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.R17.totalDeviation_subset' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.R17.r17_normalized_totalActivity_tendsto_probability' depends on axioms: [propext, Classical.choice, Quot.sound]
 BUILD Berw
 AUDIT Berw/Audit.lean
 'Berw.B_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
@@ -2485,6 +2688,51 @@ AUDIT Berw/Audit.lean
 'Berw.tendstoInMeasure_time_div_of_universal' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Berw.tendstoInMeasure_newestEndTime_div' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Berw.tendstoInMeasure_oldestEndTime_div' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.thinningNatArg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.thinningNatArg_self' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.selectedArgument_thinningNatArg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.integral_thinning_swap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.thinningProduct_mem_Icc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.integrable_bounded_countable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.integral_mem_Icc_zero_one_probability' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.thinning_integrand_eq_of_isBERWPath' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.ae_theoremB_start' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.exists_deterministic_TheoremB' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.measurable_switchedInitialBits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.measurable_switchedInitialWindow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.occupancy_switchedInitialWindow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.windowWeight_switchedInitialWindow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.fullCountAt_sub_eq_sum_Ico' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.weight_mono_of_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.weight_mul_fullCountAt_sub_le_windowWeight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.switched_weight_ge_half_increment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.measurableSet_absorptionTime_le_nat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.switchedRescaledAbsorption_le_neg_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.measurableSet_switchedRescaledAbsorption_le_neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.switchedWindowKernel_absorption_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.switchedWindowKernel_rescaledAbsorption_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.switchedWindowKernel_rescaledAbsorption_le_R9' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.switchedCouplingMeasure_rescaledAbsorption_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.switchedWindowKernel_rescaledAbsorption_le_exp_increment' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Berw.exists_uniform_switched_leftAbsorption_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.R17.integral_position_empiricalMeasure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.R17.integral_position_profileLimitMeasure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.R17.ae_tendsto_integral_position_empiricalMeasure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.R17.choiceOfWindow_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.R17.measureReal_windowDeviationSet_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.R17.switchedMeasure_real_deviationSet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.R17.integral_window_fiber' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.R17.switchedDeviation_le_of_prefixBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.R17.tendsto_switchedDeviation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.R17.map_fst_switchedMeasure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.R17.conditionalMeanTotal_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.R17.ae_tendsto_conditionalMeanTotal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.R17.switchedMeasure_real_meanDeviationSet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.R17.tendsto_meanDeviation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.R17.totalDeviation_subset' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.R17.r17_normalized_totalActivity_tendsto_probability' depends on axioms: [propext, Classical.choice, Quot.sound]
 FORBIDDEN-TOKEN SCAN
 PASS: no sorry/admit/native_decide/axiom tokens in Lean sources
 PASS: clean build and axiom audit completed

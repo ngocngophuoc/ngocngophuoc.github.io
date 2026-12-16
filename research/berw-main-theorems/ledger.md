@@ -163,3 +163,13 @@
 147. CHECK #146 [model]: PASS tightness bad-event bound, log-kappa centring, source rho range và both endpoint corollaries — notes.md#49
 148. CHECK #146 [lean]: PASS independent six standard-only audits; full clean DAG 643/642 — notes.md#49
 - checkpoint after #148: progress
+149. PROVED: Deterministic Theorem B eq:pgf: actual PGF expectation error bound via R10, measurable finite-coordinate Fubini and exact exponent variance; split explicit constants, Poisson/Gumbel corollaries remain open, by #119 — notes.md#50
+150. CHECK #149 [lean]: PASS focused coordinator compilation of Berw/TheoremB.lean and ten axiom records; statement converted to actual y^K z^A expectation, standard axioms only — notes.md#50
+151. PROVED: R17 complete: actual switched normalized total activity including initial prefix and later births converges in probability to fullLimit/(1-p²), together with established actual moment block, by #54 #93 — notes.md#51
+152. CHECK #151 [lean]: PASS coordinator independently rebuilt R17Switched and its 16 standard-only axiom records against root DAG; source quantifiers and first marginal checked — notes.md#51
+153. PROVED: Actual switched-window coupling, second-half weight domination, R9 absorption identification and finite R18 left-tail estimate; final two-sided L_m tail remains open, by #84 — notes.md#52
+154. CHECK #153 [lean]: PASS coordinator independently rebuilt SwitchedWindow and 17 standard-only axiom records; checked exact event conversion and all finite-tail hypotheses — notes.md#52
+155. CHECK #149 [lean]: PASS integrated clean DAG and focused repeat audit; 686 records/685 declarations standard-only and forbidden scan pass — notes.md#53
+156. CHECK #151 [lean]: PASS R17Switched included in same clean integrated DAG and central standard-only audit — notes.md#53
+157. CHECK #153 [lean]: PASS SwitchedWindow included in same clean integrated DAG and central standard-only audit — notes.md#53
+- checkpoint after #157: progress

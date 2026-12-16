@@ -54,6 +54,9 @@ import Berw.TheoremCStep2Approx
 import Berw.TheoremCHighest
 import Berw.TheoremCHighestTopology
 import Berw.R19TailMoments
+import Berw.TheoremB
+import Berw.SwitchedWindow
+import Berw.R17Switched
 import Berw.External
 
 #print axioms Berw.B_zero
@@ -728,3 +731,49 @@ import Berw.External
 #print axioms Berw.tendstoInMeasure_time_div_of_universal
 #print axioms Berw.tendstoInMeasure_newestEndTime_div
 #print axioms Berw.tendstoInMeasure_oldestEndTime_div
+
+#print axioms Berw.thinningNatArg
+#print axioms Berw.thinningNatArg_self
+#print axioms Berw.selectedArgument_thinningNatArg
+#print axioms Berw.integral_thinning_swap
+#print axioms Berw.thinningProduct_mem_Icc
+#print axioms Berw.integrable_bounded_countable
+#print axioms Berw.integral_mem_Icc_zero_one_probability
+#print axioms Berw.thinning_integrand_eq_of_isBERWPath
+#print axioms Berw.ae_theoremB_start
+#print axioms Berw.exists_deterministic_TheoremB
+
+#print axioms Berw.measurable_switchedInitialBits
+#print axioms Berw.measurable_switchedInitialWindow
+#print axioms Berw.occupancy_switchedInitialWindow
+#print axioms Berw.windowWeight_switchedInitialWindow
+#print axioms Berw.fullCountAt_sub_eq_sum_Ico
+#print axioms Berw.weight_mono_of_nonneg
+#print axioms Berw.weight_mul_fullCountAt_sub_le_windowWeight
+#print axioms Berw.switched_weight_ge_half_increment
+#print axioms Berw.measurableSet_absorptionTime_le_nat
+#print axioms Berw.switchedRescaledAbsorption_le_neg_iff
+#print axioms Berw.measurableSet_switchedRescaledAbsorption_le_neg
+#print axioms Berw.switchedWindowKernel_absorption_real
+#print axioms Berw.switchedWindowKernel_rescaledAbsorption_real
+#print axioms Berw.switchedWindowKernel_rescaledAbsorption_le_R9
+#print axioms Berw.switchedCouplingMeasure_rescaledAbsorption_real
+#print axioms Berw.switchedWindowKernel_rescaledAbsorption_le_exp_increment
+#print axioms Berw.exists_uniform_switched_leftAbsorption_bound
+
+#print axioms Berw.R17.integral_position_empiricalMeasure
+#print axioms Berw.R17.integral_position_profileLimitMeasure
+#print axioms Berw.R17.ae_tendsto_integral_position_empiricalMeasure
+#print axioms Berw.R17.choiceOfWindow_integral
+#print axioms Berw.R17.measureReal_windowDeviationSet_le
+#print axioms Berw.R17.switchedMeasure_real_deviationSet
+#print axioms Berw.R17.integral_window_fiber
+#print axioms Berw.R17.switchedDeviation_le_of_prefixBound
+#print axioms Berw.R17.tendsto_switchedDeviation
+#print axioms Berw.R17.map_fst_switchedMeasure
+#print axioms Berw.R17.conditionalMeanTotal_eq
+#print axioms Berw.R17.ae_tendsto_conditionalMeanTotal
+#print axioms Berw.R17.switchedMeasure_real_meanDeviationSet
+#print axioms Berw.R17.tendsto_meanDeviation
+#print axioms Berw.R17.totalDeviation_subset
+#print axioms Berw.R17.r17_normalized_totalActivity_tendsto_probability
