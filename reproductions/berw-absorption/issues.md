@@ -18,4 +18,4 @@ Chưa phát hiện lỗi toán học được xác nhận trong các bước đ�
 
 ## Giới hạn
 
-Đây chưa phải audit từng dòng của toàn bộ lập luận xác suất và giải tích. Các chứng minh về Markov chain mixing, vague tightness, Cox convergence, uniform integrability và hội tụ moment chưa được tái cấu trúc đầy đủ thành chuỗi Lean. Vì vậy không được kết luận “bản thảo đã được xác minh toàn bộ”. Không có reviewer độc lập; chỉ có tác giả agent tự rà soát và các kiểm tra Lean/Python nêu trong báo cáo.
+Đây chưa phải audit từng dòng của toàn bộ lập luận xác suất và giải tích. Các chứng minh về Markov chain mixing, vague tightness, Cox convergence, uniform integrability và hội tụ moment chưa được tái cấu trúc đầy đủ thành chuỗi Lean. Vì vậy không được kết luận “bản thảo đã được xác minh toàn bộ”. R22/R25 có một thành viên Kimi K3.1 Pro viết và một coordinator khác đọc lại, kiểm tra source fidelity và clean-rebuild; đây là model review riêng cho hai kết quả đó, không phải independent human review hay review toàn bản thảo.

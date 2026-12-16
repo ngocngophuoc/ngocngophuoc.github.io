@@ -2,7 +2,7 @@
 
 **Nguồn:** tệp TeX người dùng cung cấp, SHA-256 `67795ce69f1f764b5e47f6ccbee19747ab291d4bbdc9c216bf0ca35efd5ba0ef`, nhận ngày 2026-12-16. Tác giả để trống trong tệp; không có số phiên bản.
 
-> **Trạng thái:** ít nhất **25** kết quả trọng yếu được lập danh mục (inventory một phần); **6** được hình thức hóa toàn bộ hoặc một phần; **4** được chứng minh đúng như khẳng định đã chọn trong bản thảo (**0** từ giả định ngoài, **4** theo chứng minh của bản thảo); **0** bị bác bỏ; **2** chỉ được chứng minh ở dạng đại số thu hẹp; **0** được hình thức hóa nhưng bỏ dở bằng `sorry`. Issues: **0 fatal, 0 major, 0 minor confirmed, 0 suspected**. Reproduction: **2/2** nhóm kiểm tra đạt. **Các định lý chính A, B, C chưa được chứng minh trong Lean.**
+> **Trạng thái:** ít nhất **25** kết quả trọng yếu được lập danh mục (inventory một phần); **8** được hình thức hóa toàn bộ hoặc một phần; **6** được chứng minh đúng như khẳng định đã chọn trong bản thảo (**0** từ giả định ngoài, **6** theo chứng minh của bản thảo); **0** bị bác bỏ; **2** chỉ được chứng minh ở dạng đại số thu hẹp; **0** được hình thức hóa nhưng bỏ dở bằng `sorry`. Issues: **0 fatal, 0 major, 0 minor confirmed, 0 suspected**. Reproduction: **2/2** nhóm kiểm tra đạt. **Các định lý chính A, B, C chưa được chứng minh trong Lean.**
 
 ## 1. Bản thảo và phạm vi
 
@@ -64,12 +64,12 @@ Giá trị `C_p` trên là kết quả tính lại độc lập, không phải m
 | R19 | `eq:mgf`, moments | — | Not formalized | Not proved | n/a |
 | R20 | Bernoulli first step | — | Not formalized | Not proved | n/a |
 | R21 | `eq:B`, first difference | `B_zero`, `B_rec`, `B_step`; hỗ trợ bởi `one_le_B` | **Exact:** integer recurrence, negative indices và first difference | **Proved** | Follows the paper |
-| R22 | Monotone/bounded `B`, `B_∞` | — (`one_le_B` chỉ là helper) | Chưa formal hóa cả khẳng định | Not proved | n/a |
+| R22 | Monotone/bounded `B`, `B_∞` | `B_nat_mono`, `B_int_mono`, `B_le_inv_one_sub`, `B_le_inv_one_sub_int`, `tendsto_B_inv_one_sub`; các hệ quả `B_prob_*` | **Exact** với `0≤p<1`, `0<m`; dạng tổng quát `0≤b`, `0<m`, `mb<1` | **Proved**; Ultramath `smxpx7b5w/m6`, coordinator đọc và clean-rebuild lại | Follows the paper, chi tiết hóa phép hội tụ đơn điệu |
 | R23 | Lemma 5.1 | — (R13 chỉ là bước mở đầu) | Chưa formal hóa a.s. limit/moments/profile | Not proved | n/a |
 | R24 | Hai vị trí đầu/cuối | — | Not formalized | Not proved | n/a |
-| R25 | Existence/uniqueness của `λ` | — | Các phép tính R14 giả định root đã cho | Not proved | n/a |
+| R25 | Existence/uniqueness của `λ` | `continuous_weight_one`, `strictMono_weight_one`, `tendsto_weight_one_atTop`, `exists_weight_one`, `exists_unique_lambda_integral`, `exists_unique_lambda` | **Exact:** `0<p<1`; cả tồn tại/duy nhất và hai dạng phương trình | **Proved**; Ultramath `smxpx7b5w/m8`, coordinator đọc và clean-rebuild lại | Follows the paper, làm chặt IVT và tính đơn điệu |
 
-Tổng cộng **17 định lý Lean** được liệt kê trong audit; con số này gồm các helper lemmas và không tương ứng với 17 kết quả của bản thảo.
+Tổng cộng **36 định lý Lean** được liệt kê trong audit; con số này gồm các helper lemmas và không tương ứng với 36 kết quả của bản thảo. R22/R25 là hai kết quả được chấp nhận rồi tích hợp từ swarm Ultramath; các phần còn đang chạy chưa được tính là completed.
 
 ## 6. External assumptions
 
@@ -77,7 +77,7 @@ Tổng cộng **17 định lý Lean** được liệt kê trong audit; con số 
 
 | External axioms in Lean | Dùng bởi | Kết quả `#print axioms` |
 |---|---|---|
-| 0 | Không có | Chỉ `propext`, `Classical.choice`, `Quot.sound` cho cả 17 tên được audit |
+| 0 | Không có | Chỉ `propext`, `Classical.choice`, `Quot.sound` cho cả 36 tên được audit |
 
 ## 7. Commands và versions
 
@@ -92,8 +92,8 @@ Script xóa và tạo lại chỉ `lean/.build`, compile từng module theo th�
 
 ## 8. Chưa làm
 
-- Chưa formal hóa R1–R3, R6–R12, R16–R20, R22–R25; lý do chính là cần xây dựng probability process, conditional expectation, renewal/mixing estimates, asymptotic analysis, point-process topology và moment convergence, không chỉ các phép đại số hiện có.
+- Chưa formal hóa R1–R3, R6–R12, R16–R20, R23–R24; đặc biệt **không có phần nào của A/B/C được tuyên bố đã chứng minh** chỉ từ các tiền đề hiện tại. Cần xây dựng probability process, conditional expectation, renewal/mixing estimates, asymptotic analysis, point-process topology và moment convergence.
 - Chưa xác nhận E1–E6 với ấn bản gốc vì các kết quả Lean hiện tại không dùng chúng; không có phát biểu nào về tính đúng đắn của các citation này.
 - Chưa chạy bất kỳ code nào của tác giả; chỉ chạy code mới viết trong `repro/`.
-- Không có reviewer độc lập. Tự rà soát source fidelity được hỗ trợ bởi Lean statement checks nhưng không thay thế phản biện độc lập.
-- Chưa đẩy lên GitHub: connector báo `github_not_connected`, tức chưa có repository nào được kết nối trong project settings. Không sử dụng mật khẩu, token hay SSH key.
+- R22 được viết bởi thành viên `m6` của Ultramath `smxpx7b5w` (`moonshotai/kimi-k3.1-pro`) và R25 bởi `m8`; coordinator đọc source, so với bản thảo, clean-rebuild riêng và đọc axiom output trước khi chấp nhận. Các hướng khác vẫn đang chạy, không được ghi nhận như đã review. Không có reviewer người độc lập.
+- Phiên bản Lean cũ đã đưa lên repo `ngocngophuoc/ngocngophuoc.github.io`, nhánh `main`, commit hợp nhất `a3da637ccabe657af440df671eac3251ecf7949e`. Các bổ sung A/B/C/dependencies mới sẽ chỉ được push sau khi đã build/audit. Không sử dụng mật khẩu, token hay SSH key.
