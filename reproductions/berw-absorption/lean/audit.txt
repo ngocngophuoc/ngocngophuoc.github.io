@@ -401,3 +401,16 @@
 'Berw.integral_disappearancePointMeasure_approx_le_of_card_le' depends on axioms: [propext,
  Classical.choice,
  Quot.sound]
+'Berw.summable_abs_pow_div_gamma' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.summable_pow_div_gamma' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.stronglyMeasurable_fullLimit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.integrable_fullLimit_rpow_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.integral_fullLimit_pow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.integrable_fullLimit_pow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.integral_fullLimit_expTerm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.integral_norm_fullLimit_expTerm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.integrable_tsum_of_summable_integral_norm'' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.summable_integral_norm_fullLimit_expTerm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.integrable_exp_fullLimit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.integral_exp_fullLimit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.hasSum_fullLimit_mgf' depends on axioms: [propext, Classical.choice, Quot.sound]

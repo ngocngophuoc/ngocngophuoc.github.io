@@ -24,7 +24,7 @@ cd ../repro
 ./check.sh
 ```
 
-Exit code `0` của `check.sh` đồng nghĩa: clean rebuild thành công, audit `#print axioms` chạy được cho **391 axiom records (390 tên riêng biệt)**, và không có `sorry`/`admit`/`native_decide`/tiên đề riêng trong Lean source. Mọi record chỉ dùng `propext`, `Classical.choice`, `Quot.sound`. Trong giai đoạn campaign, lệnh này xếp hàng qua `flock` dùng chung để tránh quá tải 4 CPU.
+Exit code `0` của `check.sh` đồng nghĩa: clean rebuild thành công, audit `#print axioms` chạy được cho **404 axiom records (403 tên riêng biệt)**, và không có `sorry`/`admit`/`native_decide`/tiên đề riêng trong Lean source. Mọi record chỉ dùng `propext`, `Classical.choice`, `Quot.sound`. Trong giai đoạn campaign, lệnh này xếp hàng qua `flock` dùng chung để tránh quá tải 4 CPU.
 
 ## Các module Lean
 
@@ -43,6 +43,7 @@ Exit code `0` của `check.sh` đồng nghĩa: clean rebuild thành công, audit
 | `Berw/MittagLeffler.lean` | (5.2), product form và uniqueness của normalized recurrence |
 | `Berw/GammaRatio.lean` | Gamma-ratio limit và hai-phía bounds toàn miền `t>−1` |
 | `Berw/FullHistory.lean`–`Berw/FullProfile.lean`; `Berw/RpowUI.lean` | Actual full-memory process, normalized martingale/ML limit, positivity, real-order UI/moments và floor profile masses |
+| `Berw/FullMGF.lean` | Genuine all-real exponential integrability và `E exp(tZ_p)=∑t^k/Γ(1+pk)` |
 | `Berw/FamilyMoments.lean`; `Berw/PolynomialComparison.lean`; `Berw/ConditionalComparison.lean` | R5/R6: mean recurrence, product-PGF moments và condExp comparison |
 | `Berw/Renewal*.lean`; `Berw/Residual*.lean`; `Berw/TiltRoot.lean` | R7: tilt, renewal bounds và residual stationary law |
 | `Berw/Activity.lean`; `Berw/Variance.lean`; `Berw/Tails.lean` | R17/R18: finite activity, martingale variance, scalar tail tools; stopping và uniform tail chưa xong |

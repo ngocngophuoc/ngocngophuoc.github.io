@@ -89,3 +89,7 @@
 79. CHECK #78 [model]: PASS compact upper-level geometry, arbitrary tests/tail indicators, exact strict/non-strict region counts và epsilon-card error được đối chiếu source — notes.md#31
 80. CHECK #78 [lean]: PASS independent clean build 13 standard-only records; integrated root rebuild 391/390 và forbidden scan pass — notes.md#31
 - checkpoint after #80: progress
+81. PROVED: Actual fullLimit MGF series for every real t: absolute convergence, genuine exponential integrability và E exp(tZ_p)=Σt^k/Γ(1+pk); empirical weak topology OPEN — ultramath:smxq2qz95/m4
+82. CHECK #81 [model]: PASS block/factorial/Gamma-monotonicity, UI extraction, exact integrated norms và separate ENorm integrability checked; all-real domain và coefficients đúng source — notes.md#32
+83. CHECK #81 [lean]: PASS independent source rebuild 13 standard-only records; integrated clean DAG 404/403 including apostrophe-name audit, forbidden scan pass — notes.md#32
+- checkpoint after #83: progress

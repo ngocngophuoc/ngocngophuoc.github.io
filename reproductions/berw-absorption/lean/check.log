@@ -599,6 +599,15 @@ Hint: The binding can be removed (if unused) or named `_` (if used implicitly). 
   [apply] _hp₁
 
 Note: This linter can be disabled with `set_option linter.unusedVariables false`
+BUILD Berw/FullMGF
+Berw/FullMGF.lean:24:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
 BUILD Berw/TheoremACumulants
 Berw/TheoremACumulants.lean:66:12: warning: This simp argument is unused:
   one_div
@@ -1143,6 +1152,19 @@ BUILD Berw/Audit
 'Berw.integral_disappearancePointMeasure_approx_le_of_card_le' depends on axioms: [propext,
  Classical.choice,
  Quot.sound]
+'Berw.summable_abs_pow_div_gamma' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.summable_pow_div_gamma' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.stronglyMeasurable_fullLimit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.integrable_fullLimit_rpow_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.integral_fullLimit_pow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.integrable_fullLimit_pow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.integral_fullLimit_expTerm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.integral_norm_fullLimit_expTerm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.integrable_tsum_of_summable_integral_norm'' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.summable_integral_norm_fullLimit_expTerm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.integrable_exp_fullLimit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.integral_exp_fullLimit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.hasSum_fullLimit_mgf' depends on axioms: [propext, Classical.choice, Quot.sound]
 BUILD Berw
 AUDIT Berw/Audit.lean
 'Berw.B_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
@@ -1548,6 +1570,19 @@ AUDIT Berw/Audit.lean
 'Berw.integral_disappearancePointMeasure_approx_le_of_card_le' depends on axioms: [propext,
  Classical.choice,
  Quot.sound]
+'Berw.summable_abs_pow_div_gamma' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.summable_pow_div_gamma' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.stronglyMeasurable_fullLimit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.integrable_fullLimit_rpow_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.integral_fullLimit_pow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.integrable_fullLimit_pow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.integral_fullLimit_expTerm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.integral_norm_fullLimit_expTerm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.integrable_tsum_of_summable_integral_norm'' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.summable_integral_norm_fullLimit_expTerm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.integrable_exp_fullLimit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.integral_exp_fullLimit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.hasSum_fullLimit_mgf' depends on axioms: [propext, Classical.choice, Quot.sound]
 FORBIDDEN-TOKEN SCAN
 PASS: no sorry/admit/native_decide/axiom tokens in Lean sources
 PASS: clean build and axiom audit completed

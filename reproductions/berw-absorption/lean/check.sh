@@ -71,6 +71,7 @@ modules=(
   Berw/FullMomentLimits
   Berw/FullUI
   Berw/FullProfile
+  Berw/FullMGF
   Berw/TheoremACumulants
   Berw/R19TailMoments
   Berw/External

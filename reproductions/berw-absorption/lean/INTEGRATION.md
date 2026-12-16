@@ -84,3 +84,10 @@ These files construct the genuine full-memory BERW by Ionescu–Tulcea, prove it
 Accepted and integrated `smxq2qz95/m8/TheoremCStep2.lean` after independent source review and a clean private build. Its 13 principal declarations are now centrally audited. The actual disappearance measure has exact finite label mass and upper-region counts; the file proves compact upper-level geometry, support vanishing below a real level, compact-rectangle/exhaustion comparisons and the `ε · count` approximation bound for arbitrary tests, including tail indicators.
 
 These are deterministic ingredients only. Staircase approximation, stochastic count tightness and vague/PPP convergence remain open. The clean full DAG passed with **391 records / 390 distinct names**, all standard-only.
+
+
+## Phase 4: actual Mittag–Leffler MGF series
+
+Accepted and integrated `smxq2qz95/m4/FullMGF.lean` after checking absolute convergence, real-power integrability, exact integrated norms and the separate ENorm integrability argument. The 13 new central audits include `integrable_exp_fullLimit`, `integral_exp_fullLimit` and `hasSum_fullLimit_mgf`: for every real `t`, the actual full-history limit is exponentially integrable and its MGF is `∑ t^k / Gamma (1+p*k)`.
+
+This completes the MGF-series component of R23, not the separate empirical weak-measure statement. The full clean DAG passed with **404 records / 403 distinct names**, all standard-only. The count uses an apostrophe-aware parser because one helper declaration itself ends in `'`.

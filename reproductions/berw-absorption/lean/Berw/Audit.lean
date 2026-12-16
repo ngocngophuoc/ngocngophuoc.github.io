@@ -29,6 +29,7 @@ import Berw.R27
 import Berw.MultivariateObservation
 import Berw.TheoremACumulants
 import Berw.FullProfile
+import Berw.FullMGF
 import Berw.TheoremCObservations
 import Berw.TheoremCStep2
 import Berw.R19TailMoments
@@ -442,3 +443,17 @@ import Berw.External
 #print axioms Berw.disappearancePointMeasure_real_rectangle_le_card
 #print axioms Berw.disappearancePointMeasure_exhaustion_le
 #print axioms Berw.integral_disappearancePointMeasure_approx_le_of_card_le
+
+#print axioms Berw.summable_abs_pow_div_gamma
+#print axioms Berw.summable_pow_div_gamma
+#print axioms Berw.stronglyMeasurable_fullLimit
+#print axioms Berw.integrable_fullLimit_rpow_all
+#print axioms Berw.integral_fullLimit_pow
+#print axioms Berw.integrable_fullLimit_pow
+#print axioms Berw.integral_fullLimit_expTerm
+#print axioms Berw.integral_norm_fullLimit_expTerm
+#print axioms Berw.integrable_tsum_of_summable_integral_norm'
+#print axioms Berw.summable_integral_norm_fullLimit_expTerm
+#print axioms Berw.integrable_exp_fullLimit
+#print axioms Berw.integral_exp_fullLimit
+#print axioms Berw.hasSum_fullLimit_mgf
