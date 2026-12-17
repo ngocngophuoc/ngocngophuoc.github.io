@@ -256,3 +256,10 @@
 216. PROVED: Phase-8.2 compact-support theorem and four supporting interfaces integrated from #212 #214 with namespace compatibility only; actual vague, nondegenerate highest and full R16 remain open — notes.md#88
 217. CHECK #216 [lean]: PASS: clean job jmxqys9tv rebuilt all 125 modules, central audit matched 1021 records over 1020 distinct names with all 25 new records, standard dependencies only, no forbidden tokens or external declarations — notes.md#88
 - checkpoint after #217: progress
+218. PROVED: Actual projective-vague ProbabilityMeasure convergence of selected BERW disappearance laws on metric Set.Icc 0 1 to the genuine global target, fixed/existential root, only hV/hprofile stochastic inputs; nondegenerate highest and generalβ remain open, by #212 #214 #216 — notes.md#92
+219. CHECK #218 [lean]: PASS: coordinator reran the complete Phase-8.5 chain jmxr228q8 and read exact public sources; both main axiom records standard-only, correct actual source/target/root and no remaining topology/convergence premise — notes.md#92
+220. PROVED: Countable global networks, mass-box representative Borel measurability, compact-metric finite/PPP topology and reduced noOuter assembly; exact original topology and stated host constraints, by #216 — notes.md#91
+221. CHECK #220 [lean]: PASS: independently checked mass-filled sections, exact comap cemetery cancellation, subtype borel_comap, global network measurability, compact host second countability and Borel product identities; no global homeomorphism claim — notes.md#91
+222. PROVED: Integrated Phase-8.5 metric-host actual projective-vague limit and all required finite-test, mass-section, Borel-network, compact-metric and noOuter infrastructure from #218 #220; generalβ and nondegenerate highest/R16 remain open — notes.md#93
+223. CHECK #222 [lean]: PASS: job jmxr9r98m cleanly compiled all 136 modules, output matched central sequence of 1102 records over 1101 names and 81 new records, standard axioms only, no forbidden tokens or external declarations — notes.md#93
+- checkpoint after #223: progress

@@ -93,6 +93,17 @@ import Berw.TopologicalStep2
 import Berw.ActualDisappearanceLaplaceMeasurable
 import Berw.TheoremCActualVectorGlobal
 import Berw.TheoremCCompactSupportLimit
+import Berw.FiniteVagueTests
+import Berw.GlobalTargetTightness
+import Berw.AlternativeLaplace
+import Berw.TheoremCVagueLawAssembly
+import Berw.CompactMetricVague
+import Berw.VagueClassMeasureEquiv
+import Berw.VagueClassMassSection
+import Berw.NetworkBorel
+import Berw.Phase85Network
+import Berw.ReducedAssembly
+import Berw.Phase85Assembly
 import Berw.External
 
 #print axioms Berw.B_zero
@@ -1161,3 +1172,92 @@ import Berw.External
 #print axioms Berw.tendsto_step2Staircase_selectedThreshold_global
 #print axioms Berw.tendsto_compactSupport_selectedThreshold_global_of_root
 #print axioms Berw.exists_tendsto_compactSupport_selectedThreshold_global
+
+-- Phase 8.5: additive vague test families and their weak-convergence criterion.
+#print axioms Berw.VagueCoordinateTest.continuous_evalFamily
+#print axioms Berw.VagueCoordinateTest.measurable_evalFamily
+#print axioms Berw.VagueCoordinateTest.evalFamily_nonneg
+#print axioms Berw.VagueCoordinateTest.evalFamily_append
+#print axioms Berw.VagueCoordinateTest.evalFamily_vagueOfFiniteMeasure
+#print axioms Berw.VagueCoordinateTest.hasCompactSupport_rawTest
+#print axioms Berw.VagueCoordinateTest.hasCompactSupport_rawFamily
+#print axioms Berw.VagueCoordinateTest.evalFamily_add
+#print axioms Berw.VagueCoordinateTest.measurable_vagueOfFiniteMeasure_coordinates
+#print axioms Berw.VagueCoordinateTest.integral_map_vagueOfFiniteMeasure_coordinates_exp_neg_evalFamily
+#print axioms Berw.finiteMeasure_restrict_range_eq_of_cemeteryFree_integral_eq
+#print axioms Berw.vagueClass_eq_of_vagueIntegral_eq
+#print axioms Berw.VagueCoordinateTest.evalFamily_separatesPoints
+#print axioms Berw.VagueCoordinateTest.exists_commonCutoff_rawFamily
+#print axioms Berw.VagueCoordinateTest.evalFamily_disappearanceVagueCoordinates
+#print axioms Berw.VagueCoordinateTest.eval_globalVagueCoordinates_of_ne_top
+#print axioms Berw.isFiniteMeasureOnCompacts_of_forall_vagueRegion_ne_top
+#print axioms Berw.VagueCoordinateTest.evalFamily_globalVagueCoordinates_of_ne_top
+#print axioms Berw.VagueCoordinateTest.integral_globalVagueLaw_exp_neg_evalFamily
+#print axioms Berw.ProbabilityMeasure.exists_tight_tendsto_ultrafilter_of_tight
+#print axioms Berw.ProbabilityMeasure.tendsto_of_tight_of_mem_subalgebra
+#print axioms Berw.ProbabilityMeasure.tendsto_of_tight_of_laplace_of_tight_noOuter
+
+-- Phase 8.5: source/target projective laws and their finite-test limits.
+#print axioms Berw.map_count_sigmaFinitePPPBaseMeasure
+#print axioms Berw.finitePPPConfiguration_univ
+#print axioms Berw.sigmaFinitePPPInitialConfiguration_univ
+#print axioms Berw.exists_compact_poisson_compl_le
+#print axioms Berw.isTightMeasureSet_theoremCGlobalVagueLaw
+#print axioms Berw.Phase83.t2Space_vagueCoordinates_of_outer_onePoint
+#print axioms Berw.Phase83.actualVagueLaw
+#print axioms Berw.Phase83.evalFamily_globalVagueCoordinates_of_forall_ne_top
+#print axioms Berw.Phase83.integral_actualVagueLaw_exp_neg_evalFamily
+#print axioms Berw.Phase83.integral_globalVagueLaw_exp_neg_evalFamily
+#print axioms Berw.Phase83.tendsto_evalFamily_actualVagueLaw_of_root
+#print axioms Berw.Phase83.exists_tendsto_evalFamily_actualVagueLaw
+#print axioms Berw.Phase83.tendsto_actualVagueLaw_of_root_of_interfaces
+#print axioms Berw.Phase83.exists_tendsto_actualVagueLaw_of_interfaces
+
+-- Phase 8.5: compact-metric topology, finite-measure equivalence and sections.
+#print axioms Berw.Phase84Host.secondCountableTopology_onePoint
+#print axioms Berw.Phase84Host.pseudoMetrizableSpace_onePoint
+#print axioms Berw.Phase84Host.denseRange_denseRealTests
+#print axioms Berw.Phase84Host.finiteMeasureEval_injective
+#print axioms Berw.Phase84Host.isInducing_finiteMeasureEval
+#print axioms Berw.Phase84Host.comap_finiteMeasureEval
+#print axioms Berw.Phase84Host.borelSpace_finiteMeasure
+#print axioms Berw.vagueClassToFiniteMeasure
+#print axioms Berw.finiteMeasureToVagueClass
+#print axioms Berw.vagueClassEquivFiniteMeasure
+#print axioms Berw.measurable_vagueClassToFiniteMeasure
+#print axioms Berw.measurable_finiteMeasureToVagueClass
+#print axioms Berw.vagueClassMeasurableEquivFiniteMeasure
+#print axioms Berw.vagueCoordinatesMeasurableEquiv
+#print axioms Berw.massFilledVagueMeasure
+#print axioms Berw.integral_massFilledVagueMeasure_of_aliveMass_le
+#print axioms Berw.mass_massFilledVagueMeasure_of_aliveMass_le
+#print axioms Berw.quotientOnMass
+#print axioms Berw.massFilledVagueMeasureOn
+#print axioms Berw.continuous_massFilledVagueMeasureOn
+#print axioms Berw.isEmbedding_massFilledVagueMeasureOn
+
+-- Phase 8.5: countable Borel networks and exact metric-host assembly.
+#print axioms Berw.Phase84Host.IsNetwork
+#print axioms Berw.Phase84Host.NetworkCylinderIndex
+#print axioms Berw.Phase84Host.networkCylinder
+#print axioms Berw.Phase84Host.borelSpace_pi_of_countable_network
+#print axioms Berw.Phase85.secondCountableTopology_finiteMeasure
+#print axioms Berw.Phase85.secondCountableTopology_vagueAliveMassBounded
+#print axioms Berw.Phase85.measurable_massFilledVagueMeasure
+#print axioms Berw.Phase85.vagueClassNetwork
+#print axioms Berw.Phase85.t2Space_vagueClass
+#print axioms Berw.Phase85.isCompact_vagueAliveMassBounded
+#print axioms Berw.Phase85.countable_vagueClassNetwork
+#print axioms Berw.Phase85.isNetwork_vagueClassNetwork
+#print axioms Berw.Phase85.measurable_vagueClassNetwork
+#print axioms Berw.Phase85.opensMeasurableSpace_vagueClass
+#print axioms Berw.Phase85.isClosed_vagueAliveMassBounded
+#print axioms Berw.Phase85.comap_massFilledVagueMeasure
+#print axioms Berw.Phase85.borel_measurable_vagueClassToFiniteMeasure
+#print axioms Berw.Phase85.borelSpace_vagueClass
+#print axioms Berw.Phase85.borelSpace_vagueCoordinates
+#print axioms Berw.Phase84.t2Space_vagueCoordinates_of_evalFamily_separating
+#print axioms Berw.Phase84.tendsto_actualVagueLaw_of_root_of_borel_separation
+#print axioms Berw.Phase84.exists_tendsto_actualVagueLaw_of_borel_separation
+#print axioms Berw.Phase85.tendsto_metricUnitInterval_actualVagueLaw_of_root
+#print axioms Berw.Phase85.exists_tendsto_metricUnitInterval_actualVagueLaw

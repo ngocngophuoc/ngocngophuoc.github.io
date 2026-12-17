@@ -2,7 +2,7 @@
 
 ## Completed source result IDs and audit
 
-The clean 125-module DAG has **1.021 axiom records over 1.020 distinct declarations**, all depending only on `propext`, `Classical.choice`, and `Quot.sound`. The full `check.sh` run passed with no forbidden placeholders or project axioms; `External.lean` remains comment-only.
+The clean 136-module DAG has **1.102 axiom records over 1.101 distinct declarations**, all depending only on `propext`, `Classical.choice`, and `Quot.sound`. The full `check.sh` run passed with no forbidden placeholders or project axioms; `External.lean` remains comment-only.
 
 Complete IDs:
 
@@ -34,16 +34,22 @@ R1 alone remains wholly unformalized. No main Theorem A/B/C package is complete,
 - **Topology and target coordinates:** `TheoremCLaplaceTopology` proves tight Laplace-to-weak convergence without a Polish premise, retaining `T2Space`, `BorelSpace`, `HasOuterApproxClosed`, both tightness assumptions and separating additive tests. `TheoremCGlobalVague` constructs the target coordinate law and exact integer/compact-support transforms only; it never asserts actual source-to-target convergence.
 - **One-atom stability:** `HighestSingleAtom` proves label-preserving eventual singleton stabilization under Dirac restriction limits and the induced finite-height highest-pair statement. It is not a general nondegenerate vague-to-highest proof.
 
-## Arbitrary compact-support limit proved; vague assembly remains open
+## Compact-support limit and metric-host projective-vague convergence proved
 
-The old abandoned Phase-8 `TheoremCCompactLimit.lean` remains excluded. The Phase-8.2 result is a new accepted self-contained module built on the separately proved height identities, finite-tail transforms and count-tail infrastructure. It proves the single-test arbitrary nonnegative compact-support Laplace limit, not a general vague law or all of Theorem C.
+The old abandoned Phase-8 `TheoremCCompactLimit.lean` remains excluded. Phase 8.2 established the single-test arbitrary nonnegative compact-support Laplace limit, not a general-β vague theorem or all of Theorem C. Phase 8.5 then supplied the real `ProbabilityMeasure.tendsto` theorem for actual projective-vague disappearance laws to `theoremCGlobalVagueLaw` on definitionally `Set.Icc (0:ℝ) 1`, in fixed-root and existential-root forms, with only hV/hprofile as stochastic convergence inputs.
 
-The remaining work is to identify or instantiate the final vague-state structure, represent compact tests by a separating projective family, prove actual source-to-target vague convergence and transfer it to a nondegenerate highest/last-label limit. The conditional R16 `hC`/Cox/triple assembly remains explicit and open despite the unconditional single-test limit.
+`FiniteVagueTests` and `TheoremCVagueLawAssembly` turn every finite coordinate list into one nonnegative compact-support raw test and identify its actual/target map integrals. `GlobalTargetTightness` constructs exact target count boxes. `AlternativeLaplace` keeps cluster laws inside Prokhorov-tail boxes and identifies bounded-continuous integrals rather than using unwarranted generic measure extensionality. `CompactMetricVague` proves one-point second countability/pseudo-metrizability and finite-measure Borel/evaluation facts for compact second-countable hosts.
+
+`Phase85Network` constructs a global countable network from fixed-mass boxes: each basis image is $A_n$ intersected with the global filled preimage of an ambient weak-open set. The representative is then shown Borel measurable from mass-filled sections on closed compact boxes and exact `comap_massFilledVagueMeasure`, using `borel_comap` rather than a global continuity/homeomorphism. `NetworkBorel` extends this to the countable product, while `Phase85Assembly` uses pseudo-metrizability for HasOuter and cemetery-free separation to discharge hsep. It has no `BorelSpace`, `T2Space`, `HasOuterApproxClosed` or convergence premise left in its public statement.
+
+Phase-8.4 verified a genuine limit to broader β generality rather than manufacturing an instance: HasOuter would require perfectly normal β, while weak measure dual equality cannot separate a non-Radon Borel measure from its different RMK regularization. General first-countable compact Hausdorff hosts (Fremlin 439K) and closed non-Gδ examples refute those interfaces. None of these is a manuscript error or a counterexample to the metric `[0,1]` convergence.
+
+R11 is still partial at the level of the full manuscript: nondegenerate highest/last-label transfer and full conditional/unconditional R16 spatial/triple convergence remain open, while goal #1 stays OPEN because A/B/C are not complete.
 
 ## Next exact targets
 
-1. Use `exists_tendsto_compactSupport_selectedThreshold_global` together with projective-vague tightness and the correct target coordinates to establish actual vague convergence, then handle nondegenerate highest-point stability.
-2. Instantiate R16's `hC` (conditional on full histories) from the new compact-support limit where its exact parameter/profile interfaces permit, and derive the spatial/triple limit without assembling an unconditional result as the conditional one.
+1. Transfer the genuine metric-host projective-vague limit to nondegenerate highest points and last labels, including unique-maximum/empty/multiplicity handling.
+2. Instantiate R16's `hC` (conditional on full histories) from the new compact-support and projective-vague limits where its exact parameter/profile interfaces permit, and derive the spatial/triple limit without substituting the unconditional theorem for the conditional one.
 3. Convert fixed-window PGF limits into Poisson/compound-Poisson law convergence and connect the general-a CDF input to random histories for R12 and a real-valued limit for R24.
 4. Use completed R17/R18 and actual weak-limit inputs for R19 and Theorem A's polynomial moments, mean and variance.
 

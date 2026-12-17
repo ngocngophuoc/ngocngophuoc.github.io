@@ -137,6 +137,17 @@ modules=(
   Berw/ActualDisappearanceLaplaceMeasurable
   Berw/TheoremCActualVectorGlobal
   Berw/TheoremCCompactSupportLimit
+  Berw/FiniteVagueTests
+  Berw/GlobalTargetTightness
+  Berw/AlternativeLaplace
+  Berw/TheoremCVagueLawAssembly
+  Berw/CompactMetricVague
+  Berw/VagueClassMeasureEquiv
+  Berw/VagueClassMassSection
+  Berw/NetworkBorel
+  Berw/Phase85Network
+  Berw/ReducedAssembly
+  Berw/Phase85Assembly
   Berw/External
   Berw/Audit
   Berw

@@ -24,7 +24,7 @@ cd ../repro
 ./check.sh
 ```
 
-Exit code `0` của `check.sh` đồng nghĩa: clean rebuild thành công của **125 modules**, audit `#print axioms` chạy được cho **1.021 axiom records (1.020 tên riêng biệt)**, và không có `sorry`/`admit`/`native_decide`/tiên đề riêng trong Lean source. Mọi record chỉ dùng `propext`, `Classical.choice`, `Quot.sound`. Trong giai đoạn campaign, lệnh này xếp hàng qua `flock` dùng chung để tránh quá tải 4 CPU.
+Exit code `0` của `check.sh` đồng nghĩa: clean rebuild thành công của **136 modules**, audit `#print axioms` chạy được cho **1.102 axiom records (1.101 tên riêng biệt)**, và không có `sorry`/`admit`/`native_decide`/tiên đề riêng trong Lean source. Mọi record chỉ dùng `propext`, `Classical.choice`, `Quot.sound`. Trong giai đoạn campaign, lệnh này xếp hàng qua `flock` dùng chung để tránh quá tải 4 CPU.
 
 ## Các module Lean
 
@@ -60,6 +60,10 @@ Exit code `0` của `check.sh` đồng nghĩa: clean rebuild thành công của 
 | `Berw/TheoremCCompactLimit.lean`; `Berw/TheoremCVagueAssembly.lean`; `Berw/TheoremCLaplaceTopology.lean` | Finite-tail/joint transforms và tight separating-Laplace weak assembly, kể cả criterion không giả định Polish state |
 | `Berw/TheoremCHeightIntegral.lean`; `Berw/TheoremCPeriodicTails.lean`; `Berw/TheoremCSequenceApprox.lean` | Exact height-intensity/tail identities, periodic mesh bounds, actual finite-tail tightness/TID và count-tail diagonal approximation |
 | `Berw/TheoremCCompactTailPPP.lean`; `Berw/TheoremCActualGlobalLimit.lean`; `Berw/TheoremCGlobalVague.lean` | Actual joint finite-tail transforms tới global PPP và target vague-coordinate law với exact compact-support transform |
+| `Berw/FiniteVagueTests.lean`; `Berw/AlternativeLaplace.lean`; `Berw/TheoremCVagueLawAssembly.lean` | Finite additive cemetery-free coordinate tests và actual Laplace convergence từng test; tight noOuter criterion |
+| `Berw/CompactMetricVague.lean`; `Berw/VagueClassMeasureEquiv.lean`; `Berw/VagueClassMassSection.lean` | Compact-metric finite-measure topology, exact measurable equivalence và fixedmass sections |
+| `Berw/NetworkBorel.lean`; `Berw/Phase85Network.lean`; `Berw/ReducedAssembly.lean`; `Berw/Phase85Assembly.lean` | Countable Borel networks, representative measurability và actual `[0,1]` projective-vague `ProbabilityMeasure.tendsto` |
+| `Berw/GlobalTargetTightness.lean` | Target projective vague law tightness từ canonical slab Poisson counts |
 | `Berw/TheoremCCompactSupportLimit.lean` | Actual arbitrary nonnegative continuous compact-support Laplace limit tới genuine global PPP; fixed-Level signed staircase và all-index count-tail diagonal |
 | `Berw/TheoremCActualVectorGlobal.lean`; `Berw/ActualDisappearanceLaplaceMeasurable.lean` | Actual finite-tail vectors tới genuine restricted global PPP; measurability/integrability của arbitrary disappearance Laplace integrand |
 | `Berw/TheoremCTargetTransform.lean`; `Berw/TopologicalStep2.lean` | Explicit κ–height–position target transform và topological staircase approximation patches |
@@ -97,6 +101,6 @@ Exit code `0` của `check.sh` đồng nghĩa: clean rebuild thành công của 
 
 ## Giới hạn quan trọng
 
-Ba định lý chính A/B/C **chưa** được chứng minh toàn phần. R5, R7–R10, R13–R15, R17–R18 và R21–R23, R25–R27 đã đóng theo phạm vi nguồn. Global sigma-finite PPP/Cox, projective-vague tightness, exact intensity/tail identities, actual finite-tail vector limits, global target coordinates và conditional R16 transport đã được thêm vào clean audit. Theorem C đã có actual single-test arbitrary compact-support Laplace limit, nhưng vẫn thiếu projective/vague assembly và nondegenerate highest transfer; R16 thiếu `hC` full conditional/unconditional limit và triple identification. B/R12/remaining moment packages vẫn `OPEN`.
+Ba định lý chính A/B/C **chưa** được chứng minh toàn phần. R5, R7–R10, R13–R15, R17–R18 và R21–R23, R25–R27 đã đóng theo phạm vi nguồn. Global sigma-finite PPP/Cox, projective-vague tightness, exact intensity/tail identities, actual finite-tail vector limits, global target coordinates và conditional R16 transport đã được thêm vào clean audit. Theorem C đã có actual single-test arbitrary compact-support Laplace limit và actual projective-vague `ProbabilityMeasure.tendsto` trên `[0,1]`; vẫn thiếu nondegenerate highest transfer và full R16 `hC`/triple identification. B/R12/remaining moment packages vẫn `OPEN`.
 
 Các checkpoint đã được push lên `ngocngophuoc/ngocngophuoc.github.io`, nhánh `main`, giữ nguyên website và lịch sử có sẵn. Chỉ các bản qua integration và audit mới được push.

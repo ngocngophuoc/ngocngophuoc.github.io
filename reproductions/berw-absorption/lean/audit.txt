@@ -1149,3 +1149,114 @@
  Classical.choice,
  Quot.sound]
 'Berw.exists_tendsto_compactSupport_selectedThreshold_global' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.VagueCoordinateTest.continuous_evalFamily' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.VagueCoordinateTest.measurable_evalFamily' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.VagueCoordinateTest.evalFamily_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.VagueCoordinateTest.evalFamily_append' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.VagueCoordinateTest.evalFamily_vagueOfFiniteMeasure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.VagueCoordinateTest.hasCompactSupport_rawTest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.VagueCoordinateTest.hasCompactSupport_rawFamily' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.VagueCoordinateTest.evalFamily_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.VagueCoordinateTest.measurable_vagueOfFiniteMeasure_coordinates' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Berw.VagueCoordinateTest.integral_map_vagueOfFiniteMeasure_coordinates_exp_neg_evalFamily' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Berw.finiteMeasure_restrict_range_eq_of_cemeteryFree_integral_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Berw.vagueClass_eq_of_vagueIntegral_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.VagueCoordinateTest.evalFamily_separatesPoints' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.VagueCoordinateTest.exists_commonCutoff_rawFamily' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.VagueCoordinateTest.evalFamily_disappearanceVagueCoordinates' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Berw.VagueCoordinateTest.eval_globalVagueCoordinates_of_ne_top' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Berw.isFiniteMeasureOnCompacts_of_forall_vagueRegion_ne_top' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.VagueCoordinateTest.evalFamily_globalVagueCoordinates_of_ne_top' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Berw.VagueCoordinateTest.integral_globalVagueLaw_exp_neg_evalFamily' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Berw.ProbabilityMeasure.exists_tight_tendsto_ultrafilter_of_tight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Berw.ProbabilityMeasure.tendsto_of_tight_of_mem_subalgebra' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.ProbabilityMeasure.tendsto_of_tight_of_laplace_of_tight_noOuter' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Berw.map_count_sigmaFinitePPPBaseMeasure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.finitePPPConfiguration_univ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.sigmaFinitePPPInitialConfiguration_univ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.exists_compact_poisson_compl_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.isTightMeasureSet_theoremCGlobalVagueLaw' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.Phase83.t2Space_vagueCoordinates_of_outer_onePoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.Phase83.actualVagueLaw' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.Phase83.evalFamily_globalVagueCoordinates_of_forall_ne_top' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Berw.Phase83.integral_actualVagueLaw_exp_neg_evalFamily' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.Phase83.integral_globalVagueLaw_exp_neg_evalFamily' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.Phase83.tendsto_evalFamily_actualVagueLaw_of_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.Phase83.exists_tendsto_evalFamily_actualVagueLaw' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.Phase83.tendsto_actualVagueLaw_of_root_of_interfaces' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.Phase83.exists_tendsto_actualVagueLaw_of_interfaces' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.Phase84Host.secondCountableTopology_onePoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.Phase84Host.pseudoMetrizableSpace_onePoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.Phase84Host.denseRange_denseRealTests' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.Phase84Host.finiteMeasureEval_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.Phase84Host.isInducing_finiteMeasureEval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.Phase84Host.comap_finiteMeasureEval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.Phase84Host.borelSpace_finiteMeasure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.vagueClassToFiniteMeasure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.finiteMeasureToVagueClass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.vagueClassEquivFiniteMeasure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.measurable_vagueClassToFiniteMeasure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.measurable_finiteMeasureToVagueClass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.vagueClassMeasurableEquivFiniteMeasure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.vagueCoordinatesMeasurableEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.massFilledVagueMeasure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.integral_massFilledVagueMeasure_of_aliveMass_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.mass_massFilledVagueMeasure_of_aliveMass_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.quotientOnMass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.massFilledVagueMeasureOn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.continuous_massFilledVagueMeasureOn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.isEmbedding_massFilledVagueMeasureOn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.Phase84Host.IsNetwork' does not depend on any axioms
+'Berw.Phase84Host.NetworkCylinderIndex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.Phase84Host.networkCylinder' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.Phase84Host.borelSpace_pi_of_countable_network' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.Phase85.secondCountableTopology_finiteMeasure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.Phase85.secondCountableTopology_vagueAliveMassBounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.Phase85.measurable_massFilledVagueMeasure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.Phase85.vagueClassNetwork' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.Phase85.t2Space_vagueClass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.Phase85.isCompact_vagueAliveMassBounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.Phase85.countable_vagueClassNetwork' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.Phase85.isNetwork_vagueClassNetwork' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.Phase85.measurable_vagueClassNetwork' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.Phase85.opensMeasurableSpace_vagueClass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.Phase85.isClosed_vagueAliveMassBounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.Phase85.comap_massFilledVagueMeasure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.Phase85.borel_measurable_vagueClassToFiniteMeasure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.Phase85.borelSpace_vagueClass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.Phase85.borelSpace_vagueCoordinates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.Phase84.t2Space_vagueCoordinates_of_evalFamily_separating' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Berw.Phase84.tendsto_actualVagueLaw_of_root_of_borel_separation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Berw.Phase84.exists_tendsto_actualVagueLaw_of_borel_separation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Berw.Phase85.tendsto_metricUnitInterval_actualVagueLaw_of_root' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Berw.Phase85.exists_tendsto_metricUnitInterval_actualVagueLaw' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

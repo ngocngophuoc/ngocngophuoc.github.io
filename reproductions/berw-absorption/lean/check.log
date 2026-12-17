@@ -2390,6 +2390,438 @@ Note: This linter can be disabled with `set_option linter.unusedVariables false`
  Classical.choice,
  Quot.sound]
 'Berw.exists_tendsto_compactSupport_selectedThreshold_global' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD Berw/FiniteVagueTests
+Berw/FiniteVagueTests.lean:154:16: warning: This simp argument is unused:
+  Set.indicator_of_notMem hi
+
+Hint: Omit it from the simp argument list.
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Berw/FiniteVagueTests.lean:249:8: warning: automatically included section variable(s) unused in theorem `Berw.VagueCoordinateTest.rawTest_apply`:
+  [MeasurableSpace X]
+  [BorelSpace X]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [MeasurableSpace X] [BorelSpace X] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+Berw/FiniteVagueTests.lean:252:0: warning: automatically included section variable(s) unused in theorem `Berw.VagueCoordinateTest.rawTest_nonneg`:
+  [MeasurableSpace X]
+  [BorelSpace X]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [MeasurableSpace X] [BorelSpace X] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+Berw/FiniteVagueTests.lean:263:8: warning: automatically included section variable(s) unused in theorem `Berw.VagueCoordinateTest.rawFamily_nil`:
+  [MeasurableSpace X]
+  [BorelSpace X]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [MeasurableSpace X] [BorelSpace X] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+Berw/FiniteVagueTests.lean:266:8: warning: automatically included section variable(s) unused in theorem `Berw.VagueCoordinateTest.rawFamily_cons`:
+  [MeasurableSpace X]
+  [BorelSpace X]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [MeasurableSpace X] [BorelSpace X] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+Berw/FiniteVagueTests.lean:408:0: warning: automatically included section variable(s) unused in theorem `Berw.VagueCoordinateTest.eval_globalVagueCoordinates_of_ne_top`:
+  [Inhabited β]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Inhabited β] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+Berw/FiniteVagueTests.lean:432:0: warning: automatically included section variable(s) unused in theorem `Berw.isFiniteMeasureOnCompacts_of_forall_vagueRegion_ne_top`:
+  [BorelSpace β]
+  [T2Space β]
+  [MeasurableSingletonClass β]
+  [CompactSpace β]
+  [Inhabited β]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [BorelSpace β] [T2Space β] [MeasurableSingletonClass β] [CompactSpace β] [Inhabited β] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+Berw/FiniteVagueTests.lean:466:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+'Berw.VagueCoordinateTest.continuous_evalFamily' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.VagueCoordinateTest.measurable_evalFamily' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.VagueCoordinateTest.evalFamily_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.VagueCoordinateTest.evalFamily_append' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.VagueCoordinateTest.evalFamily_vagueOfFiniteMeasure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.VagueCoordinateTest.hasCompactSupport_rawTest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.VagueCoordinateTest.hasCompactSupport_rawFamily' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.VagueCoordinateTest.evalFamily_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.VagueCoordinateTest.measurable_vagueOfFiniteMeasure_coordinates' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Berw.VagueCoordinateTest.integral_map_vagueOfFiniteMeasure_coordinates_exp_neg_evalFamily' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Berw.finiteMeasure_restrict_range_eq_of_cemeteryFree_integral_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Berw.vagueClass_eq_of_vagueIntegral_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.VagueCoordinateTest.evalFamily_separatesPoints' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.VagueCoordinateTest.exists_commonCutoff_rawFamily' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.VagueCoordinateTest.evalFamily_disappearanceVagueCoordinates' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Berw.VagueCoordinateTest.eval_globalVagueCoordinates_of_ne_top' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Berw.isFiniteMeasureOnCompacts_of_forall_vagueRegion_ne_top' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.VagueCoordinateTest.evalFamily_globalVagueCoordinates_of_ne_top' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Berw.VagueCoordinateTest.integral_globalVagueLaw_exp_neg_evalFamily' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+BUILD Berw/GlobalTargetTightness
+Berw/GlobalTargetTightness.lean:41:8: warning: automatically included section variable(s) unused in theorem `Berw.finitePPPConfiguration_univ`:
+  [Inhabited X]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Inhabited X] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'Berw.map_count_sigmaFinitePPPBaseMeasure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.finitePPPConfiguration_univ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.sigmaFinitePPPInitialConfiguration_univ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.exists_compact_poisson_compl_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.isTightMeasureSet_theoremCGlobalVagueLaw' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD Berw/AlternativeLaplace
+'Berw.ProbabilityMeasure.exists_tight_tendsto_ultrafilter_of_tight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Berw.ProbabilityMeasure.tendsto_of_tight_of_mem_subalgebra' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.ProbabilityMeasure.tendsto_of_tight_of_laplace_of_tight_noOuter' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+BUILD Berw/TheoremCVagueLawAssembly
+Berw/TheoremCVagueLawAssembly.lean:60:8: warning: automatically included section variable(s) unused in theorem `Berw.Phase83.actualVagueLaw_toMeasure`:
+  [Inhabited β]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Inhabited β] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+Berw/TheoremCVagueLawAssembly.lean:76:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+Berw/TheoremCVagueLawAssembly.lean:220:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+'Berw.Phase83.t2Space_vagueCoordinates_of_outer_onePoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.Phase83.actualVagueLaw' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.Phase83.evalFamily_globalVagueCoordinates_of_forall_ne_top' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Berw.Phase83.integral_actualVagueLaw_exp_neg_evalFamily' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.Phase83.integral_globalVagueLaw_exp_neg_evalFamily' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.Phase83.tendsto_evalFamily_actualVagueLaw_of_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.Phase83.exists_tendsto_evalFamily_actualVagueLaw' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.Phase83.tendsto_actualVagueLaw_of_root_of_interfaces' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.Phase83.exists_tendsto_actualVagueLaw_of_interfaces' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD Berw/CompactMetricVague
+Berw/CompactMetricVague.lean:67:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+Berw/CompactMetricVague.lean:101:0: warning: automatically included section variable(s) unused in theorem `Berw.Phase84Host.continuous_finiteMeasureEval`:
+  [HasOuterApproxClosed X]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [HasOuterApproxClosed X] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+Berw/CompactMetricVague.lean:108:0: warning: automatically included section variable(s) unused in theorem `Berw.Phase84Host.lipschitz_integral`:
+  [CompactSpace X]
+  [SecondCountableTopology X]
+  [LocallyCompactSpace X]
+  [HasOuterApproxClosed X]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CompactSpace X] [SecondCountableTopology X] [LocallyCompactSpace X] [HasOuterApproxClosed X] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+Berw/CompactMetricVague.lean:135:0: warning: automatically included section variable(s) unused in theorem `Berw.Phase84Host.measurable_integral`:
+  [CompactSpace X]
+  [SecondCountableTopology X]
+  [LocallyCompactSpace X]
+  [HasOuterApproxClosed X]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CompactSpace X] [SecondCountableTopology X] [LocallyCompactSpace X] [HasOuterApproxClosed X] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+Berw/CompactMetricVague.lean:322:10: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+BUILD Berw/VagueClassMeasureEquiv
+'Berw.vagueClassToFiniteMeasure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.finiteMeasureToVagueClass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.vagueClassEquivFiniteMeasure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.measurable_vagueClassToFiniteMeasure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.measurable_finiteMeasureToVagueClass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.vagueClassMeasurableEquivFiniteMeasure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.vagueCoordinatesMeasurableEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD Berw/VagueClassMassSection
+Berw/VagueClassMassSection.lean:27:8: warning: automatically included section variable(s) unused in theorem `Berw.cemeteryDirac_toMeasure`:
+  [MeasurableSpace Y]
+  [BorelSpace Y]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [MeasurableSpace Y] [BorelSpace Y] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+Berw/VagueClassMassSection.lean:57:8: warning: This simp argument is unused:
+  OnePoint.infty_notMem_range_coe
+
+Hint: Omit it from the simp argument list.
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Berw/VagueClassMassSection.lean:136:8: warning: automatically included section variable(s) unused in theorem `Berw.cemeteryZeroPart_infty`:
+  [MeasurableSpace Y]
+  [BorelSpace Y]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [MeasurableSpace Y] [BorelSpace Y] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+Berw/VagueClassMassSection.lean:209:0: warning: automatically included section variable(s) unused in theorem `Berw.continuous_quotientOnMass`:
+  [MeasurableSpace Y]
+  [BorelSpace Y]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [MeasurableSpace Y] [BorelSpace Y] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'Berw.massFilledVagueMeasure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.integral_massFilledVagueMeasure_of_aliveMass_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.mass_massFilledVagueMeasure_of_aliveMass_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.quotientOnMass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.massFilledVagueMeasureOn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.continuous_massFilledVagueMeasureOn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.isEmbedding_massFilledVagueMeasureOn' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD Berw/NetworkBorel
+Berw/NetworkBorel.lean:44:4: warning: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+Berw/NetworkBorel.lean:43:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+Berw/NetworkBorel.lean:50:34: warning: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+Berw/NetworkBorel.lean:88:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+'Berw.Phase84Host.borelSpace_pi_of_countable_network' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD Berw/Phase85Network
+Berw/Phase85Network.lean:44:0: warning: automatically included section variable(s) unused in theorem `Berw.Phase85.measurable_massFilledVagueMeasure`:
+  [T2Space Y]
+  [LocallyCompactSpace Y]
+  [SecondCountableTopology Y]
+  [HasOuterApproxClosed (OnePoint Y)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [T2Space
+  Y] [LocallyCompactSpace Y] [SecondCountableTopology Y] [HasOuterApproxClosed (OnePoint Y)] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+Berw/Phase85Network.lean:84:0: warning: Definition `Berw.Phase85.t2Space_vagueClass` of class type is semireducible. Most type class instances should be instance-reducible, so consider marking this
+definition with `@[instance_reducible]`. If it is intentionally semireducible, this warning can be disabled with `set_option warn.classDefReducibility false`.
+Berw/Phase85Network.lean:84:0: warning: Definition `t2Space_vagueClass` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+Berw/Phase85Network.lean:103:0: warning: automatically included section variable(s) unused in theorem `Berw.Phase85.isCompact_vagueAliveMassBounded`:
+  [MeasurableSpace Y]
+  [BorelSpace Y]
+  [HasOuterApproxClosed (OnePoint Y)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [MeasurableSpace Y] [BorelSpace Y] [HasOuterApproxClosed (OnePoint Y)] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+Berw/Phase85Network.lean:128:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+Berw/Phase85Network.lean:130:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+Berw/Phase85Network.lean:132:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+Berw/Phase85Network.lean:175:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+Berw/Phase85Network.lean:177:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+Berw/Phase85Network.lean:219:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+Berw/Phase85Network.lean:229:0: warning: automatically included section variable(s) unused in theorem `Berw.Phase85.comap_massFilledVagueMeasure`:
+  [T2Space Y]
+  [LocallyCompactSpace Y]
+  [SecondCountableTopology Y]
+  [HasOuterApproxClosed (OnePoint Y)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [T2Space
+  Y] [LocallyCompactSpace Y] [SecondCountableTopology Y] [HasOuterApproxClosed (OnePoint Y)] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+Berw/Phase85Network.lean:245:8: warning: This simp argument is unused:
+  ENNReal.smul_def
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Set.preimage_image_eq _ e.injective, OnePoint.infty_notMem_image_coe]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Berw/Phase85Network.lean:246:4: warning: This simp argument is unused:
+  OnePoint.infty_notMem_image_coe
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [ENNReal.smul_def, Set.preimage_image_eq _ e.injective]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Berw/Phase85Network.lean:253:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+Berw/Phase85Network.lean:255:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+Berw/Phase85Network.lean:303:0: warning: automatically included section variable(s) unused in theorem `Berw.Phase85.image_vagueClassToFiniteMeasure`:
+  [T2Space Y]
+  [LocallyCompactSpace Y]
+  [SecondCountableTopology Y]
+  [HasOuterApproxClosed (OnePoint Y)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [T2Space
+  Y] [LocallyCompactSpace Y] [SecondCountableTopology Y] [HasOuterApproxClosed (OnePoint Y)] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+Berw/Phase85Network.lean:317:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+Berw/Phase85Network.lean:341:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+'Berw.Phase85.secondCountableTopology_finiteMeasure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.Phase85.secondCountableTopology_vagueAliveMassBounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.Phase85.measurable_massFilledVagueMeasure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.Phase85.vagueClassNetwork' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.Phase85.t2Space_vagueClass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.Phase85.isCompact_vagueAliveMassBounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.Phase85.countable_vagueClassNetwork' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.Phase85.isNetwork_vagueClassNetwork' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.Phase85.measurable_vagueClassNetwork' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.Phase85.opensMeasurableSpace_vagueClass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.Phase85.isClosed_vagueAliveMassBounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.Phase85.comap_massFilledVagueMeasure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.Phase85.borel_measurable_vagueClassToFiniteMeasure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.Phase85.borelSpace_vagueClass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.Phase85.borelSpace_vagueCoordinates' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD Berw/ReducedAssembly
+Berw/ReducedAssembly.lean:63:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+'Berw.Phase84.t2Space_vagueCoordinates_of_evalFamily_separating' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Berw.Phase84.tendsto_actualVagueLaw_of_root_of_borel_separation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Berw.Phase84.exists_tendsto_actualVagueLaw_of_borel_separation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+BUILD Berw/Phase85Assembly
+'Berw.Phase85.tendsto_metricUnitInterval_actualVagueLaw_of_root' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Berw.Phase85.exists_tendsto_metricUnitInterval_actualVagueLaw' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
 BUILD Berw/External
 BUILD Berw/Audit
 'Berw.B_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
@@ -3543,6 +3975,117 @@ BUILD Berw/Audit
  Classical.choice,
  Quot.sound]
 'Berw.exists_tendsto_compactSupport_selectedThreshold_global' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.VagueCoordinateTest.continuous_evalFamily' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.VagueCoordinateTest.measurable_evalFamily' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.VagueCoordinateTest.evalFamily_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.VagueCoordinateTest.evalFamily_append' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.VagueCoordinateTest.evalFamily_vagueOfFiniteMeasure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.VagueCoordinateTest.hasCompactSupport_rawTest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.VagueCoordinateTest.hasCompactSupport_rawFamily' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.VagueCoordinateTest.evalFamily_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.VagueCoordinateTest.measurable_vagueOfFiniteMeasure_coordinates' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Berw.VagueCoordinateTest.integral_map_vagueOfFiniteMeasure_coordinates_exp_neg_evalFamily' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Berw.finiteMeasure_restrict_range_eq_of_cemeteryFree_integral_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Berw.vagueClass_eq_of_vagueIntegral_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.VagueCoordinateTest.evalFamily_separatesPoints' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.VagueCoordinateTest.exists_commonCutoff_rawFamily' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.VagueCoordinateTest.evalFamily_disappearanceVagueCoordinates' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Berw.VagueCoordinateTest.eval_globalVagueCoordinates_of_ne_top' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Berw.isFiniteMeasureOnCompacts_of_forall_vagueRegion_ne_top' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.VagueCoordinateTest.evalFamily_globalVagueCoordinates_of_ne_top' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Berw.VagueCoordinateTest.integral_globalVagueLaw_exp_neg_evalFamily' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Berw.ProbabilityMeasure.exists_tight_tendsto_ultrafilter_of_tight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Berw.ProbabilityMeasure.tendsto_of_tight_of_mem_subalgebra' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.ProbabilityMeasure.tendsto_of_tight_of_laplace_of_tight_noOuter' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Berw.map_count_sigmaFinitePPPBaseMeasure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.finitePPPConfiguration_univ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.sigmaFinitePPPInitialConfiguration_univ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.exists_compact_poisson_compl_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.isTightMeasureSet_theoremCGlobalVagueLaw' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.Phase83.t2Space_vagueCoordinates_of_outer_onePoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.Phase83.actualVagueLaw' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.Phase83.evalFamily_globalVagueCoordinates_of_forall_ne_top' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Berw.Phase83.integral_actualVagueLaw_exp_neg_evalFamily' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.Phase83.integral_globalVagueLaw_exp_neg_evalFamily' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.Phase83.tendsto_evalFamily_actualVagueLaw_of_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.Phase83.exists_tendsto_evalFamily_actualVagueLaw' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.Phase83.tendsto_actualVagueLaw_of_root_of_interfaces' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.Phase83.exists_tendsto_actualVagueLaw_of_interfaces' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.Phase84Host.secondCountableTopology_onePoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.Phase84Host.pseudoMetrizableSpace_onePoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.Phase84Host.denseRange_denseRealTests' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.Phase84Host.finiteMeasureEval_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.Phase84Host.isInducing_finiteMeasureEval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.Phase84Host.comap_finiteMeasureEval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.Phase84Host.borelSpace_finiteMeasure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.vagueClassToFiniteMeasure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.finiteMeasureToVagueClass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.vagueClassEquivFiniteMeasure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.measurable_vagueClassToFiniteMeasure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.measurable_finiteMeasureToVagueClass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.vagueClassMeasurableEquivFiniteMeasure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.vagueCoordinatesMeasurableEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.massFilledVagueMeasure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.integral_massFilledVagueMeasure_of_aliveMass_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.mass_massFilledVagueMeasure_of_aliveMass_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.quotientOnMass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.massFilledVagueMeasureOn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.continuous_massFilledVagueMeasureOn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.isEmbedding_massFilledVagueMeasureOn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.Phase84Host.IsNetwork' does not depend on any axioms
+'Berw.Phase84Host.NetworkCylinderIndex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.Phase84Host.networkCylinder' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.Phase84Host.borelSpace_pi_of_countable_network' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.Phase85.secondCountableTopology_finiteMeasure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.Phase85.secondCountableTopology_vagueAliveMassBounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.Phase85.measurable_massFilledVagueMeasure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.Phase85.vagueClassNetwork' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.Phase85.t2Space_vagueClass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.Phase85.isCompact_vagueAliveMassBounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.Phase85.countable_vagueClassNetwork' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.Phase85.isNetwork_vagueClassNetwork' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.Phase85.measurable_vagueClassNetwork' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.Phase85.opensMeasurableSpace_vagueClass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.Phase85.isClosed_vagueAliveMassBounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.Phase85.comap_massFilledVagueMeasure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.Phase85.borel_measurable_vagueClassToFiniteMeasure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.Phase85.borelSpace_vagueClass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.Phase85.borelSpace_vagueCoordinates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.Phase84.t2Space_vagueCoordinates_of_evalFamily_separating' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Berw.Phase84.tendsto_actualVagueLaw_of_root_of_borel_separation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Berw.Phase84.exists_tendsto_actualVagueLaw_of_borel_separation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Berw.Phase85.tendsto_metricUnitInterval_actualVagueLaw_of_root' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Berw.Phase85.exists_tendsto_metricUnitInterval_actualVagueLaw' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
 BUILD Berw
 AUDIT Berw/Audit.lean
 'Berw.B_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
@@ -4696,6 +5239,117 @@ AUDIT Berw/Audit.lean
  Classical.choice,
  Quot.sound]
 'Berw.exists_tendsto_compactSupport_selectedThreshold_global' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.VagueCoordinateTest.continuous_evalFamily' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.VagueCoordinateTest.measurable_evalFamily' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.VagueCoordinateTest.evalFamily_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.VagueCoordinateTest.evalFamily_append' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.VagueCoordinateTest.evalFamily_vagueOfFiniteMeasure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.VagueCoordinateTest.hasCompactSupport_rawTest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.VagueCoordinateTest.hasCompactSupport_rawFamily' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.VagueCoordinateTest.evalFamily_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.VagueCoordinateTest.measurable_vagueOfFiniteMeasure_coordinates' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Berw.VagueCoordinateTest.integral_map_vagueOfFiniteMeasure_coordinates_exp_neg_evalFamily' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Berw.finiteMeasure_restrict_range_eq_of_cemeteryFree_integral_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Berw.vagueClass_eq_of_vagueIntegral_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.VagueCoordinateTest.evalFamily_separatesPoints' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.VagueCoordinateTest.exists_commonCutoff_rawFamily' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.VagueCoordinateTest.evalFamily_disappearanceVagueCoordinates' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Berw.VagueCoordinateTest.eval_globalVagueCoordinates_of_ne_top' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Berw.isFiniteMeasureOnCompacts_of_forall_vagueRegion_ne_top' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.VagueCoordinateTest.evalFamily_globalVagueCoordinates_of_ne_top' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Berw.VagueCoordinateTest.integral_globalVagueLaw_exp_neg_evalFamily' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Berw.ProbabilityMeasure.exists_tight_tendsto_ultrafilter_of_tight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Berw.ProbabilityMeasure.tendsto_of_tight_of_mem_subalgebra' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.ProbabilityMeasure.tendsto_of_tight_of_laplace_of_tight_noOuter' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Berw.map_count_sigmaFinitePPPBaseMeasure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.finitePPPConfiguration_univ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.sigmaFinitePPPInitialConfiguration_univ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.exists_compact_poisson_compl_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.isTightMeasureSet_theoremCGlobalVagueLaw' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.Phase83.t2Space_vagueCoordinates_of_outer_onePoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.Phase83.actualVagueLaw' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.Phase83.evalFamily_globalVagueCoordinates_of_forall_ne_top' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Berw.Phase83.integral_actualVagueLaw_exp_neg_evalFamily' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.Phase83.integral_globalVagueLaw_exp_neg_evalFamily' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.Phase83.tendsto_evalFamily_actualVagueLaw_of_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.Phase83.exists_tendsto_evalFamily_actualVagueLaw' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.Phase83.tendsto_actualVagueLaw_of_root_of_interfaces' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.Phase83.exists_tendsto_actualVagueLaw_of_interfaces' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.Phase84Host.secondCountableTopology_onePoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.Phase84Host.pseudoMetrizableSpace_onePoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.Phase84Host.denseRange_denseRealTests' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.Phase84Host.finiteMeasureEval_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.Phase84Host.isInducing_finiteMeasureEval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.Phase84Host.comap_finiteMeasureEval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.Phase84Host.borelSpace_finiteMeasure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.vagueClassToFiniteMeasure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.finiteMeasureToVagueClass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.vagueClassEquivFiniteMeasure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.measurable_vagueClassToFiniteMeasure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.measurable_finiteMeasureToVagueClass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.vagueClassMeasurableEquivFiniteMeasure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.vagueCoordinatesMeasurableEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.massFilledVagueMeasure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.integral_massFilledVagueMeasure_of_aliveMass_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.mass_massFilledVagueMeasure_of_aliveMass_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.quotientOnMass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.massFilledVagueMeasureOn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.continuous_massFilledVagueMeasureOn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.isEmbedding_massFilledVagueMeasureOn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.Phase84Host.IsNetwork' does not depend on any axioms
+'Berw.Phase84Host.NetworkCylinderIndex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.Phase84Host.networkCylinder' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.Phase84Host.borelSpace_pi_of_countable_network' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.Phase85.secondCountableTopology_finiteMeasure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.Phase85.secondCountableTopology_vagueAliveMassBounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.Phase85.measurable_massFilledVagueMeasure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.Phase85.vagueClassNetwork' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.Phase85.t2Space_vagueClass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.Phase85.isCompact_vagueAliveMassBounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.Phase85.countable_vagueClassNetwork' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.Phase85.isNetwork_vagueClassNetwork' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.Phase85.measurable_vagueClassNetwork' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.Phase85.opensMeasurableSpace_vagueClass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.Phase85.isClosed_vagueAliveMassBounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.Phase85.comap_massFilledVagueMeasure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.Phase85.borel_measurable_vagueClassToFiniteMeasure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.Phase85.borelSpace_vagueClass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.Phase85.borelSpace_vagueCoordinates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.Phase84.t2Space_vagueCoordinates_of_evalFamily_separating' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Berw.Phase84.tendsto_actualVagueLaw_of_root_of_borel_separation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Berw.Phase84.exists_tendsto_actualVagueLaw_of_borel_separation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Berw.Phase85.tendsto_metricUnitInterval_actualVagueLaw_of_root' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Berw.Phase85.exists_tendsto_metricUnitInterval_actualVagueLaw' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
 FORBIDDEN-TOKEN SCAN
 PASS: no sorry/admit/native_decide/axiom tokens in Lean sources
 PASS: clean build and axiom audit completed
