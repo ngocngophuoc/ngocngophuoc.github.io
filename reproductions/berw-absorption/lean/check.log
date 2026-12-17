@@ -2226,6 +2226,170 @@ BUILD Berw/HighestSingleAtom
 'Berw.exists_tendsto_realHighestDisappearancePair_of_tendsto_upper_dirac' depends on axioms: [propext,
  Classical.choice,
  Quot.sound]
+BUILD Berw/TheoremCTargetTransform
+'Berw.integrable_one_sub_exp_neg_upperHeight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.integral_theoremCIntensity_exp_neg_prod_of_hasCompactSupport' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Berw.integral_theoremCGlobalPointProcess_exp_neg_prod' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.integral_theoremCGlobalPointProcess_exp_neg_prod_bcf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.integral_theoremCGlobalPointProcess_markedTailTest' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD Berw/TopologicalStep2
+'Berw.uniformEquicontinuous_sections_of_compact_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.exists_step2Staircase_approx_at_level_topological' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.exists_step2Staircase_compactSupport_approx_topological' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Berw.exists_step2Staircase_approx_sequence_topological' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.tendsto_step2ApproxError' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD Berw/ActualDisappearanceLaplaceMeasurable
+'Berw.measurable_integral_disappearancePointMeasure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.measurable_exp_neg_integral_disappearancePointMeasure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.exp_neg_integral_disappearancePointMeasure_mem_Ioc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.integrable_exp_neg_integral_disappearancePointMeasure_selected' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Berw.integral_exp_neg_integral_disappearancePointMeasure_selected_eq_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Berw.integral_exp_neg_integral_disappearancePointMeasure_selected_mem_Icc' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+BUILD Berw/TheoremCActualVectorGlobal
+Berw/TheoremCActualVectorGlobal.lean:78:2: warning: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+Berw/TheoremCActualVectorGlobal.lean:128:17: warning: Variable name `hlam` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hlam
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'Berw.theoremCGlobalPointProcessIntegerRestriction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.isProbabilityMeasure_theoremCGlobalPointProcessIntegerRestriction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Berw.tendstoInDistribution_actualTailVector_global_sequence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.exists_tendstoInDistribution_actualTailVector_global_sequence' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+BUILD Berw/TheoremCCompactSupportLimit
+Berw/TheoremCCompactSupportLimit.lean:47:5: warning: Variable name `hA` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hA
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Berw/TheoremCCompactSupportLimit.lean:79:5: warning: Variable name `hL` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hL
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Berw/TheoremCCompactSupportLimit.lean:127:45: warning: Variable name `hε` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hε
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Berw/TheoremCCompactSupportLimit.lean:136:42: warning: This simp argument is unused:
+  hε
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hz, hzeroF z hz, hzeroS z hz]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Berw/TheoremCCompactSupportLimit.lean:165:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+Berw/TheoremCCompactSupportLimit.lean:167:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+Berw/TheoremCCompactSupportLimit.lean:255:74: warning: This simp argument is unused:
+  if_pos
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [tailPosNegCoeff, hk, hr, Bool.false_eq_true, ↓reduceIte]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Berw/TheoremCCompactSupportLimit.lean:273:29: warning: This simp argument is unused:
+  Bool.forall_bool
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [tailPosNegSign, Bool.cond_true, Bool.cond_false, Fintype.sum_bool, if_true, if_false, one_mul,
+    neg_one_mul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Berw/TheoremCCompactSupportLimit.lean:273:47: warning: This simp argument is unused:
+  Bool.cond_true
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [tailPosNegSign, Bool.forall_bool, Bool.cond_false, Fintype.sum_bool, if_true, if_false, one_mul,
+    neg_one_mul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Berw/TheoremCCompactSupportLimit.lean:273:63: warning: This simp argument is unused:
+  Bool.cond_false
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [tailPosNegSign, Bool.forall_bool, Bool.cond_true, Fintype.sum_bool, if_true, if_false, one_mul,
+    neg_one_mul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Berw/TheoremCCompactSupportLimit.lean:274:31: warning: This simp argument is unused:
+  if_false
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [tailPosNegSign, Bool.forall_bool, Bool.cond_true, Bool.cond_false, Fintype.sum_bool, if_true,
+    one_mul, neg_one_mul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Berw/TheoremCCompactSupportLimit.lean:274:50: warning: This simp argument is unused:
+  neg_one_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [tailPosNegSign, Bool.forall_bool, Bool.cond_true, Bool.cond_false, Fintype.sum_bool, if_true,
+    if_false, one_mul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Berw/TheoremCCompactSupportLimit.lean:668:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+Berw/TheoremCCompactSupportLimit.lean:658:5: warning: Variable name `hL` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hL
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'Berw.exists_vertical_uniform_of_compact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.exists_step2Staircase_approx_at_level_topological_of_eq_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Berw.tendsto_step2Staircase_selectedThreshold_global' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.tendsto_compactSupport_selectedThreshold_global_of_root' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Berw.exists_tendsto_compactSupport_selectedThreshold_global' depends on axioms: [propext, Classical.choice, Quot.sound]
 BUILD Berw/External
 BUILD Berw/Audit
 'Berw.B_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
@@ -3336,6 +3500,49 @@ BUILD Berw/Audit
 'Berw.exists_tendsto_realHighestDisappearancePair_of_tendsto_upper_dirac' depends on axioms: [propext,
  Classical.choice,
  Quot.sound]
+'Berw.integrable_one_sub_exp_neg_upperHeight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.integral_theoremCIntensity_exp_neg_prod_of_hasCompactSupport' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Berw.integral_theoremCGlobalPointProcess_exp_neg_prod' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.integral_theoremCGlobalPointProcess_exp_neg_prod_bcf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.integral_theoremCGlobalPointProcess_markedTailTest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.uniformEquicontinuous_sections_of_compact_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.exists_step2Staircase_approx_at_level_topological' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.exists_step2Staircase_compactSupport_approx_topological' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Berw.exists_step2Staircase_approx_sequence_topological' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.tendsto_step2ApproxError' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.measurable_integral_disappearancePointMeasure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.measurable_exp_neg_integral_disappearancePointMeasure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.exp_neg_integral_disappearancePointMeasure_mem_Ioc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.integrable_exp_neg_integral_disappearancePointMeasure_selected' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Berw.integral_exp_neg_integral_disappearancePointMeasure_selected_eq_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Berw.integral_exp_neg_integral_disappearancePointMeasure_selected_mem_Icc' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Berw.theoremCGlobalPointProcessIntegerRestriction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.isProbabilityMeasure_theoremCGlobalPointProcessIntegerRestriction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Berw.tendstoInDistribution_actualTailVector_global_sequence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.exists_tendstoInDistribution_actualTailVector_global_sequence' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Berw.exists_vertical_uniform_of_compact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.exists_step2Staircase_approx_at_level_topological_of_eq_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Berw.tendsto_step2Staircase_selectedThreshold_global' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.tendsto_compactSupport_selectedThreshold_global_of_root' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Berw.exists_tendsto_compactSupport_selectedThreshold_global' depends on axioms: [propext, Classical.choice, Quot.sound]
 BUILD Berw
 AUDIT Berw/Audit.lean
 'Berw.B_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
@@ -4446,6 +4653,49 @@ AUDIT Berw/Audit.lean
 'Berw.exists_tendsto_realHighestDisappearancePair_of_tendsto_upper_dirac' depends on axioms: [propext,
  Classical.choice,
  Quot.sound]
+'Berw.integrable_one_sub_exp_neg_upperHeight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.integral_theoremCIntensity_exp_neg_prod_of_hasCompactSupport' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Berw.integral_theoremCGlobalPointProcess_exp_neg_prod' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.integral_theoremCGlobalPointProcess_exp_neg_prod_bcf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.integral_theoremCGlobalPointProcess_markedTailTest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.uniformEquicontinuous_sections_of_compact_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.exists_step2Staircase_approx_at_level_topological' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.exists_step2Staircase_compactSupport_approx_topological' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Berw.exists_step2Staircase_approx_sequence_topological' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.tendsto_step2ApproxError' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.measurable_integral_disappearancePointMeasure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.measurable_exp_neg_integral_disappearancePointMeasure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.exp_neg_integral_disappearancePointMeasure_mem_Ioc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.integrable_exp_neg_integral_disappearancePointMeasure_selected' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Berw.integral_exp_neg_integral_disappearancePointMeasure_selected_eq_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Berw.integral_exp_neg_integral_disappearancePointMeasure_selected_mem_Icc' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Berw.theoremCGlobalPointProcessIntegerRestriction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.isProbabilityMeasure_theoremCGlobalPointProcessIntegerRestriction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Berw.tendstoInDistribution_actualTailVector_global_sequence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.exists_tendstoInDistribution_actualTailVector_global_sequence' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Berw.exists_vertical_uniform_of_compact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.exists_step2Staircase_approx_at_level_topological_of_eq_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Berw.tendsto_step2Staircase_selectedThreshold_global' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.tendsto_compactSupport_selectedThreshold_global_of_root' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Berw.exists_tendsto_compactSupport_selectedThreshold_global' depends on axioms: [propext, Classical.choice, Quot.sound]
 FORBIDDEN-TOKEN SCAN
 PASS: no sorry/admit/native_decide/axiom tokens in Lean sources
 PASS: clean build and axiom audit completed

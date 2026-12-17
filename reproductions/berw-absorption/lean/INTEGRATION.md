@@ -214,3 +214,22 @@ The coordinator then independently compiled and source-audited the three previou
 Only the two standalone imports in `TheoremCActualGlobalLimit` required `Berw.` prefixes; the other accepted/candidate files were integrated byte-identically. The combined dependency-order check covers 120 modules with no internal ordering errors. The central audit now lists 996 records over 995 distinct declarations (the sole duplicate remains `Berw.B_le_inv_one_sub`). All records use only `propext`, `Classical.choice`, `Quot.sound`, and the clean build/forbidden-token scan passes.
 
 The arbitrary nonnegative compact-support sequence limit, actual source-to-target vague convergence, full R16 `hC` and its spatial/triple law, and nondegenerate highest-point transfer remain explicitly open. No manuscript error was confirmed in these reviews, and no main A/B/C package is complete.
+
+
+## Phase 8.2: actual arbitrary compact-support Laplace limit
+
+`smxqfmoqd` ended with five accepted components, each independently source-read, freshly compiled and checked for standard-only dependencies by the coordinator. `m5/d1` proves the exact arbitrary nonnegative continuous compact-support Laplace limit from `selectedBerwPathMeasure`/`disappearancePointMeasure` to `theoremCGlobalPointProcess`: `exists_tendsto_compactSupport_selectedThreshold_global` and its root-premise form. It has only the actual hV/profile convergence inputs, no `PseudoMetricSpace` premise, and handles every index through the fixed-level actual uniform count tail. Signed Step-2 coefficients are split into nonnegative positive/negative components before using the accepted global finite-tail transforms. Target modifications are only off the full-measure bounded-height local-finiteness event, with target count tails from single-law tightness rather than a moment assumption.
+
+The integrated support modules are:
+
+- `TheoremCTargetTransform` (m3/d4): exact measurable/BCF arbitrary compact-support global target formulas and a product-intensity evaluation; target only.
+- `ActualDisappearanceLaplaceMeasurable` (m7/d8): actual continuous-test integral measurability, selected-label sum identification and bounded integrability for all m.
+- `TopologicalStep2` (m8/d7): compact-left uniform section equicontinuity and fixed-level staircase/error sequences, including all-index actual count-scaled approximation.
+- `TheoremCActualVectorGlobal` (m6/d5): genuine restricted-global-PPP target with proved probability instance and actual finite-tail vector TID; hZlap is discharged by the accepted integer projective transform, leaving hV/hprofile only.
+- `TheoremCCompactSupportLimit` (m5/d1): the full assigned single-test compact-support limit, not a vague-convergence statement or complete Theorem C.
+
+The earlier m2/d2 submission built its final chain but was rejected because its public theorem added a `PseudoMetricSpace β` premise. It is not integrated as the main result; the accepted m5 topological formulation satisfies the original interface without appealing to the corrected m2 submission. m1 ended without a solution and m4 was stopped after the main acceptance; neither is accepted as a separate result.
+
+Integration renamed the support-specific `exists_step2Staircase_approx_at_level_topological` in m5 to `exists_step2Staircase_approx_at_level_topological_of_eq_zero` so the more general m8 theorem keeps its accepted name. Its declaration, one call and one `#print axioms` line were renamed; no proof or statement changed. The four remaining accepted modules are byte-identical to their reviewed sources. The build-order sweep verifies 125 modules and the central audit adds all 25 new records, for **1.021 records over 1.020 distinct declarations**. The pre-existing duplicate is still only `Berw.B_le_inv_one_sub`. Clean build job `jmxqys9tv` exited 0; the forbidden-token scan passed, and an independent parser matched the exact central sequence of 1.021 records, including all 25 new records, with standard axioms only.
+
+The arbitrary compact-support step is now proved. Actual source-to-target vague convergence, its projective separating-test packaging, nondegenerate highest-point transfer, and full R16 `hC`/spatial/triple convergence remain open; no main A/B/C package is complete and no manuscript error was confirmed.

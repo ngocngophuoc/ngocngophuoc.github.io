@@ -132,6 +132,11 @@ modules=(
   Berw/TheoremCGlobalVague
   Berw/R16ActualTailVectorLimit
   Berw/HighestSingleAtom
+  Berw/TheoremCTargetTransform
+  Berw/TopologicalStep2
+  Berw/ActualDisappearanceLaplaceMeasurable
+  Berw/TheoremCActualVectorGlobal
+  Berw/TheoremCCompactSupportLimit
   Berw/External
   Berw/Audit
   Berw

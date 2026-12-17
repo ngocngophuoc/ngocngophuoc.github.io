@@ -1106,3 +1106,46 @@
 'Berw.exists_tendsto_realHighestDisappearancePair_of_tendsto_upper_dirac' depends on axioms: [propext,
  Classical.choice,
  Quot.sound]
+'Berw.integrable_one_sub_exp_neg_upperHeight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.integral_theoremCIntensity_exp_neg_prod_of_hasCompactSupport' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Berw.integral_theoremCGlobalPointProcess_exp_neg_prod' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.integral_theoremCGlobalPointProcess_exp_neg_prod_bcf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.integral_theoremCGlobalPointProcess_markedTailTest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.uniformEquicontinuous_sections_of_compact_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.exists_step2Staircase_approx_at_level_topological' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.exists_step2Staircase_compactSupport_approx_topological' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Berw.exists_step2Staircase_approx_sequence_topological' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.tendsto_step2ApproxError' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.measurable_integral_disappearancePointMeasure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.measurable_exp_neg_integral_disappearancePointMeasure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.exp_neg_integral_disappearancePointMeasure_mem_Ioc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.integrable_exp_neg_integral_disappearancePointMeasure_selected' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Berw.integral_exp_neg_integral_disappearancePointMeasure_selected_eq_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Berw.integral_exp_neg_integral_disappearancePointMeasure_selected_mem_Icc' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Berw.theoremCGlobalPointProcessIntegerRestriction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.isProbabilityMeasure_theoremCGlobalPointProcessIntegerRestriction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Berw.tendstoInDistribution_actualTailVector_global_sequence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.exists_tendstoInDistribution_actualTailVector_global_sequence' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Berw.exists_vertical_uniform_of_compact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.exists_step2Staircase_approx_at_level_topological_of_eq_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Berw.tendsto_step2Staircase_selectedThreshold_global' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berw.tendsto_compactSupport_selectedThreshold_global_of_root' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Berw.exists_tendsto_compactSupport_selectedThreshold_global' depends on axioms: [propext, Classical.choice, Quot.sound]

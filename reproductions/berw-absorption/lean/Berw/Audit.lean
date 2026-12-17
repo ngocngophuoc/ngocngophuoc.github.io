@@ -88,6 +88,11 @@ import Berw.TheoremCLaplaceTopology
 import Berw.TheoremCGlobalVague
 import Berw.R16ActualTailVectorLimit
 import Berw.HighestSingleAtom
+import Berw.TheoremCTargetTransform
+import Berw.TopologicalStep2
+import Berw.ActualDisappearanceLaplaceMeasurable
+import Berw.TheoremCActualVectorGlobal
+import Berw.TheoremCCompactSupportLimit
 import Berw.External
 
 #print axioms Berw.B_zero
@@ -1129,3 +1134,30 @@ import Berw.External
 #print axioms Berw.exists_tendsto_selectedHighestPoint_of_tendsto_upper_dirac
 #print axioms Berw.exists_tendsto_selectedHighestDisappearance_of_tendsto_upper_dirac
 #print axioms Berw.exists_tendsto_realHighestDisappearancePair_of_tendsto_upper_dirac
+
+-- Phase 8.2: actual arbitrary compact-support Laplace limit and its interfaces.
+#print axioms Berw.integrable_one_sub_exp_neg_upperHeight
+#print axioms Berw.integral_theoremCIntensity_exp_neg_prod_of_hasCompactSupport
+#print axioms Berw.integral_theoremCGlobalPointProcess_exp_neg_prod
+#print axioms Berw.integral_theoremCGlobalPointProcess_exp_neg_prod_bcf
+#print axioms Berw.integral_theoremCGlobalPointProcess_markedTailTest
+#print axioms Berw.uniformEquicontinuous_sections_of_compact_left
+#print axioms Berw.exists_step2Staircase_approx_at_level_topological
+#print axioms Berw.exists_step2Staircase_compactSupport_approx_topological
+#print axioms Berw.exists_step2Staircase_approx_sequence_topological
+#print axioms Berw.tendsto_step2ApproxError
+#print axioms Berw.measurable_integral_disappearancePointMeasure
+#print axioms Berw.measurable_exp_neg_integral_disappearancePointMeasure
+#print axioms Berw.exp_neg_integral_disappearancePointMeasure_mem_Ioc
+#print axioms Berw.integrable_exp_neg_integral_disappearancePointMeasure_selected
+#print axioms Berw.integral_exp_neg_integral_disappearancePointMeasure_selected_eq_sum
+#print axioms Berw.integral_exp_neg_integral_disappearancePointMeasure_selected_mem_Icc
+#print axioms Berw.theoremCGlobalPointProcessIntegerRestriction
+#print axioms Berw.isProbabilityMeasure_theoremCGlobalPointProcessIntegerRestriction
+#print axioms Berw.tendstoInDistribution_actualTailVector_global_sequence
+#print axioms Berw.exists_tendstoInDistribution_actualTailVector_global_sequence
+#print axioms Berw.exists_vertical_uniform_of_compact
+#print axioms Berw.exists_step2Staircase_approx_at_level_topological_of_eq_zero
+#print axioms Berw.tendsto_step2Staircase_selectedThreshold_global
+#print axioms Berw.tendsto_compactSupport_selectedThreshold_global_of_root
+#print axioms Berw.exists_tendsto_compactSupport_selectedThreshold_global

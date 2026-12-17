@@ -249,3 +249,10 @@
 210. PROVED: Integrated Phase-8.1 finite-tail, target-coordinate, topology and one-atom stability package at its stated scope from #194 #196 #198 #200 #202 #204 #206 #208; arbitrary compact-support, actual vague, full hC and nondegenerate highest remain open — notes.md#82
 211. CHECK #210 [lean]: PASS: clean 120-module common DAG and central audit exactly matched 996 records over 995 names, all standard-only, all 58 new records present, dependency ordering and forbidden-token scan passed — notes.md#82
 - checkpoint after #211: progress
+212. PROVED #191: Actual arbitrary nonnegative compact-support Laplace limit to the genuine global PPP with constructive positive root, exact topological interface and only intended hV/profile convergence inputs, by #194 #196 #200 #204 — notes.md#87
+213. CHECK #212 [lean]: PASS: independent clean private rebuild of TheoremCCompactSupportLimit source with topological statements, signed positive/negative tail decomposition, AE target support and uniform all-m count tails; five principal records standard-only — notes.md#87
+214. PROVED: Four supporting Phase-8.2 interfaces: exact arbitrary target formula, all-m actual Laplace measurability/integrability, topological staircase approximation and genuine restricted-global finite-tail TID, by #194 #200 #204 — notes.md#86
+215. CHECK #214 [lean]: PASS: accepted m3/m7/m8/m6 sources independently compiled and source-read, 5+6+5+4 principal records all standard-only; scope kept target-only, source well-definedness, approximation and finite-tail respectively — notes.md#86
+216. PROVED: Phase-8.2 compact-support theorem and four supporting interfaces integrated from #212 #214 with namespace compatibility only; actual vague, nondegenerate highest and full R16 remain open — notes.md#88
+217. CHECK #216 [lean]: PASS: clean job jmxqys9tv rebuilt all 125 modules, central audit matched 1021 records over 1020 distinct names with all 25 new records, standard dependencies only, no forbidden tokens or external declarations — notes.md#88
+- checkpoint after #217: progress
